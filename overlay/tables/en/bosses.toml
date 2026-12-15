@@ -1,0 +1,4925 @@
+# Elden Ring - 207 bosses encounters (full health bar)
+# Editor: Kurokiiro (with Smithbox + validation/renaming in-game)
+
+# Region display order (Regions sorted by Region Locked, for the "Chest Challenge")
+region_display_order = [
+	"""Greater Limgrave""",
+	"""Greater Liurnia""",
+	"""Greater Altus""",
+	"""Mt. Gelmir""",
+	"""Greaters Mountaintops""",
+	"""Crumbling Farum Azula""",
+	"""Greater Caelid""",
+	"""Greater Siofra""",
+	"""Deeproot Depths""",
+	"""Greater Ainsel""",
+	"""Moonlight Altar""",
+	"""Mohgwyn Palace""",
+	"""Greaters Snowfields""",
+	"""Leyndell, Ashen Capital""",
+	"""Greater Gravesite""",
+	"""Greater Cerulean""",
+	"""Greater Scadu""",
+	"""Abyssal Woods""",
+	"""Greaters Jagged Peak""",
+	"""Greater Rauh""",
+	"""Belurat & Enir-Ilim"""
+]
+
+
+# Greater Limgrave (31 bosses)
+[[boss]]
+region = """Greater Limgrave"""
+name = """[01] Soldier of Godrick"""
+place = """
+[Position]
+Location: Limgrave - Cave of Knowledge
+Closest Site of Grace: Cave of Knowledge
+
+[Rewards]
+Runes: 400
+
+[Strengths]
+Physical Damage: Slash
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = false
+flag_id = 18000850
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[03] Tree Sentinel"""
+place = """
+[Position]
+Location: Limgrave - Church of Elleh Outskirts
+Closest Site of Grace: Church of Elleh
+
+[Rewards]
+Runes: 3200
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Fire, Holy
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1042360800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[01] Demi-Human Chief & Demi-Human Chief"""
+place = """
+[Position]
+Location: Limgrave - Coastal Cave
+Closest Site of Grace: Coastal Cave
+
+[Rewards]
+Runes: 1200
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Slash
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = false
+flag_id = 31150800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[01] Erdtree Burial Watchdog"""
+place = """
+[Position]
+Location: Limgrave - Stormfoot Catacombs
+Closest Site of Grace: Stormfoot Catacombs
+
+[Rewards]
+Runes: 1300
+
+[Strengths]
+Status Effect: Immune to All Status Effects
+
+[Weaknesses]
+Physical Damage: Strike
+"""
+dlc = false
+flag_id = 30020800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[01] Beastman of Farum Azula"""
+place = """
+[Position]
+Location: Limgrave - Groveside Cave
+Closest Site of Grace: Groveside Cave
+
+[Rewards]
+Runes: 1000
+
+[Strengths]
+Elemental Damage: Lightning
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 31030800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[03] Crucible Knight"""
+place = """
+[Position]
+Location: Limgrave - Stormhill Evergaol
+Closest Site of Grace: Stormhill Shack
+
+[Rewards]
+Runes: 2100
+
+[Strengths]
+Status Effect: Immune to Blood Loss
+
+[Weaknesses]
+Elemental Damage: Fire, Lightning
+"""
+dlc = false
+flag_id = 1042370800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[05] Flying Dragon Agheel"""
+place = """
+[Position]
+Location: Limgrave - Agheel Lake
+Closest Site of Grace: The First Step
+
+[Rewards]
+Runes: 5000
+
+[Weaknesses]
+Physical Damage: Pierce
+"""
+dlc = false
+flag_id = 1043360800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[01] Stonedigger Troll"""
+place = """
+[Position]
+Location: Limgrave - Limgrave Tunnels
+Closest Site of Grace: Limgrave Tunnels
+
+[Rewards]
+Runes: 1800
+
+[Strengths]
+Status Effect: Poison
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Magic, Holy
+"""
+dlc = false
+flag_id = 32010800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[01] Patches"""
+place = """
+[Position]
+Location: Limgrave - Murkwater Cave
+Closest Site of Grace: Murkwater Cave
+
+[Rewards]
+Runes: 800
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 31000800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[01] Grave Warden Duelist"""
+place = """
+[Position]
+Location: Limgrave - Murkwater Catacombs
+Closest Site of Grace: Murkwater Catacombs
+
+[Rewards]
+Runes: 1700
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Slash
+Status Effect: Blood Loss
+"""
+dlc = false
+flag_id = 30040800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[01] Guardian Golem"""
+place = """
+[Position]
+Location: Limgrave - Highroad Cave
+Closest Site of Grace: Highroad Cave
+
+[Rewards]
+Runes: 1700
+
+[Strengths]
+Status Effect: Immune to All Status Effects
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Magic
+"""
+dlc = false
+flag_id = 31170800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[01] Black Knife Assassin"""
+place = """
+[Position]
+Location: Limgrave - Deathtouched Catacombs
+Closest Site of Grace: Deathtouched Catacombs
+
+[Rewards]
+Runes: 1600
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Holy
+Immune to Poison, Scarlet Rot, Blood Loss
+
+[Weaknesses]
+Status Effect: Frostbite
+"""
+dlc = false
+flag_id = 30110800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[03] Tibia Mariner"""
+place = """
+[Position]
+Location: Limgrave - Summonwater Village
+Closest Site of Grace: Summonwater Village Outskirts
+
+[Rewards]
+Runes: 2400
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 1045390800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[03] Bloodhound Knight Darriwil"""
+place = """
+[Position]
+Location: Limgrave - Forlorn Hound Evergaol
+Closest Site of Grace: Forlorn Hound Evergaol
+
+[Rewards]
+Runes: 1900
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1044350800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[01] Mad Pumpkin Head"""
+place = """
+[Position]
+Location: Limgrave - Waypoint Ruins
+Closest Site of Grace: Agheel Lake South
+
+[Rewards]
+Runes: 1100
+
+[Strengths]
+Physical Damage: Strike
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Lightning
+Status Effect: Blood Loss, Frostbite
+"""
+dlc = false
+flag_id = 1044360800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[03] Night's Cavalry"""
+place = """
+[Position]
+Location: Limgrave - Agheel Lake Bridge
+Closest Site of Grace: Agheel Lake North
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 2400
+
+[Strengths]
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1043370800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[03] Deathbird"""
+place = """
+[Position]
+Location: Limgrave - Gatefront Outskirts
+Closest Site of Grace: Warmaster's Shack
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 2800
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 1042380800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[03] Bell Bearing Hunter"""
+place = """
+[Position]
+Location: Limgrave - Warmaster's Shack
+Closest Site of Grace: Warmaster's Shack
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 2700
+
+[Strengths]
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1042380850
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[06] Ulcerated Tree Spirit"""
+place = """
+[Position]
+Location: Limgrave - Fringefolk Hero's Grave
+Closest Site of Grace: Stranded Graveyard
+
+[Requirements]
+Stonesword Key x2
+
+[Rewards]
+Runes: 15000
+
+[Strengths]
+Elemental Damage: Holy
+Status Effect: Poison, Scarlet Rot, Blood Loss
+
+[Weaknesses]
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 18000800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[02] Runebear"""
+place = """
+[Position]
+Location: Weeping Peninsula - Earthbore Cave
+Closest Site of Grace: Earthbore Cave
+
+[Rewards]
+Runes: 2600
+
+[Strengths]
+Elemental Damage: Magic
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 31010800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[02] Scaly Misbegotten"""
+place = """
+[Position]
+Location: Weeping Peninsula - Morne Tunnel
+Closest Site of Grace: Morne Tunnel
+
+[Rewards]
+Runes: 2000
+
+[Strengths]
+Physical Damage: Slash
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 32000800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[02] Cemetery Shade"""
+place = """
+[Position]
+Location: Weeping Peninsula - Tombsward Catacombs
+Closest Site of Grace: Tombsward Catacombs
+
+[Rewards]
+Runes: 2200
+
+[Strengths]
+Physical Damage: Pierce
+Status Effect: Immune to All Status Effects
+
+[Weaknesses]
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 30000800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[04] Erdtree Avatar"""
+place = """
+[Position]
+Location: Weeping Peninsula - Weeping Peninsula Minor Erdtree
+Closest Site of Grace: Tombsward Catacombs
+
+[Rewards]
+Runes: 3600
+
+[Strengths]
+Elemental Damage: Holy
+Status Effect: Blood Loss
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 1043330800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[04] Ancient Hero of Zamor"""
+place = """
+[Position]
+Location: Weeping Peninsula - Weeping Evergaol
+Closest Site of Grace: Fourth Church of Marika
+
+[Requirements]
+Stonesword Key
+
+[Rewards]
+Runes: 5400
+
+[Strengths]
+Status Effect: Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Fire, Lightning
+"""
+dlc = false
+flag_id = 1042330800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[02] Miranda Blossom"""
+place = """
+[Position]
+Location: Weeping Peninsula - Tombsward Cave
+Closest Site of Grace: Tombsward Cave
+
+[Rewards]
+Runes: 2100
+
+[Strengths]
+Physical Damage: Strike
+Elemental Damage: Lightning, Holy
+Status Effect: Poison
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire
+Status Effect: Frostbite
+"""
+dlc = false
+flag_id = 31020800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[02] Erdtree Burial Watchdog"""
+place = """
+[Position]
+Location: Weeping Peninsula - Impaler's Catacombs
+Closest Site of Grace: Impaler's Catacombs
+
+[Rewards]
+Runes: 2880
+
+[Strengths]
+Status Effect: Immune to All Status Effects
+
+[Weaknesses]
+Physical Damage: Strike
+"""
+dlc = false
+flag_id = 30010800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[04] Night's Cavalry"""
+place = """
+[Position]
+Location: Weeping Peninsula - Castle Morne Rampart
+Closest Site of Grace: Castle Morne Rampart
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 3400
+
+[Strengths]
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1044320850
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[02] Deathbird"""
+place = """
+[Position]
+Location: Weeping Peninsula - Castle Morne Outskirts
+Closest Site of Grace: Castle Morne Rampart
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 3900
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 1044320800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[03] Leonine Misbegotten"""
+place = """
+[Position]
+Location: Weeping Peninsula - Morne Moangrave
+Closest Site of Grace: Beside the Rampart Gaol
+
+[Rewards]
+Runes: 3800
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 1043300800
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[03] Margit, the Fell Omen"""
+place = """
+[Position]
+Emplacement : Limgrave - Stormveil Castle Entrance
+Closest Site of Grace: Castleward Tunnel
+
+[Rewards]
+Runes: 12000
+
+[Strengths]
+Elemental Damage: Holy
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = false
+flag_id = 10000850
+icon = ""
+
+[[boss]]
+region = """Greater Limgrave"""
+name = """[04] Godrick the Grafted"""
+place = """
+[Position]
+Location: Stormveil Castle
+Closest Site of Grace: Secluded Cell
+
+[Rewards]
+Runes: 20000
+
+[Strengths]
+Elemental Damage: Holy
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 10000800
+icon = ""
+
+# Greater Liurnia (27 bosses)
+[[boss]]
+region = """Greater Liurnia"""
+name = """[06] Cleanrot Knight"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Stillwater Cave
+Closest Site of Grace: Stillwater Cave
+
+[Rewards]
+Runes: 3300
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Holy
+Status Effect: Immune to Poison
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 31040800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[08] Adan, Thief of Fire"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Malefactor's Evergaol
+Closest Site of Grace: Liurnia Lake Shore
+
+[Rewards]
+Runes: 3800
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1038410800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[06] Bloodhound Knight"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Lakeside Crystal Cave
+Closest Site of Grace: Lakeside Crystal Cave
+
+[Rewards]
+Runes: 3600
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 31050800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[08] Omenkiller"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Village of the Albinaurics
+Closest Site of Grace: Village of the Albinaurics
+
+[Rewards]
+Runes: 4900
+
+[Strengths]
+Elemental Damage: Fire
+Status Effect: Poison, Scarlet Rot
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 1035420800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[08] Deathbird"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Scenic Isle Outskirts
+Closest Site of Grace: Scenic Isle
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 6600
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 1037420800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[08] Night's Cavalry"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Gate Town Bridge Outskirts
+Closest Site of Grace: Gate Town Bridge
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 5600
+
+[Strengths]
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1039430800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[08] Tibia Mariner"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Artist's Shack Forest
+Closest Site of Grace: Artist's Shack
+
+[Rewards]
+Runes: 4700
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 1039440800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[06] Erdtree Burial Watchdog"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Cliffbottom Catacombs
+Closest Site of Grace: Cliffbottom Catacombs
+
+[Rewards]
+Runes: 3200
+
+[Strengths]
+Status Effect: Immune to All Status Effects
+
+[Weaknesses]
+Physical Damage: Strike
+"""
+dlc = false
+flag_id = 30060800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[10] Glintstone Dragon Smarag"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Smarag Nest
+Closest Site of Grace: Temple Quarter
+
+[Rewards]
+Runes: 14000
+
+[Strengths]
+Elemental Damage: Magic
+
+[Weaknesses]
+Physical Damage: Pierce
+"""
+dlc = false
+flag_id = 1034450800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[06] Crystalian (Staff) & Crystalian (Spear)"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Academy Crystal Cave
+Closest Site of Grace: Academy Crystal Cave
+
+[Requirements]
+Stonesword Key x2
+
+[Rewards]
+Runes: 3300
+
+[Strengths]
+Status Effect: Immune to Blood Loss
+
+[Weaknesses]
+Physical Damage: Standard, Strike
+"""
+dlc = false
+flag_id = 31060800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[08] Bols, Carian Knight"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Cuckoo's Evergaol
+Closest Site of Grace: Temple Quarter
+
+[Rewards]
+Runes: 4600
+
+[Strengths]
+Elemental Damage: Magic
+Status Effect: Frostbite
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = false
+flag_id = 1033450800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[06] Grafted Scion"""
+place = """
+[Position]
+Location: Chapel of Anticipation
+Closest Site of Grace: The Four Belfries (for the Second Encounter)
+
+[Rewards]
+Runes: 3200
+
+[Strengths]
+Status Effect: Poison, Scarlet Rot
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = false
+flag_id = 10010800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[08] Erdtree Avatar"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Western Liurnia Minor Erdtree
+Closest Site of Grace: Converted Tower
+
+[Rewards]
+Runes: 5800
+
+[Strengths]
+Elemental Damage: Holy
+Status Effect: Blood Loss
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 1033430800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[06] Spiritcaller Snail"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Road's End Catacombs
+Closest Site of Grace: Road's End Catacombs
+
+[Rewards]
+Runes: 3000
+
+[Strengths]
+Elemental Damage: Magic
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 30030800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[08] Death Rite Bird"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Academy Gate Town Outskirts
+Closest Site of Grace: Gate Town North
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 7800
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 1036450800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[06] Crystalian"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Raya Lucaria Crystal Tunnel
+Closest Site of Grace: Raya Lucaria Crystal Tunnel
+
+[Rewards]
+Runes: 3000
+
+[Strengths]
+Status Effect: Immune to Blood Loss
+
+[Weaknesses]
+Physical Damage: Standard, Strike
+"""
+dlc = false
+flag_id = 32020800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[06] Royal Revenant"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Kingsrealm Ruins
+Closest Site of Grace: Northern Liurnia Lake Shore
+
+[Rewards]
+Runes: 3100
+
+[Strengths]
+Elemental Damage: Holy
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = false
+flag_id = 1034480800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[06] Royal Knight Loretta"""
+place = """
+[Position]
+Location: Caria Manor
+Closest Site of Grace: Manor Upper Level
+
+[Rewards]
+Runes: 10000
+
+[Strengths]
+Elemental Damage: Magic, Fire
+Status Effect: Immune to All Status Effects
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1035500800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[08] Onyx Lord"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Royal Grave Evergaol
+Closest Site of Grace: Behind Caria Manor
+
+[Rewards]
+Runes: 3600
+
+[Strengths]
+Status Effect: Immune to Frostbite
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 1036500800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[08] Night's Cavalry"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Bellum Church Outskirts
+Closest Site of Grace: East Raya Lucaria Gate
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 5600
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = false
+flag_id = 1036480800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[06] Cemetery Shade"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Black Knife Catacombs (Main bosses)
+Closest Site of Grace: Black Knife Catacombs
+
+[Rewards]
+Runes: 4200
+
+[Strengths]
+Physical Damage: Pierce
+Status Effect: Immune to All Status Effects
+
+[Weaknesses]
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 30050800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[06] Black Knife Assassin"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Black Knife Catacombs (Hidden bosses)
+Closest Site of Grace: Black Knife Catacombs
+
+[Rewards]
+Runes: 4200
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Holy
+Immune to Poison, Scarlet Rot, Blood Loss
+
+[Weaknesses]
+Status Effect: Frostbite
+"""
+dlc = false
+flag_id = 30050850
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[08] Erdtree Avatar"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Northern Liurnia Minor Erdtree
+Closest Site of Grace: Mausoleum Compound
+
+[Rewards]
+Runes: 5800
+
+[Strengths]
+Elemental Damage: Holy
+Status Effect: Blood Loss
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 1038480800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[08] Bell Bearing Hunter"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Church of Vows
+Closest Site of Grace: Church of Vows
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 6000
+
+[Strengths]
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1037460800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[07] Magma Wyrm Makar"""
+place = """
+[Position]
+Location: Liurnia of the Lakes - Ruin-Strewn Precipice
+Closest Site of Grace: Ruin-Strewn Precipice Overlook
+
+[Rewards]
+Runes: 24000
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Fire
+Status Effect: Frostbite
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 39200800
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[06] Red Wolf of Radagon"""
+place = """
+[Position]
+Location: Academy of Raya Lucaria - Debate Parlor
+Closest Site of Grace: Schoolhouse Classroom
+
+[Rewards]
+Runes: 14000
+
+[Strengths]
+Elemental Damage: Magic
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = false
+flag_id = 14000850
+icon = ""
+
+[[boss]]
+region = """Greater Liurnia"""
+name = """[07] Rennala, Queen of the Full Moon"""
+place = """
+[Position]
+Location: Academy of Raya Lucaria - Raya Lucaria Grand Library
+Closest Site of Grace: Debate Parlor
+
+[Rewards]
+Runes: 40000
+
+[Strengths]
+Elemental Damage: Magic
+Status Effect: All Status Effects
+
+[Weaknesses]
+Physical Damage: Standard, Slash, Pierce
+"""
+dlc = false
+flag_id = 14000800
+icon = ""
+
+# Greater Altus (31 bosses)
+[[boss]]
+region = """Greater Altus"""
+name = """[08] Perfumer Tricia & Misbegotten Warrior"""
+place = """
+[Position]
+Location: Altus Plateau - Unsightly Catacombs
+Closest Site of Grace: Unsightly Catacombs
+
+[Requirements]
+Stonesword Key x2
+
+[Rewards]
+Runes: 9400
+
+<Perfumer Tricia>
+ [Strengths]
+ Physical Damage: Strike
+ Elemental Damage: Magic, Fire, Lightning
+
+ [Weaknesses]
+ Status Effect: Blood Loss, Frostbite
+
+<Misbegotten Warrior>
+ [Strengths]
+ None
+
+ [Weaknesses]
+ Physical Damage: Slash
+ Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 30120800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[10] Necromancer Garris"""
+place = """
+[Position]
+Location: Altus Plateau - Sage's Cave (Hidden bosses)
+Closest Site of Grace: Sage's Cave
+
+[Rewards]
+Runes: 9000
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 31190850
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[08] Black Knife Assassin"""
+place = """
+[Position]
+Location: Altus Plateau - Sage's Cave (Main bosses)
+Closest Site of Grace: Sage's Cave
+
+[Rewards]
+Runes: 9000
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Holy
+Immune to Poison, Scarlet Rot, Blood Loss
+
+[Weaknesses]
+Status Effect: Frostbite
+"""
+dlc = false
+flag_id = 31190800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[08] Demi-Human Queen Gilika"""
+place = """
+[Position]
+Location: Altus Plateau - Lux Ruins
+Closest Site of Grace: Altus Plateau
+
+[Rewards]
+Runes: 8500
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = false
+flag_id = 1038510800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[11] Tibia Mariner"""
+place = """
+[Position]
+Location: Altus Plateau - Wyndham Ruins
+Closest Site of Grace: Erdtree-Gazing Hill
+
+[Rewards]
+Runes: 14000
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 1038520800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[09] Erdtree Burial Watchdog"""
+place = """
+[Position]
+Location: Altus Plateau - Wyndham Catacombs
+Closest Site of Grace: Wyndham Catacombs
+
+[Rewards]
+Runes: 12000
+
+[Strengths]
+Status Effect: Immune to All Status Effects
+
+[Weaknesses]
+Physical Damage: Strike
+"""
+dlc = false
+flag_id = 30070800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[08] Stonedigger Troll"""
+place = """
+[Position]
+Location: Altus Plateau - Old Altus Tunnel
+Closest Site of Grace: Old Altus Tunnel
+
+[Requirements]
+Stonesword Key x2
+
+[Rewards]
+Runes: 9600
+
+[Strengths]
+Status Effect: Poison
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Magic, Holy
+"""
+dlc = false
+flag_id = 32040800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[09] Elemer of the Briar"""
+place = """
+[Position]
+Location: Altus Plateau - The Shaded Castle
+Closest Site of Grace: Shaded Castle Inner Gate
+
+[Rewards]
+Runes: 24000
+
+[Strengths]
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1039540800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[10] Night's Cavalry"""
+place = """
+[Position]
+Location: Altus Plateau - Altus Highway Outskirts
+Closest Site of Grace: Altus Highway Junction
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 10000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = false
+flag_id = 1039510800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[10] Godefroy the Grafted"""
+place = """
+[Position]
+Location: Altus Plateau - Golden Lineage Evergaol
+Closest Site of Grace: Altus Plateau
+
+[Requirements]
+Stonesword Key x2
+
+[Rewards]
+Runes: 26000
+
+[Strengths]
+Elemental Damage: Holy
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 1039500800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[10] Fallingstar Beast"""
+place = """
+[Position]
+Location: Altus Plateau - Altus Starfall Crater
+Closest Site of Grace: Altus Highway Junction
+
+[Rewards]
+Runes: 11000
+
+[Strengths]
+Physical Damage: Standard, Slash, Strike, Pierce
+Status Effect: Immune to Blood Loss, Frostbite
+
+[Weaknesses]
+Elemental Damage: Magic, Fire, Lightning, Holy
+"""
+dlc = false
+flag_id = 1041500800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[10] Tree Sentinel & Tree Sentinel"""
+place = """
+[Position]
+Location: Altus Plateau - Outer Wall Main Entrance
+Closest Site of Grace: Altus Highway Junction
+
+[Rewards]
+Runes: 20000
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Fire, Holy
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1041510800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[08] Omenkiller & Miranda the Blighted Bloom"""
+place = """
+[Position]
+Location: Altus Plateau - Perfumer's Grotto
+Closest Site of Grace: Perfumer's Grotto
+
+[Rewards]
+Runes: 8400
+
+<Omenkiller>
+ [Strengths]
+ Elemental Damage: Fire
+ Status Effect: Poison, Scarlet Rot
+
+ [Weaknesses]
+ None
+
+<Miranda the Blighted Bloom>
+ [Strengths]
+ Physical Damage: Strike
+ Elemental Damage: Lightning, Holy
+ Status Effect: Poison
+
+ [Weaknesses]
+ Physical Damage: Slash
+ Elemental Damage: Fire
+ Status Effect: Frostbite
+"""
+dlc = false
+flag_id = 31180800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[08] Sanguine Noble"""
+place = """
+[Position]
+Location: Altus Plateau - Writheblood Ruins
+Closest Site of Grace: Road of Iniquity Side Path
+
+[Rewards]
+Runes: 8800
+
+[Strengths]
+Elemental Damage: Fire
+
+[Weaknesses]
+Physical Damage: Slash
+Status Effect: Blood Loss
+"""
+dlc = false
+flag_id = 1040530800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[10] Wormface"""
+place = """
+[Position]
+Location: Altus Plateau - Central Altus Minor Erdtree
+Closest Site of Grace: Bower of Bounty
+
+[Rewards]
+Runes: 10000
+
+[Strengths]
+Elemental Damage: Holy
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = false
+flag_id = 1041530800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[08] Crystalian (Spear) & Crystalian (Ringblade)"""
+place = """
+[Position]
+Location: Altus Plateau - Altus Tunnel
+Closest Site of Grace: Altus Tunnel
+
+[Requirements]
+Stonesword Key x2
+
+[Rewards]
+Runes: 9000
+
+[Strengths]
+Status Effect: Immune to Blood Loss
+
+[Weaknesses]
+Physical Damage: Standard, Strike
+"""
+dlc = false
+flag_id = 32050800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[10] Godskin Apostle"""
+place = """
+[Position]
+Location: Altus Plateau - Dominula, Windmill Village
+Closest Site of Grace: Windmill Village
+
+[Rewards]
+Runes: 14000
+
+[Strengths]
+Physical Damage: Strike
+Elemental Damage: Fire, Holy
+
+[Weaknesses]
+Physical Damage: Slash
+Status Effect: Blood Loss
+"""
+dlc = false
+flag_id = 1042550800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[12] Ancient Dragon Lansseax"""
+place = """
+[Position]
+Location: Altus Plateau - Stormcaller Church Outskirts
+Closest Site of Grace: Rampartside Path
+
+[Rewards]
+Runes: 60000
+
+[Strengths]
+Elemental Damage: Lightning
+
+[Weaknesses]
+Physical Damage: Pierce
+"""
+dlc = false
+flag_id = 1041520800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[08] Ancient Hero of Zamor"""
+place = """
+[Position]
+Location: Altus Plateau - Sainted Hero's Grave
+Closest Site of Grace: Sainted Hero's Grave
+
+[Rewards]
+Runes: 24000
+
+[Strengths]
+Status Effect: Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Fire, Lightning
+"""
+dlc = false
+flag_id = 30080800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[10] Black Knife Assassin"""
+place = """
+[Position]
+Location: Altus Plateau - Sainted Hero's Grave Entrance
+Closest Site of Grace: Rampartside Path
+
+[Rewards]
+Runes: 10800
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Holy
+Immune to Poison, Scarlet Rot, Blood Loss
+
+[Weaknesses]
+Status Effect: Frostbite
+"""
+dlc = false
+flag_id = 1040520800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[09] Onyx Lord"""
+place = """
+[Position]
+Location: Capital Outskirts - Sealed Tunnel
+Closest Site of Grace: Sealed Tunnel
+
+[Rewards]
+Runes: 16000
+
+[Strengths]
+Status Effect: Immune to Frostbite
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 34120800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[11] Bell Bearing Hunter"""
+place = """
+[Position]
+Location: Capital Outskirts - Hermit Merchant's Shack
+Closest Site of Grace: Hermit Merchant's Shack
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 20000
+
+[Strengths]
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1043530800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[11] Deathbird"""
+place = """
+[Position]
+Location: Capital Outskirts - Capital Outskirts Graveyard
+Closest Site of Grace: Hermit Merchant's Shack
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 29000
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 1044530800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[11] Draconic Tree Sentinel"""
+place = """
+[Position]
+Location: Capital Outskirts - Capital Rampart Entrance
+Closest Site of Grace: Outer Wall Battleground
+
+[Rewards]
+Runes: 50000
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Fire, Lightning
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 1045520800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[09] Grave Warden Duelist"""
+place = """
+[Position]
+Location: Capital Outskirts - Auriza Side Tomb
+Closest Site of Grace: Auriza Side Tomb
+
+[Rewards]
+Runes: 15000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Slash
+Status Effect: Blood Loss
+"""
+dlc = false
+flag_id = 30130800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[09] Crucible Knight & Crucible Knight Ordovis"""
+place = """
+[Position]
+Location: Capital Outskirts - Auriza Hero's Grave
+Closest Site of Grace: Auriza Hero's Grave
+
+[Rewards]
+Runes: 28000
+
+[Strengths]
+Status Effect: Immune to Blood Loss
+
+[Weaknesses]
+Elemental Damage: Fire, Lightning
+"""
+dlc = false
+flag_id = 30100800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[13] Esgar, Priest of Blood"""
+place = """
+[Position]
+Location: Leyndell, Royal Capital - Leyndell Catacombs
+Closest Site of Grace: Leyndell Catacombs
+
+[Rewards]
+Runes: 30000
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 35000850
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[13] Mohg, the Omen"""
+place = """
+[Position]
+Location: Leyndell, Royal Capital - Cathedral of the Forsaken
+Closest Site of Grace: Forsaken Depths
+
+[Rewards]
+Runes: 100000
+
+[Strengths]
+Elemental Damage: Fire
+
+[Weaknesses]
+Status Effect: Blood Loss
+"""
+dlc = false
+flag_id = 35000800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[11] Godfrey, First Elden Lord (Gold Spirit)"""
+place = """
+[Position]
+Location: Leyndell, Royal Capital - Erdtree Sanctuary
+Closest Site of Grace: West Capital Rampart
+
+[Rewards]
+Runes: 80000
+
+[Strengths]
+Elemental Damage: Holy
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Immune to All Status Effects
+"""
+dlc = false
+flag_id = 11000850
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[11] Morgott, the Omen King"""
+place = """
+[Position]
+Location: Leyndell, Royal Capital - Elden Throne
+Closest Site of Grace: Queen's Bedchamber
+
+[Rewards]
+Runes: 120000
+
+[Strengths]
+Elemental Damage: Holy
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = false
+flag_id = 11000800
+icon = ""
+
+[[boss]]
+region = """Greater Altus"""
+name = """[12] Fell Twin & Fell Twin"""
+place = """
+[Position]
+Location: Leyndell, Royal Capital - Divine Tower of East Altus Bridge
+Closest Site of Grace: East Capital Rampart
+
+[Rewards]
+Runes: 29000
+
+[Strengths]
+Elemental Damage: Holy
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = false
+flag_id = 34140850
+icon = ""
+
+# Mt. Gelmir (10 bosses)
+[[boss]]
+region = """Mt. Gelmir"""
+name = """[09] Kindred of Rot & Kindred of Rot"""
+place = """
+[Position]
+Location: Mt. Gelmir - Seethewater Cave
+Closest Site of Grace: Seethewater Cave
+
+[Requirements]
+Stonesword Key x2
+
+[Rewards]
+Runes: 10000
+
+[Strengths]
+Physical Damage: Slash
+Status Effect: Poison, Scarlet Rot
+
+[Weaknesses]
+Elemental Damage: Fire
+Status Effect: Blood Loss, Frostbite
+"""
+dlc = false
+flag_id = 31070800
+icon = ""
+
+[[boss]]
+region = """Mt. Gelmir"""
+name = """[11] Magma Wyrm"""
+place = """
+[Position]
+Location: Mt. Gelmir - Fort Laiedd Lavafall
+Closest Site of Grace: Seethewater Terminus
+
+[Rewards]
+Runes: 19000
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Immune to Fire
+Status Effect: Frostbite
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 1035530800
+icon = ""
+
+[[boss]]
+region = """Mt. Gelmir"""
+name = """[11] Demi-Human Queen Maggie"""
+place = """
+[Position]
+Location: Mt. Gelmir - Hermit Village
+Closest Site of Grace: Craftsman's Shack
+
+[Rewards]
+Runes: 13000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = false
+flag_id = 1037530800
+icon = ""
+
+[[boss]]
+region = """Mt. Gelmir"""
+name = """[09] Red Wolf of the Champion"""
+place = """
+[Position]
+Location: Mt. Gelmir - Gelmir Hero's Grave
+Closest Site of Grace: Gelmir Hero's Grave
+
+[Rewards]
+Runes: 21000
+
+[Strengths]
+Elemental Damage: Magic
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = false
+flag_id = 30090800
+icon = ""
+
+[[boss]]
+region = """Mt. Gelmir"""
+name = """[09] Demi-Human Queen Margot"""
+place = """
+[Position]
+Location: Mt. Gelmir - Volcano Cave
+Closest Site of Grace: Volcano Cave
+
+[Rewards]
+Runes: 11000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = false
+flag_id = 31090800
+icon = ""
+
+[[boss]]
+region = """Mt. Gelmir"""
+name = """[11] Full-Grown Fallingstar Beast"""
+place = """
+[Position]
+Location: Mt. Gelmir - Mt. Gelmir Starfall Crater
+Closest Site of Grace: Ninth Mt. Gelmir Campsite
+
+[Rewards]
+Runes: 21000
+
+[Strengths]
+Status Effect: Immune to Blood Loss, Frostbite
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 1036540800
+icon = ""
+
+[[boss]]
+region = """Mt. Gelmir"""
+name = """[11] Ulcerated Tree Spirit"""
+place = """
+[Position]
+Location: Mt. Gelmir - Eastern Mt. Gelmir Minor Erdtree
+Closest Site of Grace: Road of Iniquity
+
+[Rewards]
+Runes: 18000
+
+[Strengths]
+Elemental Damage: Holy
+Status Effect: Poison, Scarlet Rot, Blood Loss
+
+[Weaknesses]
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 1037540810
+icon = ""
+
+[[boss]]
+region = """Mt. Gelmir"""
+name = """[11] Godskin Noble"""
+place = """
+[Position]
+Location: Volcano Manor - Temple of Eiglay
+Closest Site of Grace: Guest Hall
+
+[Rewards]
+Runes: 50000
+
+[Strengths]
+Physical Damage: Strike
+Elemental Damage: Fire, Holy
+
+[Weaknesses]
+Physical Damage: Slash
+Status Effect: Blood Loss
+"""
+dlc = false
+flag_id = 16000850
+icon = ""
+
+[[boss]]
+region = """Mt. Gelmir"""
+name = """[08] Abductor Virgin (Swinging Sickle) & Abductor Virgin (Wheel)"""
+place = """
+[Position]
+Location: Volcano Manor - Volcano Manor Subterranean
+Closest Site of Grace: Subterranean Inquisition Chamber
+
+[Rewards]
+Runes: 10000
+
+[Strengths]
+Elemental Damage: Fire, Holy
+Status Effect: Immune to All Status Effects
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 16000860
+icon = ""
+
+[[boss]]
+region = """Mt. Gelmir"""
+name = """[12] God-Devouring Serpent | Rykard, Lord of Blasphemy"""
+place = """
+[Position]
+Location: Volcano Manor - Rykard Audience
+Closest Site of Grace: Audience Pathway
+
+[Rewards]
+Runes: 130000
+
+[Strengths]
+Physical Damage: Strike
+Elemental Damage: Fire
+
+[Weaknesses]
+Elemental Damage: Lightning
+Status Effect: Frostbite
+"""
+dlc = false
+flag_id = 16000800
+icon = ""
+
+# Greaters Mountaintops (11 bosses)
+[[boss]]
+region = """Greaters Mountaintops"""
+name = """[14] Night's Cavalry"""
+place = """
+[Position]
+Location: Forbidden Lands - Forbidden Lands Outskirts
+Closest Site of Grace: Forbidden Lands
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 36000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = false
+flag_id = 1048510800
+icon = ""
+
+[[boss]]
+region = """Greaters Mountaintops"""
+name = """[12] Black Blade Kindred"""
+place = """
+[Position]
+Location: Forbidden Lands - Grand Lift of Rold Staircase
+Closest Site of Grace: Forbidden Lands
+
+[Rewards]
+Runes: 60000
+
+[Strengths]
+Physical Damage: Slash, Pierce
+Elemental Damage: Holy
+Immune to All Status Effects
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Magic
+"""
+dlc = false
+flag_id = 1049520800
+icon = ""
+
+[[boss]]
+region = """Greaters Mountaintops"""
+name = """[12] Ulcerated Tree Spirit"""
+place = """
+[Position]
+Location: Mountaintops of the Giants - Giants' Mountaintop Catacombs
+Closest Site of Grace: Giants' Mountaintop Catacombs
+
+[Rewards]
+Runes: 48000
+
+[Strengths]
+Elemental Damage: Holy
+Status Effect: Poison, Scarlet Rot, Blood Loss
+
+[Weaknesses]
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 30180800
+icon = ""
+
+[[boss]]
+region = """Greaters Mountaintops"""
+name = """[14] Death Rite Bird"""
+place = """
+[Position]
+Location: Mountaintops of the Giants - Snow Valley Ruins Graveyard
+Closest Site of Grace: Snow Valley Ruins Overlook
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 77000
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 1050570800
+icon = ""
+
+[[boss]]
+region = """Greaters Mountaintops"""
+name = """[14] Erdtree Avatar"""
+place = """
+[Position]
+Location: Mountaintops of the Giants - Mountaintops Minor Erdtree
+Closest Site of Grace: Snow Valley Ruins Overlook
+
+[Rewards]
+Runes: 84000
+
+[Strengths]
+Elemental Damage: Holy
+Status Effect: Blood Loss
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 1052560800
+icon = ""
+
+[[boss]]
+region = """Greaters Mountaintops"""
+name = """[13] Commander Niall"""
+place = """
+[Position]
+Location: Mountaintops of the Giants - Castle Sol
+Closest Site of Grace: Church of the Eclipse
+
+[Rewards]
+Runes: 90000
+
+[Strengths]
+Physical Damage: Slash
+
+[Weaknesses]
+Physical Damage: Pierce
+"""
+dlc = false
+flag_id = 1051570800
+icon = ""
+
+[[boss]]
+region = """Greaters Mountaintops"""
+name = """[16] Borealis the Freezing Fog"""
+place = """
+[Position]
+Location: Mountaintops of the Giants - Freezing Lake
+Closest Site of Grace: Freezing Lake
+
+[Rewards]
+Runes: 100000
+
+[Strengths]
+Physical Damage: Slash, Pierce
+Status Effect: Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+"""
+dlc = false
+flag_id = 1254560800
+icon = ""
+
+[[boss]]
+region = """Greaters Mountaintops"""
+name = """[12] Godskin Apostle & Godskin Noble & Spiritcaller Snail"""
+place = """
+[Position]
+Location: Mountaintops of the Giants - Spiritcaller Cave
+Closest Site of Grace: Spiritcaller Cave
+
+[Requirements]
+Stonesword Key x2
+
+[Rewards]
+Runes: 70000
+
+[Strengths]
+Physical Damage: Unknown
+Elemental Damage: Unknown
+Status Effect: Unknown
+
+[Weaknesses]
+Physical Damage: Unknown
+Elemental Damage: Unknown
+Status Effect: Unknown
+"""
+dlc = false
+flag_id = 31220800
+icon = ""
+
+[[boss]]
+region = """Greaters Mountaintops"""
+name = """[14] Roundtable Knight Vyke"""
+place = """
+[Position]
+Location: Mountaintops of the Giants - Lord Contender's Evergaol
+Closest Site of Grace: First Church of Marika
+
+[Rewards]
+Runes: 75000
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1053560800
+icon = ""
+
+[[boss]]
+region = """Greaters Mountaintops"""
+name = """[12] Ancient Hero of Zamor"""
+place = """
+[Position]
+Location: Mountaintops of the Giants - Giant-Conquering Hero's Grave
+Closest Site of Grace: Giant-Conquering Hero's Grave
+
+[Rewards]
+Runes: 83000
+
+[Strengths]
+Status Effect: Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Fire, Lightning
+"""
+dlc = false
+flag_id = 30170800
+icon = ""
+
+[[boss]]
+region = """Greaters Mountaintops"""
+name = """[14] Fire Giant"""
+place = """
+[Position]
+Location: Mountaintops of the Giants - Flame Peak
+Closest Site of Grace: Foot of the Forge
+
+[Rewards]
+Runes: 180000
+
+[Strengths]
+Elemental Damage: Fire
+Status Effect: Frostbite
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = false
+flag_id = 1052520800
+icon = ""
+
+# Crumbling Farum Azula (3 bosses)
+[[boss]]
+region = """Crumbling Farum Azula"""
+name = """[14] Godskin Duo"""
+place = """
+[Position]
+Location: Crumbling Farum Azula - Dragon Temple Altar
+Closest Site of Grace: Dragon Temple
+
+[Rewards]
+Runes: 170000
+
+[Strengths]
+Physical Damage: Strike
+Elemental Damage: Fire, Holy
+
+[Weaknesses]
+Physical Damage: Slash
+Status Effect: Blood Loss
+"""
+dlc = false
+flag_id = 13000850
+icon = ""
+
+[[boss]]
+region = """Crumbling Farum Azula"""
+name = """[17] Dragonlord Placidusax"""
+place = """
+[Position]
+Location: Crumbling Farum Azula - Timeless Sanctuary
+Closest Site of Grace: Beside the Great Bridge
+
+[Rewards]
+Runes: 280000
+
+[Strengths]
+Status Effect: All Status Effects
+
+[Weaknesses]
+Physical Damage: Pierce
+"""
+dlc = false
+flag_id = 13000830
+icon = ""
+
+[[boss]]
+region = """Crumbling Farum Azula"""
+name = """[15] Beast Clergyman | Maliketh, the Black Blade"""
+place = """
+[Position]
+Location: Crumbling Farum Azula - Heart of Farum Azula
+Closest Site of Grace: Beside the Great Bridge
+
+[Rewards]
+Runes: 220000
+
+[Strengths]
+Elemental Damage: Holy
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 13000800
+icon = ""
+
+# Greater Caelid (25 bosses)
+[[boss]]
+region = """Greater Caelid"""
+name = """[09] Putrid Avatar"""
+place = """
+[Position]
+Location: Caelid - Western Caelid Minor Erdtree
+Closest Site of Grace: Smoldering Church
+
+[Rewards]
+Runes: 9600
+
+[Strengths]
+Elemental Damage: Holy
+Status Effect: Frostbite
+Immune to Poison, Scarlet Rot, Blood Loss
+
+[Weaknesses]
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 1047400800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[07] Erdtree Burial Watchdog (Sword) & Erdtree Burial Watchdog (Scepter)"""
+place = """
+[Position]
+Location: Caelid - Minor Erdtree Catacombs
+Closest Site of Grace: Minor Erdtree Catacombs
+
+[Rewards]
+Runes: 7400
+
+[Strengths]
+Status Effect: Immune to All Status Effects
+
+[Weaknesses]
+Physical Damage: Strike
+"""
+dlc = false
+flag_id = 30140800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[07] Mad Pumpkin Head (Hammer) & Mad Pumpkin Head (Flail)"""
+place = """
+[Position]
+Location: Caelid - Caelem Ruins
+Closest Site of Grace: Caelem Ruins
+
+[Rewards]
+Runes: 6300
+
+[Strengths]
+Physical Damage: Strike
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Lightning
+Status Effect: Blood Loss, Frostbite
+"""
+dlc = false
+flag_id = 1048400800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[07] Putrid Crystalian (Ringblade) & Putrid Crystalian (Spear) & Putrid Crystalian (Staff)"""
+place = """
+[Position]
+Location: Caelid - Sellia Hideaway
+Closest Site of Grace: Sellia Hideaway
+
+[Rewards]
+Runes: 7100
+
+[Strengths]
+Status Effect: Poison
+Immune to Scarlet Rot, Blood Loss
+
+[Weaknesses]
+Physical Damage: Standard, Strike
+"""
+dlc = false
+flag_id = 31110800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[09] Battlemage Hugues"""
+place = """
+[Position]
+Location: Caelid - Sellia Evergaol
+Closest Site of Grace: Dragonbarrow West
+
+[Rewards]
+Runes: 7800
+
+[Strengths]
+Physical Damage: Strike
+Elemental Damage: Magic
+
+[Weaknesses]
+Elemental Damage: Holy
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = false
+flag_id = 1049390850
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[07] Cleanrot Knight (Spear) & Cleanrot Knight (Sickle)"""
+place = """
+[Position]
+Location: Caelid - Abandoned Cave
+Closest Site of Grace: Abandoned Cave
+
+[Rewards]
+Runes: 7000
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Holy
+Status Effect: Immune to Scarlet Rot
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Fire, Lightning
+Status Effect: Sleep
+"""
+dlc = false
+flag_id = 31200800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[07] Magma Wyrm"""
+place = """
+[Position]
+Location: Caelid - Gael Tunnel
+Closest Site of Grace: Gael Tunnel
+
+[Rewards]
+Runes: 7500
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Fire
+Status Effect: Frostbite
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 32070800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[07] Frenzied Duelist"""
+place = """
+[Position]
+Location: Caelid - Gaol Cave
+Closest Site of Grace: Gaol Cave
+
+[Requirements]
+Stonesword Key x2
+
+[Rewards]
+Runes: 6700
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Slash
+Status Effect: Blood Loss
+"""
+dlc = false
+flag_id = 31210800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[11] Decaying Ekzykes"""
+place = """
+[Position]
+Location: Caelid - Cathedral of Dragon Communion Outskirts
+Closest Site of Grace: Cathedral of Dragon Communion
+
+[Rewards]
+Runes: 38000
+
+[Strengths]
+Status Effect: Poison, Scarlet Rot
+
+[Weaknesses]
+Physical Damage: Standard, Slash, Strike
+Elemental Damage: Fire
+Status Effect: Blood Loss, Frostbite
+"""
+dlc = false
+flag_id = 1048370800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[09] Night's Cavalry"""
+place = """
+[Position]
+Location: Caelid - Swamp of Aeonia Outskirts
+Closest Site of Grace: Southern Aeonia Swamp Bank
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 8500
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = false
+flag_id = 1049370800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[09] Death Rite Bird"""
+place = """
+[Position]
+Location: Caelid - Swamp of Aeonia Outskirts
+Closest Site of Grace: Southern Aeonia Swamp Bank
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 15000
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 1049370850
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[09] Commander O'Neil"""
+place = """
+[Position]
+Location: Caelid - Heart of Aeonia
+Closest Site of Grace: Inner Aeonia
+
+[Rewards]
+Runes: 12000
+
+[Strengths]
+Physical Damage: Slash
+Status Effect: Immune to Scarlet Rot
+
+[Weaknesses]
+Physical Damage: Pierce
+"""
+dlc = false
+flag_id = 1049380800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[07] Fallingstar Beast"""
+place = """
+[Position]
+Location: Caelid - Sellia Crystal Tunnel
+Closest Site of Grace: Sellia Crystal Tunnel
+
+[Rewards]
+Runes: 7600
+
+[Strengths]
+Physical Damage: Standard, Slash, Strike, Pierce
+Status Effect: Immune to Blood Loss, Frostbite
+
+[Weaknesses]
+Elemental Damage: Magic, Fire, Lightning, Holy
+"""
+dlc = false
+flag_id = 32080800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[07] Nox Monk & Nox Swordstress"""
+place = """
+[Position]
+Location: Caelid - Sellia
+Closest Site of Grace: Sellia Under-Stair
+
+[Requirements]
+The three flames in the braziers must be activated.
+
+[Rewards]
+Runes: 6400
+
+[Strengths]
+Elemental Damage: Magic
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 1049390800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[07] Cemetery Shade"""
+place = """
+[Position]
+Location: Caelid - Caelid Catacombs
+Closest Site of Grace: Caelid Catacombs
+
+[Rewards]
+Runes: 6800
+
+[Strengths]
+Physical Damage: Pierce
+Status Effect: Immune to All Status Effects
+
+[Weaknesses]
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 30150800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[10] Starscourge Radahn"""
+place = """
+[Position]
+Location: Caelid - Radahn Festival
+Closest Site of Grace: Redmane Castle Plaza
+
+[Rewards]
+Runes: 70000
+
+[Strengths]
+Elemental Damage: Holy
+
+[Weaknesses]
+Physical Damage: Pierce
+Status Effect: Scarlet Rot
+"""
+dlc = false
+flag_id = 1252380800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[08] Crucible Knight & Misbegotten Warrior"""
+place = """
+[Position]
+Location: Caelid - Redmane Castle Plaza
+Closest Site of Grace: Chamber Outside the Plaza
+
+[Rewards]
+Runes: 16000
+
+<Crucible Knight>
+ [Strengths]
+ Status Effect: Immune to Blood Loss
+
+ [Weaknesses]
+ Elemental Damage: Fire, Lightning
+
+<Misbegotten Warrior>
+ [Strengths]
+ None
+
+ [Weaknesses]
+ Physical Damage: Slash
+ Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 1051360800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[15] Putrid Tree Spirit"""
+place = """
+[Position]
+Location: Caelid - War-Dead Catacombs
+Closest Site of Grace: War-Dead Catacombs
+
+[Rewards]
+Runes: 64000
+
+[Strengths]
+Elemental Damage: Holy
+
+[Weaknesses]
+Elemental Damage: Fire
+Status Effect: Frostbite
+"""
+dlc = false
+flag_id = 30160800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[17] Bell Bearing Hunter"""
+place = """
+[Position]
+Location: Greyoll's Dragonbarrow - Isolated Merchant's Shack
+Closest Site of Grace: Isolated Merchant's Shack
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 50000
+
+[Strengths]
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 1048410800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[15] Godskin Apostle"""
+place = """
+[Position]
+Location: Greyoll's Dragonbarrow - Divine Tower of Caelid
+Closest Site of Grace: Divine Tower of Caelid: Basement
+
+[Rewards]
+Runes: 94000
+
+[Strengths]
+Physical Damage: Strike
+Elemental Damage: Fire, Holy
+
+[Weaknesses]
+Physical Damage: Slash
+Status Effect: Blood Loss
+"""
+dlc = false
+flag_id = 34130800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[15] Beastman of Farum Azula (Cleaver) & Beastman of Farum Azula (Throwing Knife)"""
+place = """
+[Position]
+Location: Greyoll's Dragonbarrow - Dragonbarrow Cave
+Closest Site of Grace: Dragonbarrow Cave
+
+[Rewards]
+Runes: 65000
+
+[Strengths]
+Elemental Damage: Lightning
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Fire
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = false
+flag_id = 31100800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[17] Putrid Avatar"""
+place = """
+[Position]
+Location: Greyoll's Dragonbarrow - Eastern Caelid Minor Erdtree
+Closest Site of Grace: Fort Faroth
+
+[Rewards]
+Runes: 91000
+
+[Strengths]
+Elemental Damage: Holy
+Status Effect: Frostbite
+Immune to Poison, Scarlet Rot, Blood Loss
+
+[Weaknesses]
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 1051400800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[17] Flying Dragon Greyll"""
+place = """
+[Position]
+Location: Greyoll's Dragonbarrow - Farum Greatbridge
+Closest Site of Grace: Farum Greatbridge
+
+[Rewards]
+Runes: 80000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Pierce
+"""
+dlc = false
+flag_id = 1052410800
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[17] Night's Cavalry"""
+place = """
+[Position]
+Location: Greyoll's Dragonbarrow - Lenne's Rise Bridge
+Closest Site of Grace: Lenne's Rise
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 42000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = false
+flag_id = 1052410850
+icon = ""
+
+[[boss]]
+region = """Greater Caelid"""
+name = """[17] Black Blade Kindred"""
+place = """
+[Position]
+Location: Greyoll's Dragonbarrow - Bestial Sanctum
+Closest Site of Grace: Farum Greatbridge
+
+[Rewards]
+Runes: 88000
+
+[Strengths]
+Physical Damage: Slash, Pierce
+Elemental Damage: Holy
+Immune to All Status Effects
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Magic
+"""
+dlc = false
+flag_id = 1051430800
+icon = ""
+
+# Greater Siofra (5 bosses)
+[[boss]]
+region = """Greater Siofra"""
+name = """[06] Ancestor Spirit"""
+place = """
+[Position]
+Location: Siofra River - Hallowhorn Grounds
+Closest Site of Grace: Siofra River Bank
+
+[Requirements]
+You must light all eight obelisks.
+
+[Rewards]
+Runes: 13000
+
+[Strengths]
+Elemental Damage: Magic
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire, Holy
+"""
+dlc = false
+flag_id = 12080800
+icon = ""
+
+[[boss]]
+region = """Greater Siofra"""
+name = """[11] Dragonkin Soldier"""
+place = """
+[Position]
+Location: Siofra River - Siofra River Waterfall
+Closest Site of Grace: Worshippers' Woods
+
+[Rewards]
+Runes: 16000
+
+[Strengths]
+Elemental Damage: Lightning
+Status Effect: Frostbite
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = false
+flag_id = 12020830
+icon = ""
+
+[[boss]]
+region = """Greater Siofra"""
+name = """[09] Mimic Tear"""
+place = """
+[Position]
+Location: Nokron, Eternal City - Temple of the Mimic Tear
+Closest Site of Grace: Nokron, Eternal City
+
+[Requirements]
+You must kill Starscourge Radahn, to access Nokron.
+
+[Rewards]
+Runes: 10000
+
+[Strengths]
+Status Effect: Unknown
+
+[Weaknesses]
+Elemental Damage: Lightning
+Status Effect: Unknown
+"""
+dlc = false
+flag_id = 12020850
+icon = ""
+
+[[boss]]
+region = """Greater Siofra"""
+name = """[09] Regal Ancestor Spirit"""
+place = """
+[Position]
+Location: Nokron, Eternal City - Hallowhorn Grounds
+Closest Site of Grace: Ancestral Woods
+
+[Requirements]
+You must light all six obelisks.
+
+[Rewards]
+Runes: 24000
+
+[Strengths]
+Elemental Damage: Magic
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire, Holy
+"""
+dlc = false
+flag_id = 12090800
+icon = ""
+
+[[boss]]
+region = """Greater Siofra"""
+name = """[09] Valiant Gargoyle & Valiant Gargoyle (Twinblade)"""
+place = """
+[Position]
+Location: Nokron, Eternal City - Great Waterfall Basin
+Closest Site of Grace: Aqueduct-Facing Cliffs
+
+[Rewards]
+Runes: 30000
+
+[Strengths]
+Physical Damage: Slash, Pierce
+Status Effect: Immune to All Status Effects
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Magic
+"""
+dlc = false
+flag_id = 12020800
+icon = ""
+
+# Deeproot Depths (3 bosses)
+[[boss]]
+region = """Deeproot Depths"""
+name = """[11] Fia's Champion & Sorcerer Rogier & Lionel the Lionhearted"""
+place = """
+[Position]
+Location: Deeproot Depths - Prince of Death's Throne
+Closest Site of Grace: Across the Roots
+
+[Rewards]
+Runes: 40000
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 12030800
+icon = ""
+
+[[boss]]
+region = """Deeproot Depths"""
+name = """[11] Lichdragon Fortissax"""
+place = """
+[Position]
+Location: Deeproot Depths - Deathbed Dream
+Closest Site of Grace: Prince of Death's Throne
+
+[Requirements]
+You must give the Cursemark of Death to Fia in Deeproot Depths.
+
+[Rewards]
+Runes: 90000
+
+[Strengths]
+Elemental Damage: Lightning, Holy
+
+[Weaknesses]
+Physical Damage: Pierce
+"""
+dlc = false
+flag_id = 12030850
+icon = ""
+
+[[boss]]
+region = """Deeproot Depths"""
+name = """[13] Crucible Knight Siluria"""
+place = """
+[Position]
+Location: Deeproot Depths - Ancient Trunk
+Closest Site of Grace: The Nameless Eternal City
+
+[Rewards]
+Runes: 25000
+
+[Strengths]
+Status Effect: Immune to Blood Loss
+
+[Weaknesses]
+Elemental Damage: Fire, Lightning
+"""
+dlc = false
+flag_id = 12030390
+icon = ""
+
+# Greater Ainsel (3 bosses)
+[[boss]]
+region = """Greater Ainsel"""
+name = """[05] Dragonkin Soldier of Nokstella"""
+place = """
+[Position]
+Location: Ainsel River - Throne of the Giant Corpse
+Closest Site of Grace: Ainsel River Downstream
+
+[Rewards]
+Runes: 12000
+
+[Strengths]
+Elemental Damage: Lightning
+Status Effect: Frostbite
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = false
+flag_id = 12010800
+icon = ""
+
+[[boss]]
+region = """Greater Ainsel"""
+name = """[13] Dragonkin Soldier"""
+place = """
+[Position]
+Location: Lake of Rot
+Closest Site of Grace: Lake of Rot Shoreside
+
+[Rewards]
+Runes: 58000
+
+[Strengths]
+Elemental Damage: Lightning
+Status Effect: Frostbite
+Immune to Scarlet Rot
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = false
+flag_id = 12010850
+icon = ""
+
+[[boss]]
+region = """Greater Ainsel"""
+name = """[11] Astel, Naturalborn of the Void"""
+place = """
+[Position]
+Location: Lake of Rot - Cave of the Naturalborn
+Closest Site of Grace: Grand Cloister
+
+[Rewards]
+Runes: 80000
+
+[Strengths]
+Status Effect: Immune to Frostbite
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 12040800
+icon = ""
+
+# Moonlight Altar (2 bosses)
+[[boss]]
+region = """Moonlight Altar"""
+name = """[17] Glintstone Dragon Adula"""
+place = """
+[Position]
+Location: Moonlight Altar - Cathedral of Manus Celes
+Closest Site of Grace: Moonlight Altar
+
+[Rewards]
+Runes: 120000
+
+[Strengths]
+Elemental Damage: Magic
+
+[Weaknesses]
+Physical Damage: Pierce
+"""
+dlc = false
+flag_id = 1034420800
+icon = ""
+
+[[boss]]
+region = """Moonlight Altar"""
+name = """[15] Alecto, Black Knife Ringleader"""
+place = """
+[Position]
+Location: Moonlight Altar - Ringleader's Evergaol
+Closest Site of Grace: Moonlight Altar
+
+[Rewards]
+Runes: 80000
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Holy
+Immune to Poison, Scarlet Rot, Blood Loss
+
+[Weaknesses]
+Status Effect: Frostbite
+"""
+dlc = false
+flag_id = 1033420800
+icon = ""
+
+# Mohgwyn Palace (1 boss)
+[[boss]]
+region = """Mohgwyn Palace"""
+name = """[18] Mohg, Lord of Blood"""
+place = """
+[Position]
+Location: Mohgwyn Palace - Mohgwyn Audience
+Closest Site of Grace: Dynasty Mausoleum Midpoint
+
+[Rewards]
+Runes: 420000
+
+[Strengths]
+Elemental Damage: Fire
+
+[Weaknesses]
+Status Effect: Blood Loss
+"""
+dlc = false
+flag_id = 12050800
+icon = ""
+
+# Greater Snowfields (10 bosses)
+[[boss]]
+region = """Greaters Snowfields"""
+name = """[16] Stray Mimic Tear"""
+place = """
+[Position]
+Location: Consecrated Snowfield - Hidden Path to the Haligtree
+Closest Site of Grace: Hidden Path to the Haligtree
+
+[Rewards]
+Runes: 50000
+
+[Strengths]
+Status Effect: Unknown
+
+[Weaknesses]
+Elemental Damage: Lightning
+Status Effect: Unknown
+"""
+dlc = false
+flag_id = 30200800
+icon = ""
+
+[[boss]]
+region = """Greaters Snowfields"""
+name = """[16] Putrid Grave Warden Duelist"""
+place = """
+[Position]
+Location: Consecrated Snowfield - Consecrated Snowfield Catacombs
+Closest Site of Grace: Consecrated Snowfield Catacombs
+
+[Rewards]
+Runes: 78000
+
+[Strengths]
+Elemental Damage: Poison, Scarlet Rot
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire
+Status Effect: Blood Loss
+"""
+dlc = false
+flag_id = 30190800
+icon = ""
+
+[[boss]]
+region = """Greaters Snowfields"""
+name = """[18] Great Wyrm Theodorix"""
+place = """
+[Position]
+Location: Consecrated Snowfield - Consecrated Snowfield Waterfall
+Closest Site of Grace: Cave of the Forlorn
+
+[Rewards]
+Runes: 180000
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Fire
+Status Effect: Frostbite
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 1050560800
+icon = ""
+
+[[boss]]
+region = """Greaters Snowfields"""
+name = """[16] Misbegotten Crusader"""
+place = """
+[Position]
+Location: Consecrated Snowfield - Cave of the Forlorn
+Closest Site of Grace: Cave of the Forlorn
+
+[Requirements]
+Stonesword Key x2
+
+[Rewards]
+Runes: 93000
+
+[Strengths]
+Elemental Damage: Holy
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 31120800
+icon = ""
+
+[[boss]]
+region = """Greaters Snowfields"""
+name = """[18] Putrid Avatar"""
+place = """
+[Position]
+Location: Consecrated Snowfield - Consecrated Snowfield Minor Erdtree
+Closest Site of Grace: Ordina, Liturgical Town
+
+[Rewards]
+Runes: 160000
+
+[Strengths]
+Elemental Damage: Holy
+Status Effect: Frostbite
+Immune to Poison, Scarlet Rot, Blood Loss
+
+[Weaknesses]
+Elemental Damage: Fire
+"""
+dlc = false
+flag_id = 1050570850
+icon = ""
+
+[[boss]]
+region = """Greaters Snowfields"""
+name = """[18] Death Rite Bird"""
+place = """
+[Position]
+Location: Consecrated Snowfield - Frozen River Mouth
+Closest Site of Grace: Apostate Derelict
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 220000
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = false
+flag_id = 1048570800
+icon = ""
+
+[[boss]]
+region = """Greaters Snowfields"""
+name = """[18] Night's Cavalry (Glaive) & Night's Cavalry (Flail)"""
+place = """
+[Position]
+Location: Consecrated Snowfield - Inner Consecrated Snowfield Caravan
+Closest Site of Grace: Inner Consecrated Snowfield
+
+[Requirements]
+Appears only at night
+
+[Rewards]
+Runes: 84000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = false
+flag_id = 1248550800
+icon = ""
+
+[[boss]]
+region = """Greaters Snowfields"""
+name = """[16] Astel, Stars of Darkness"""
+place = """
+[Position]
+Location: Consecrated Snowfield - Yelough Anix Tunnel
+Closest Site of Grace: Yelough Anix Tunnel
+
+[Rewards]
+Runes: 120000
+
+[Strengths]
+Status Effect: Immune to Frostbite
+
+[Weaknesses]
+None
+"""
+dlc = false
+flag_id = 32110800
+icon = ""
+
+[[boss]]
+region = """Greaters Snowfields"""
+name = """[18] Loretta, Knight of the Haligtree"""
+place = """
+[Position]
+Location: Miquella's Haligtree - Haligtree Promenade
+Closest Site of Grace: Haligtree Town
+
+[Rewards]
+Runes: 200000
+
+[Strengths]
+Elemental Damage: Magic, Fire
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 15000850
+icon = ""
+
+[[boss]]
+region = """Greaters Snowfields"""
+name = """[20] Malenia, Blade of Miquella | Malenia, Goddess of Rot"""
+place = """
+[Position]
+Location: Elphael, Brace of the Haligtree
+Closest Site of Grace: Haligtree Roots
+
+[Rewards]
+Runes: 480000
+
+[Strengths]
+Elemental Damage: Holy
+Status Effect: Poison, Scarlet Rot
+
+[Weaknesses]
+Elemental Damage: Fire
+Status Effect: Blood Loss, Frostbite
+"""
+dlc = false
+flag_id = 15000800
+icon = ""
+
+# Leyndell, Ashen Capital (3 bosses)
+[[boss]]
+region = """Leyndell, Ashen Capital"""
+name = """[15] Sir Gideon Ofnir, the All-Knowing"""
+place = """
+[Position]
+Location: Leyndell, Ashen Capital - Erdtree Sanctuary
+Closest Site of Grace: Leyndell, Capital of Ash
+
+[Rewards]
+Runes: 150000
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = false
+flag_id = 11050850
+icon = ""
+
+[[boss]]
+region = """Leyndell, Ashen Capital"""
+name = """[16] Godfrey, First Elden Lord | Hoarah Loux, Warrior"""
+place = """
+[Position]
+Location: Leyndell, Ashen Capital - Elden Throne
+Closest Site of Grace: Queen's Bedchamber
+
+[Rewards]
+Runes: 300000
+
+<Godfrey, First Elden Lord>
+ [Strengths]
+ Elemental Damage: Holy
+ Status Effect: Blood Loss, Frostbite
+
+ [Weaknesses]
+ Physical Damage: Pierce
+ Elemental Damage: Lightning
+
+<Hoarah Loux, Warrior>
+ [Strengths]
+ Elemental Damage: Holy
+ Status Effect: Blood Loss, Frostbite
+
+ [Weaknesses]
+ Physical Damage: Slash
+"""
+dlc = false
+flag_id = 11050800
+icon = ""
+
+[[boss]]
+region = """Leyndell, Ashen Capital"""
+name = """[17] Radagon of the Golden Order | Elden Beast"""
+place = """
+[Position]
+Location: Stone Platform
+Closest Site of Grace: Elden Throne
+
+[Rewards]
+Runes: 500000
+
+<Radagon of the Golden Order>
+ [Strengths]
+ Elemental Damage: Holy
+ Status Effect: Immune to Blood Loss
+
+ [Weaknesses]
+ Physical Damage: Strike
+ Elemental Damage: Fire
+
+<Elden Beast>
+ [Strengths]
+ Elemental Damage: Holy
+ Status Effect: Immune to All Status Effects
+
+ [Weaknesses]
+ None
+"""
+dlc = false
+flag_id = 19000800
+icon = ""
+
+# Greater Gravesite (7 bosses)
+[[boss]]
+region = """Greater Gravesite"""
+name = """[21] Knight of the Solitary Gaol"""
+place = """
+[Position]
+Location: Gravesite Plain - Western Nameless Mausoleum
+Closest Site of Grace: Scorched Ruins
+
+[Rewards]
+Runes: 70000
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = true
+flag_id = 2046410800
+icon = ""
+
+[[boss]]
+region = """Greater Gravesite"""
+name = """[23] Ghostflame Dragon"""
+place = """
+[Position]
+Location: Gravesite Plain - Lake North of the Greatbridge
+Closest Site of Grace: Greatbridge, North
+
+[Rewards]
+Runes: 100000
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Magic
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = true
+flag_id = 2045440800
+icon = ""
+
+[[boss]]
+region = """Greater Gravesite"""
+name = """[21] Demi-Human Swordmaster Onze"""
+place = """
+[Position]
+Location: Gravesite Plain - Belurat Gaol
+Closest Site of Grace: Belurat Gaol
+
+[Rewards]
+Runes: 80000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = true
+flag_id = 41000800
+icon = ""
+
+[[boss]]
+region = """Greater Gravesite"""
+name = """[23] Death Knight"""
+place = """
+[Position]
+Location: Gravesite Plain - Fog Rift Catacombs
+Closest Site of Grace: Fog Rift Catacombs
+
+[Rewards]
+Runes: 110000
+
+[Strengths]
+Status Effect: Immune to Blood Loss
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Holy
+"""
+dlc = true
+flag_id = 40000800
+icon = ""
+
+[[boss]]
+region = """Greater Gravesite"""
+name = """[23] Ancient Dragon-Man"""
+place = """
+[Position]
+Location: Gravesite Plain - Dragon's Pit
+Closest Site of Grace: Dragon's Pit
+
+[Rewards]
+Runes: 130000
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = true
+flag_id = 43010800
+icon = ""
+
+[[boss]]
+region = """Greater Gravesite"""
+name = """[26] Rellana, Twin Moon Knight"""
+place = """
+[Position]
+Location: Gravesite Plain - Castle Ensis
+Closest Site of Grace: Castle-Lord's Chamber
+
+[Rewards]
+Runes: 240000
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Magic
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+"""
+dlc = true
+flag_id = 2048440800
+icon = ""
+
+[[boss]]
+region = """Greater Gravesite"""
+name = """[25] Chief Bloodfiend"""
+place = """
+[Position]
+Location: Gravesite Plain - Rivermouth Cave
+Closest Site of Grace: Rivermouth Cave
+
+[Rewards]
+Runes: 80000
+
+[Strengths]
+Elemental Damage: Fire
+Status Effect: Blood Loss
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = true
+flag_id = 43000800
+icon = ""
+
+# Greater Cerulean (4 bosses)
+[[boss]]
+region = """Greater Cerulean"""
+name = """[26] Ghostflame Dragon"""
+place = """
+[Position]
+Location: Cerulean Coast - Cerulean Coast Blue Flower Garden
+Closest Site of Grace: Cerulean Coast
+
+[Rewards]
+Runes: 120000
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Magic
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = true
+flag_id = 2048380850
+icon = ""
+
+[[boss]]
+region = """Greater Cerulean"""
+name = """[26] Demi-Human Queen Marigga"""
+place = """
+[Position]
+Location: Cerulean Coast - Cerulean Coast Shore
+Closest Site of Grace: Cerulean Coast West
+
+[Rewards]
+Runes: 100000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire
+Status Effect: Poison, Scarlet Rot
+"""
+dlc = true
+flag_id = 2046400800
+icon = ""
+
+[[boss]]
+region = """Greater Cerulean"""
+name = """[24] Dancer of Ranah"""
+place = """
+[Position]
+Location: Cerulean Coast - Southern Nameless Mausoleum
+Closest Site of Grace: Cerulean Coast West
+
+[Rewards]
+Runes: 80000
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = true
+flag_id = 2046380800
+icon = ""
+
+[[boss]]
+region = """Greater Cerulean"""
+name = """[28] Putrescent Knight"""
+place = """
+[Position]
+Location: Stone Coffin Fissure - Garden of Deep Purple
+Closest Site of Grace: Fissure Depths
+
+[Requirements]
+The entrance to the fissure will be locked until Miquella's great rune is broken.
+
+[Rewards]
+Runes: 220000
+
+[Strengths]
+Physical Damage: Slash, Pierce
+Elemental Damage: Magic
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = true
+flag_id = 22000800
+icon = ""
+
+# Greater Scadu (17 bosses)
+[[boss]]
+region = """Greater Scadu"""
+name = """[27] Black Knight Garrew"""
+place = """
+[Position]
+Location: Scadu Altus - Fog Rift Fort
+Closest Site of Grace: Scadu Altus, West
+
+[Rewards]
+Runes: 80000
+
+[Strengths]
+Physical Damage: Slash
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+"""
+dlc = true
+flag_id = 2047450800
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[27] Ralva the Great Red Bear"""
+place = """
+[Position]
+Location: Scadu Altus - Scadu Altus Lake
+Closest Site of Grace: Highroad Cross
+
+[Rewards]
+Runes: 180000
+
+[Strengths]
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire
+"""
+dlc = true
+flag_id = 2049450800
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[25] Dryleaf Dane"""
+place = """
+[Position]
+Location: Scadu Altus - Moorth Ruins
+Closest Site of Grace: Moorth Ruins
+
+[Rewards]
+Runes: 3000
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = true
+flag_id = 2049440800
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[27] Ghostflame Dragon"""
+place = """
+[Position]
+Location: Scadu Altus - Moorth Outskirts
+Closest Site of Grace: Moorth Highway, South
+
+[Rewards]
+Runes: 120000
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Magic
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = true
+flag_id = 2049430800
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[27] Black Knight Edredd"""
+place = """
+[Position]
+Location: Scadu Altus - Fort of Reprimand
+Closest Site of Grace: Fort of Reprimand
+
+[Rewards]
+Runes: 80000
+
+[Strengths]
+Physical Damage: Slash
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+"""
+dlc = true
+flag_id = 2049430850
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[25] Curseblade Labirith"""
+place = """
+[Position]
+Location: Scadu Altus - Bonny Gaol
+Closest Site of Grace: Bonny Gaol
+
+[Rewards]
+Runes: 100000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = true
+flag_id = 41010800
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[27] Golden Hippopotamus"""
+place = """
+[Position]
+Location: Shadow Keep - Main Gate Plaza
+Closest Site of Grace: Shadow Keep Main Gate
+
+[Rewards]
+Runes: 200000
+
+[Strengths]
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire, Lightning
+"""
+dlc = true
+flag_id = 21000850
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[30] Messmer the Impaler | Base Serpent Messmer"""
+place = """
+[Position]
+Location: Shadow Keep - Specimen Storehouse
+Closest Site of Grace: Dark Chamber Entrance
+
+[Rewards]
+Runes: 400000
+
+[Strengths]
+Elemental Damage: Fire
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Holy
+Status Effect: Frostbite
+"""
+dlc = true
+flag_id = 21010800
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[28] Scadutree Avatar"""
+place = """
+[Position]
+Location: Shadow Keep - Scadutree Base
+Closest Site of Grace: Tree-Worship Sanctum
+
+[Rewards]
+Runes: 260000
+
+[Strengths]
+Elemental Damage: Magic, Holy
+Status Effect: Immune to Blood Loss
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Fire
+Status Effect: Frostbite
+"""
+dlc = true
+flag_id = 2050480800
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[29] Commander Gaius"""
+place = """
+[Position]
+Location: Shadow Keep - Scaduview
+Closest Site of Grace: Shadow Keep, Back Gate
+
+[Rewards]
+Runes: 230000
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Magic
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Elemental Damage: Holy
+"""
+dlc = true
+flag_id = 2049480800
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[32] Tree Sentinel n°1"""
+place = """
+[Position]
+Location: Hinterland - Hinterland Road
+Closest Site of Grace: Hinterland
+
+[Rewards]
+Runes: 120000
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Fire, Holy
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = true
+flag_id = 2050470800
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[32] Tree Sentinel n°2"""
+place = """
+[Position]
+Location: Hinterland - Hinterland Bridge
+Closest Site of Grace: Hinterland Bridge
+
+[Rewards]
+Runes: 120000
+
+[Strengths]
+Physical Damage: Slash
+Elemental Damage: Fire, Holy
+Status Effect: Blood Loss, Frostbite
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = true
+flag_id = 2050480860
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[32] Fallingstar Beast"""
+place = """
+[Position]
+Location: Hinterland - Hinterland Starfall Crater
+Closest Site of Grace: Fingerstone Hill
+
+[Rewards]
+Runes: 170000
+
+[Strengths]
+Physical Damage: Standard, Slash, Strike, Pierce
+Status Effect: Immune to Blood Loss, Frostbite
+
+[Weaknesses]
+Elemental Damage: Magic, Fire, Lightning, Holy
+"""
+dlc = true
+flag_id = 2052480800
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[25] Count Ymir, Mother of Fingers"""
+place = """
+[Position]
+Location: Cathedral of Manus Metyr
+Closest Site of Grace: Cathedral of Manus Metyr
+
+[Rewards]
+Runes: 210000
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = true
+flag_id = 2051450800
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[32] Metyr, Mother of Fingers"""
+place = """
+[Position]
+Location: Finger Birthing Grounds
+Closest Site of Grace: Cathedral of Manus Metyr
+
+[Rewards]
+Runes: 420000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Slash
+Status Effect: Blood Loss
+"""
+dlc = true
+flag_id = 25000800
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[28] Rakshasa"""
+place = """
+[Position]
+Location: Recluses' River - Eastern Nameless Mausoleum
+Closest Site of Grace: Recluses' River Downstream
+
+[Rewards]
+Runes: 90000
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = true
+flag_id = 2051440800
+icon = ""
+
+[[boss]]
+region = """Greater Scadu"""
+name = """[31] Jori, Elder Inquisitor"""
+place = """
+[Position]
+Location: Recluses' River - Darklight Catacombs
+Closest Site of Grace: Darklight Catacombs
+
+[Rewards]
+Runes: 260000
+
+[Strengths]
+Physical Damage: Standard, Strike
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire
+"""
+dlc = true
+flag_id = 2052430800
+icon = ""
+
+# Abyssal Woods (1 boss)
+[[boss]]
+region = """Abyssal Woods"""
+name = """[32] Midra, Lord of Frenzied Flame"""
+place = """
+[Position]
+Location: Abyssal Woods - Midra's Manse
+Closest Site of Grace: Second Floor Chamber
+
+[Rewards]
+Runes: 410000
+
+[Strengths]
+Elemental Damage: Fire
+Status Effect: Poison, Scarlet Rot
+
+[Weaknesses]
+Physical Damage: Slash
+"""
+dlc = true
+flag_id = 28000800
+icon = ""
+
+# Greaters Jagged Peak (6 bosses)
+[[boss]]
+region = """Greaters Jagged Peak"""
+name = """[28] Jagged Peak Drake"""
+place = """
+[Position]
+Location: Foot of the Jagged Peak - Jagged Peak's Pond
+Closest Site of Grace: Dragon's Pit Terminus
+
+[Rewards]
+Runes: 90000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Pierce
+"""
+dlc = true
+flag_id = 2049410800
+icon = ""
+
+[[boss]]
+region = """Greaters Jagged Peak"""
+name = """[28] Death Rite Bird"""
+place = """
+[Position]
+Location: Charo's Hidden Grave - Charo's Hidden Grave Graveyard
+Closest Site of Grace: Charo's Hidden Grave
+
+[Rewards]
+Runes: 230000
+
+[Strengths]
+Physical Damage: Pierce
+Elemental Damage: Lightning
+Status Effect: Immune to Poison, Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Strike
+Elemental Damage: Holy
+"""
+dlc = true
+flag_id = 2047390800
+icon = ""
+
+[[boss]]
+region = """Greaters Jagged Peak"""
+name = """[26] Lamenter"""
+place = """
+[Position]
+Location: Charo's Hidden Grave - Lamenter's Gaol
+Closest Site of Grace: Lamenter's Gaol
+
+[Rewards]
+Runes: 160000
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = true
+flag_id = 41020800
+icon = ""
+
+[[boss]]
+region = """Greaters Jagged Peak"""
+name = """[33] Jagged Peak Drake"""
+place = """
+[Position]
+Location: Jagged Peak - Jagged Peak Battlefield
+Closest Site of Grace: Foot of the Jagged Peak
+
+[Rewards]
+Runes: 120000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Pierce
+"""
+dlc = true
+flag_id = 2052400800
+icon = ""
+
+[[boss]]
+region = """Greaters Jagged Peak"""
+name = """[33] Ancient Dragon Senessax"""
+place = """
+[Position]
+Location: Jagged Peak - Jagged Peak Mountainside Pathway
+Closest Site of Grace: Jagged Peak Mountainside
+
+[Rewards]
+Runes: 200000
+
+[Strengths]
+Elemental Damage: Lightning
+
+[Weaknesses]
+Physical Damage: Pierce
+"""
+dlc = true
+flag_id = 2054390850
+icon = ""
+
+[[boss]]
+region = """Greaters Jagged Peak"""
+name = """[34] Bayle the Dread"""
+place = """
+[Position]
+Location: Jagged Peak - Rest of the Dread Dragon
+Closest Site of Grace: Jagged Peak Summit
+
+[Rewards]
+Runes: 490000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Pierce
+"""
+dlc = true
+flag_id = 2054390800
+icon = ""
+
+# Greater Rauh (5 bosses)
+[[boss]]
+region = """Greater Rauh"""
+name = """[26] Red Bear"""
+place = """
+[Position]
+Location: Rauh Base - Northern Nameless Mausoleum
+Closest Site of Grace: Ancient Ruins Base
+
+[Rewards]
+Runes: 80000
+
+[Strengths]
+None
+
+[Weaknesses]
+Elemental Damage: Lightning
+"""
+dlc = true
+flag_id = 2046450800
+icon = ""
+
+[[boss]]
+region = """Greater Rauh"""
+name = """[28] Rugalea the Great Red Bear"""
+place = """
+[Position]
+Location: Rauh Base - Rauh Base, Bear Woods
+Closest Site of Grace: Ravine North
+
+[Rewards]
+Runes: 210000
+
+[Strengths]
+Elemental Damage: Blood Loss, Frostbite
+
+[Weaknesses]
+Physical Damage: Slash
+Elemental Damage: Fire
+"""
+dlc = true
+flag_id = 2044470800
+icon = ""
+
+[[boss]]
+region = """Greater Rauh"""
+name = """[26] Death Knight"""
+place = """
+[Position]
+Location: Rauh Base - Scorpion River Catacombs
+Closest Site of Grace: Scorpion River Catacombs
+
+[Rewards]
+Runes: 130000
+
+[Strengths]
+Status Effect: Immune to Blood Loss
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Holy
+"""
+dlc = true
+flag_id = 40010800
+icon = ""
+
+[[boss]]
+region = """Greater Rauh"""
+name = """[32] Divine Beast Dancing Lion"""
+place = """
+[Position]
+Location: Ancient Ruins of Rauh - Independent Ruins
+Closest Site of Grace: Ancient Ruins, Grand Stairway
+
+[Rewards]
+Runes: 180000
+
+[Strengths]
+Elemental Damage: Magic, Lightning, Holy
+Status Effect: Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Fire
+Status Effect: Scarlet Rot, Blood Loss
+"""
+dlc = true
+flag_id = 2046460800
+icon = ""
+
+[[boss]]
+region = """Greater Rauh"""
+name = """[32] Romina, Saint of the Bud"""
+place = """
+[Position]
+Location: Ancient Ruins of Rauh - Church of the Bud
+Closest Site of Grace: Church of the Bud, Main Entrance
+
+[Rewards]
+Runes: 380000
+
+[Strengths]
+Physical Damage: Slash
+Status Effect: Immune to Poison, Scarlet Rot
+
+[Weaknesses]
+Elemental Damage: Fire
+Status Effect: Frostbite
+"""
+dlc = true
+flag_id = 2044450800
+icon = ""
+
+# Belurat & Enir-Ilim (2 boss)
+[[boss]]
+region = """Belurat & Enir-Ilim"""
+name = """[24] Divine Beast Dancing Lion"""
+place = """
+[Position]
+Location: Belurat, Tower Settlement
+Closest Site of Grace: Stagefront
+
+[Rewards]
+Runes: 120000
+
+[Strengths]
+Physical Damage: Standard, Strike
+Status Effect: Frostbite
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Fire
+Status Effect: Scarlet Rot, Blood Loss
+"""
+dlc = true
+flag_id = 20000800
+icon = ""
+
+[[boss]]
+region = """Belurat & Enir-Ilim"""
+name = """[33] Promised Consort Radahn | Radahn, Consort of Miquella"""
+place = """
+[Position]
+Location: Enir-Ilim
+Closest Site of Grace: Divine Gate Front Staircase
+
+[Rewards]
+Runes: 500000
+
+[Strengths]
+None
+
+[Weaknesses]
+Physical Damage: Pierce
+Elemental Damage: Holy (Phase 1)
+Status Effect: Scarlet Rot (Phase 1)
+"""
+dlc = true
+flag_id = 20010800
+icon = ""
+
+
+# Regions
+[[region]]
+name = """Roundtable Hold"""
+subregions = [1110]
+
+[[region]]
+name = """Greater Limgrave"""
+subregions = [1000, 1800, 3000, 3001, 3002, 3004, 3011, 3100, 3101, 3102, 3103, 3115, 3117, 3200, 3201, 3410, 6100, 6101, 6102]
+
+[[region]]
+name = """Greater Liurnia"""
+subregions = [1400, 3003, 3005, 3006, 3104, 3105, 3106, 3202, 3411, 3900, 3920, 6200, 6201]
+
+[[region]]
+name = """Greater Altus"""
+subregions = [1100, 3007, 3008, 3010, 3012, 3013, 3118, 3119, 3204, 3205, 3412, 3414, 3415, 3500, 6300, 6301]
+
+[[region]]
+name = """Mt. Gelmir"""
+subregions = [1600, 3009, 3107, 3109, 6302]
+
+[[region]]
+name = """Greaters Mountaintops"""
+subregions = [3017, 3018, 3122, 6500, 6501, 6502]
+
+[[region]]
+name = """Crumbling Farum Azula"""
+subregions = [1300]
+
+[[region]]
+name = """Greater Caelid"""
+subregions = [3014, 3015, 3016, 3110, 3111, 3120, 3121, 3207, 3208, 3413, 6400, 6401, 6402]
+
+[[region]]
+name = """Greater Siofra"""
+subregions = [1202, 1207, 1208, 1209]
+
+[[region]]
+name = """Deeproot Depths"""
+subregions = [1203]
+
+[[region]]
+name = """Greater Ainsel"""
+subregions = [1201, 1204]
+
+[[region]]
+name = """Moonlight Altar"""
+subregions = [6202]
+
+[[region]]
+name = """Mohgwyn Palace"""
+subregions = [1205]
+
+[[region]]
+name = """Greaters Snowfields"""
+subregions = [1500, 3019, 3020, 3112, 3211, 6503]
+
+[[region]]
+name = """Leyndell, Ashen Capital"""
+subregions = [1105, 1900]
+
+[[region]]
+name = """Greater Gravesite"""
+subregions = [4000, 4100, 4300, 4301, 6800, 6810, 6820]
+
+[[region]]
+name = """Ruined Forge Lava Intake"""
+subregions = [4200]
+
+[[region]]
+name = """Greater Cerulean"""
+subregions = [2200, 6830]
+
+[[region]]
+name = """Greater Scadu"""
+subregions = [2100, 2101, 2102, 2500, 4002, 4101, 6900, 6902, 6903, 6920, 6930]
+
+[[region]]
+name = """Ruined Forge of Starfall Past"""
+subregions = [4202]
+
+[[region]]
+name = """Taylew's Ruined Forge"""
+subregions = [4203]
+
+[[region]]
+name = """Abyssal Woods"""
+subregions = [6860]
+
+[[region]]
+name = """Greaters Jagged Peak"""
+subregions = [4102, 6840, 6841, 6850]
+
+[[region]]
+name = """Greater Rauh"""
+subregions = [4001, 6901, 6940, 6941]
+
+[[region]]
+name = """Belurat & Enir-Ilim"""
+subregions = [2000, 2001]

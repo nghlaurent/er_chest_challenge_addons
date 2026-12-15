@@ -1,0 +1,3449 @@
+# Elden Ring - 210 chests (“Missable” chests + Tarnished Edition chests include)
+# Editor: Kurokiiro (with Smithbox + validation/renaming in-game)
+
+# Region display order
+region_display_order = [
+	"Roundtable Hold",
+	"Limgrave",
+	"Weeping Peninsula",
+	"Stormveil Castle",
+	"Liurnia of the Lakes",
+	"Moonlight Altar",
+	"Academy of Raya Lucaria",
+	"Caelid",
+	"Greyoll's Dragonbarrow",
+	"Altus Plateau",
+	"Capital Outskirts",
+	"Mt. Gelmir",
+	"Leyndell, Royal Capital",
+	"Mountaintops of the Giants",
+	"Crumbling Farum Azula",
+	"Consecrated Snowfield",
+	"Miquella's Haligtree",
+	"Siofra River",
+	"Mohgwyn Dynasty Mausoleum",
+	"Ainsel River",
+	"Deeproot Depths",
+	"Gravesite Plain",
+	"Scadu Altus",
+	"Rauh Base",
+	"Ancient Ruins of Rauh"
+]
+
+# Roundtable Hold (2 chests)
+[[check]]
+region = """Roundtable Hold"""
+name = """Roundtable Hold - Imp Fog Wall #1"""
+place = """
+[Position]
+Behind the first Imp Seal Statue.
+
+[Requirements]
+Requires a Stonesword Key
+
+[Vanilla Rewards]
+- Crepus's Black-Key Crossbow
+- Black-Key Bolt x20
+"""
+dynamic = true
+vanilla_flag = 11107710
+lot_id = 11100710
+
+[[check]]
+region = """Roundtable Hold"""
+name = """Roundtable Hold - Imp Fog Wall #2"""
+place = """
+[Position]
+Behind the second Imp Seal Statue.
+
+[Requirements]
+Requires Stonesword Key x3
+(1 for the first Imp Seal Statue + 2 the second Imp Seal Statue)
+
+[Vanilla Reward]
+- Assassin's Prayerbook
+"""
+dynamic = true
+vanilla_flag = 11107700
+lot_id = 11100700
+
+# Limgrave (15 chests)
+[[check]]
+region = """Limgrave"""
+name = """Deathtouched Catacombs - Boss Arena"""
+place = """
+[Position]
+At the back of the boss arena.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Deathroot
+"""
+dynamic = true
+vanilla_flag = 30117000
+lot_id = 30110000
+
+[[check]]
+region = """Limgrave"""
+name = """Dragon-Burnt Ruins - Cellar"""
+place = """
+[Position]
+Within the basement of a walled-off building on the east side.
+To access, jump over the neighbouring walls with Torrent's double jump.
+Or jump across from the wall of an adjacent building.
+
+[Vanilla Reward]
+- Twinblade
+"""
+dynamic = true
+vanilla_flag = 1043367110
+lot_id = 1043361010
+
+[[check]]
+region = """Limgrave"""
+name = """Fort Haight - Top Floor of the tower"""
+place = """
+[Position]
+Atop the highest tower of Fort Haight.
+
+[Vanilla Reward]
+- Dectus Medallion (Left)
+"""
+dynamic = true
+vanilla_flag = 1046367500
+lot_id = 1046360500
+
+[[check]]
+region = """Limgrave"""
+name = """Gatefront - Upper Platform"""
+place = """
+[Position]
+On a platform within the gate itself.
+Access via a door up on the south side ridge.
+
+[Vanilla Reward]
+- Arrow's Reach Talisman
+"""
+dynamic = true
+vanilla_flag = 1042377300
+lot_id = 1042371300
+
+[[check]]
+region = """Limgrave"""
+name = """Gatefront Ruins - Cellar"""
+place = """
+[Position]
+Inside the Gatefront Ruins Hidden Cellar.
+
+[Vanilla Rewards]
+- Whetstone Knife
+- Ash of War: Storm Stomp
+"""
+dynamic = true
+vanilla_flag = 1042377110
+lot_id = 1042371011
+
+[[check]]
+region = """Limgrave"""
+name = """Gatefront Ruins - Eastern Chariot"""
+place = """
+[Position]
+In the back of the large chariot at the edge of the ruins.
+
+[Vanilla Reward]
+- Flail
+"""
+dynamic = true
+vanilla_flag = 1042377060
+lot_id = 942370060
+
+[[check]]
+region = """Limgrave"""
+name = """Gatefront Ruins - Western Chariot"""
+place = """
+[Position]
+Inside the large chariot by the road.
+
+[Vanilla Reward]
+- Lordsworn's Greatsword
+"""
+dynamic = true
+vanilla_flag = 1042377070
+lot_id = 942370070
+
+[[check]]
+region = """Limgrave"""
+name = """Mistwood Ruins - Cellar"""
+place = """
+[Position]
+Guarded by the sleeping runebear.
+
+[Vanilla Reward]
+- Axe Talisman
+"""
+dynamic = true
+vanilla_flag = 1045377100
+lot_id = 1045371000
+
+[[check]]
+region = """Limgrave"""
+name = """Mistwood Ruins - Small Room"""
+place = """
+[Position]
+In the middle of the Mistwood Ruins, not far from the sleeping runebear.
+
+[Vanilla Reward]
+- Smithing Stone [2]
+"""
+dynamic = true
+vanilla_flag = 1045377010
+lot_id = 1045370010
+
+[[check]]
+region = """Limgrave"""
+name = """Murkwater Cave - Dead-End Tunnel"""
+place = """
+[Position]
+In the dead end with trash mobs.
+
+[Vanilla Reward]
+- Mushroom x5
+"""
+dynamic = true
+vanilla_flag = 31007000
+lot_id = 31000000
+
+[[check]]
+region = """Limgrave"""
+name = """Murkwater Cave - Patches Chest"""
+place = """
+[Position]
+The chest that triggers the fight against Patches.
+
+[Vanilla Rewards]
+- Cloth Garb
+- Cloth Trousers
+"""
+dynamic = true
+vanilla_flag = 31007010
+lot_id = 31000010
+
+[[check]]
+region = """Limgrave"""
+name = """Saintsbridge - Encampment"""
+place = """
+[Position]
+Inside the enemy camp.
+
+[Vanilla Reward]
+- Beast Crest Heater Shield
+"""
+dynamic = true
+vanilla_flag = 1042397900
+lot_id = 1042390900
+
+[[check]]
+region = """Limgrave"""
+name = """Summonwater Village - Imp Fog Wall"""
+place = """
+[Position]
+Behind the Imp Seal Statue.
+
+[Requirements]
+Requires a Stonesword Key
+
+[Vanilla Reward]
+- Green Turtle Talisman
+"""
+dynamic = true
+vanilla_flag = 1045397120
+lot_id = 1045390120
+
+[[check]]
+region = """Limgrave"""
+name = """Waypoint Ruins - Encampment"""
+place = """
+[Position]
+Near the entrance of the enemy camp.
+
+[Vanilla Reward]
+- Great Épée
+"""
+dynamic = true
+vanilla_flag = 1044357900
+lot_id = 1044350900
+
+[[check]]
+region = """Limgrave"""
+name = """Waypoint Ruins - Troll-Drawn Chariot"""
+place = """
+[Position]
+In the back of the chariot that walks north-west over the bridge.
+
+[Vanilla Reward]
+- Greataxe
+"""
+dynamic = true
+vanilla_flag = 1044367200
+lot_id = 944360200
+
+# Weeping Peninsula (9 chests)
+[[check]]
+region = """Weeping Peninsula"""
+name = """Bridge of Sacrifice - Broken Down Chariot"""
+place = """
+[Position]
+In the broken down chariot.
+
+[Vanilla Reward]
+- Morning Star
+"""
+dynamic = true
+vanilla_flag = 1044337210
+lot_id = 1044330210
+
+[[check]]
+region = """Weeping Peninsula"""
+name = """Castle Morne - Top Floor of the backside tower"""
+place = """
+[Position]
+In the lower tower at the very south-west of the castle.
+Accessible via the "Behind the Castle" Site of Grace.
+
+[Vanilla Reward]
+- Twinblade Talisman
+"""
+dynamic = true
+vanilla_flag = 1043317900
+lot_id = 1043310900
+
+[[check]]
+region = """Weeping Peninsula"""
+name = """Castle Morne - Wooden Screens"""
+place = """
+[Position]
+In the armory from the main courtyard
+by climbing the mountain of rubble and entering the area behind.
+
+[Vanilla Reward]
+- Claymore
+"""
+dynamic = true
+vanilla_flag = 1043317910
+lot_id = 1043310910
+
+[[check]]
+region = """Weeping Peninsula"""
+name = """Demi-Human Forest Ruins - Cellar"""
+place = """
+[Position]
+In the cellar underneath Demi-Human Forest Ruins.
+In order to find the entrance you have to hop over a wall,
+easily done using Torrent.
+
+[Vanilla Reward]
+- Shield of the Guilty
+"""
+dynamic = true
+vanilla_flag = 1043347100
+lot_id = 1043340100
+
+[[check]]
+region = """Weeping Peninsula"""
+name = """Earthbore Cave - Entrance"""
+place = """
+[Position]
+Behind the fragile ground, at the beginning of the cavern.
+
+[Vanilla Reward]
+- Pickled Turtle Neck x3
+"""
+dynamic = true
+vanilla_flag = 31017060
+lot_id = 31010100
+
+[[check]]
+region = """Weeping Peninsula"""
+name = """Forest Lookout Tower - Top Floor of the tower"""
+place = """
+[Position]
+At the top of the Forest Lookout Tower.
+
+[Vanilla Reward]
+- Hand Ballista
+"""
+dynamic = true
+vanilla_flag = 1044347100
+lot_id = 1044340100
+
+[[check]]
+region = """Weeping Peninsula"""
+name = """Morne Tunnel - Mining Shack"""
+place = """
+[Position]
+Inside a shack within the tunnel.
+
+[Vanilla Reward]
+- Exalted Flesh
+"""
+dynamic = true
+vanilla_flag = 32007900
+lot_id = 32000900
+
+[[check]]
+region = """Weeping Peninsula"""
+name = """Oridys's Rise - Top Floor of the tower"""
+place = """
+[Position]
+At the top of the Oridys's Rise lookout tower.
+
+[Requirements]
+You need to find and kill the three ghostly tortoises:
+- Found on the path leading up to the tower. To the north of the pedestal.
+- Found in the bushes behind the pedestal (to the left of the staircase)
+- Found in a small pond behind the tower.
+  This tortoise won't be visible, instead you'll need to watch for splashes
+  in the water to find it's location.
+
+[Vanilla Reward]
+- Memory Stone
+"""
+dynamic = true
+vanilla_flag = 60400
+lot_id = 1045330100
+
+[[check]]
+region = """Weeping Peninsula"""
+name = """Tombsward Ruins - Cellar"""
+place = """
+[Position]
+In the underground cellar.
+
+[Vanilla Reward]
+- Winged Scythe
+"""
+dynamic = true
+vanilla_flag = 1042347100
+lot_id = 1042340100
+
+# Stormveil Castle (6 chests)
+[[check]]
+region = """Stormveil Castle"""
+name = """Stormveil Castle - Balcony above the Grafted Scion"""
+place = """
+[Position]
+On a ledge overlooking the room with a Grafted Scion.
+
+[Vanilla Reward]
+- Pickled Turtle Neck x3
+"""
+dynamic = true
+vanilla_flag = 10007960
+lot_id = 10000960
+
+[[check]]
+region = """Stormveil Castle"""
+name = """Stormveil Castle - Banquet Room"""
+place = """
+[Position]
+On the 3rd floor, on a small wooden dais.
+
+[Vanilla Reward]
+- Mimic's Veil
+"""
+dynamic = true
+vanilla_flag = 10007970
+lot_id = 10000970
+
+[[check]]
+region = """Stormveil Castle"""
+name = """Stormveil Castle - Barracks Basement Imp Fog Wall #1"""
+place = """
+[Position]
+In the left chest, after the Imp Fog Wall.
+
+[Requirements]
+Requires a Stonesword Key
+
+[Vanilla Reward]
+- Godslayer's Seal
+"""
+dynamic = true
+vanilla_flag = 10007965
+lot_id = 10000965
+
+[[check]]
+region = """Stormveil Castle"""
+name = """Stormveil Castle - Barracks Basement Imp Fog Wall #2"""
+place = """
+[Position]
+In the right chest, after the Imp Fog Wall.
+
+[Requirements]
+Requires a Stonesword Key
+
+[Vanilla Reward]
+- Godskin Prayerbook
+"""
+dynamic = true
+vanilla_flag = 10007990
+lot_id = 10000990
+
+[[check]]
+region = """Stormveil Castle"""
+name = """Stormveil Castle - Gostoc Trap Room"""
+place = """
+[Position]
+On the 3rd floor, in the corner of the room.
+
+[Vanilla Reward]
+- Curved Sword Talisman
+"""
+dynamic = true
+vanilla_flag = 10007975
+lot_id = 10000975
+
+[[check]]
+region = """Stormveil Castle"""
+name = """Stormveil Castle - Room right of Throne Room (Tarnished)"""
+place = """
+[Position]
+On the right of the throne room past Godrick's boss arena.
+
+[Requirements]
+- Requires the Tarnished Pack DLC
+- Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Spectral Steed Regalia: Tree Sentinel
+"""
+dynamic = true
+vanilla_flag = 60101
+lot_id = 10000995
+
+# Liurnia of the Lakes (33 chests)
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Academy Crystal Cave - Storage Room"""
+place = """
+[Position]
+Right below the trash mob near ledge
+
+[Vanilla Reward]
+- Rune Arc
+"""
+dynamic = true
+vanilla_flag = 31067100
+lot_id = 31060100
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Academy Crystal Cave - Storage Room Upper Ledge"""
+place = """
+[Position]
+Behind an illusory wall near the trash mob that stands on top of the stairs.
+
+[Vanilla Reward]
+- Crystal Staff
+"""
+dynamic = true
+vanilla_flag = 31067030
+lot_id = 31060110
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Academy Crystal Cave - Top Floor of the tower"""
+place = """
+[Position]
+On top of the tower with the elevator leading up to it, behind the boss.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Terra Magica
+"""
+dynamic = true
+vanilla_flag = 14007920
+lot_id = 14000920
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Academy Gate Town - Central Ruined Bell Tower"""
+place = """
+[Position]
+Inside the ruined bell tower accessible from the guarded rooftop
+of a partially submerged church.
+
+[Vanilla Reward]
+- Glintstone Craftsman's Cookbook [4]
+"""
+dynamic = true
+vanilla_flag = 67400
+lot_id = 1036440100
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Academy Gate Town - Western Ruined Bell Tower"""
+place = """
+[Position]
+Inside the ruined bell tower by performing a double jump with Torrent.
+
+[Vanilla Reward]
+- Stonesword Key
+"""
+dynamic = true
+vanilla_flag = 1036457110
+lot_id = 1036450110
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Black Knife Catacombs - Boss Arena"""
+place = """
+[Position]
+At the back of the boss arena.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Deathroot
+"""
+dynamic = true
+vanilla_flag = 30057030
+lot_id = 30050030
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Caria Manor - Ground Floor Study"""
+place = """
+[Position]
+Begin at the "Manor Lower Level" Site of Grace and proceed east across the rooftops,
+being wary of any spirit soldiers that may appear.
+From the first intersection, head north and continue down the pathway
+until the next junction is reached.
+
+[Vanilla Reward]
+- Sword of Night and Flame
+"""
+dynamic = true
+vanilla_flag = 1035507900
+lot_id = 1035500900
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Caria Manor - Ranni's Rise (Tarnished)"""
+place = """
+[Position]
+In the first room of Ranni's Rise.
+
+[Requirements]
+Requires the Tarnished Pack DLC
+
+[Vanilla Reward]
+- Spectral Steed Regalia: Carian Silver
+"""
+dynamic = true
+vanilla_flag = 60102
+lot_id = 1034500300
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Caria Manor - Renna's Rise (Missable)"""
+place = """
+[Position]
+Need to progress Ranni's quest to access.
+
+[Requirements]
+Accessible after giving Ranni the Fingerslayer Blade
+
+[Vanilla Rewards]
+- Snow Witch Hat
+- Snow Witch Robe
+- Snow Witch Skirt
+"""
+dynamic = true
+vanilla_flag = 1034517900
+lot_id = 1034510900
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Caria Manor - Seluvis's Rise"""
+place = """
+[Position]
+At the top of Seluvis's Rise.
+
+[Vanilla Reward]
+- Memory Stone
+"""
+dynamic = true
+vanilla_flag = 60430
+lot_id = 1034500100
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Chapel of Anticipation - Gallery"""
+place = """
+[Position]
+On the top floor, accessible by outside stairs.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Stormhawk Deenh
+"""
+dynamic = true
+vanilla_flag = 10017900
+lot_id = 10010900
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Church of Vows - Altar Pool"""
+place = """
+[Position]
+To the right of the Altar pool.
+
+[Vanilla Rewards]
+- Golden Tailoring Tools
+- Gold Sewing Needle
+"""
+dynamic = true
+vanilla_flag = 1037467000
+lot_id = 1037460000
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Converted Fringe Tower - Top Floor of the tower (Missable)"""
+place = """
+[Position]
+At the top of the Converted Fringe Tower.
+
+[Requirements]
+To clear the puzzle, perform the Erudition gesture,
+while wearing any Glintstone Crown in front of the door.
+
+[Vanilla Rewards]
+- Cannon of Haima
+- Gavel of Haima
+"""
+dynamic = true
+vanilla_flag = 1039487100
+lot_id = 1039480100
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Converted Tower - Top Floor of the tower"""
+place = """
+[Position]
+At the top of the Converted Tower.
+Access by solving the Converted Tower Puzzle.
+
+[Vanilla Reward]
+- Memory Stone
+"""
+dynamic = true
+vanilla_flag = 60410
+lot_id = 1034430100
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Frenzy-Flaming Tower - 2nd Floor of the tower"""
+place = """
+[Position]
+At the 2nd Floor of the Frenzy-Flaming Tower.
+
+[Vanilla Reward]
+- Howl of Shabriri
+"""
+dynamic = true
+vanilla_flag = 1038497900
+lot_id = 1038490900
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Grand Lift of Dectus - Encampment"""
+place = """
+[Position]
+In the camp in front of Grand Lift of Dectus.
+
+[Vanilla Reward]
+- Great Mace
+"""
+dynamic = true
+vanilla_flag = 1037497200
+lot_id = 1037490200
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Highway Lookout Tower - First Floor of the tower"""
+place = """
+[Position]
+At the first floor of the Highway Lookout Tower.
+
+[Vanilla Reward]
+- Glintstone Craftsman's Cookbook [3]
+"""
+dynamic = true
+vanilla_flag = 67480
+lot_id = 1038420100
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Kingsrealm Ruins - Cellar"""
+place = """
+[Position]
+At the end of the underground.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Frozen Needle
+"""
+dynamic = true
+vanilla_flag = 1034487100
+lot_id = 1034480100
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Lakeside Crystal Cave - Entrance"""
+place = """
+[Position]
+Right next to "Lakeside Crystal Cave" Site of Grace.
+
+[Vanilla Reward]
+- Arteria Leaf
+"""
+dynamic = true
+vanilla_flag = 31057070
+lot_id = 31050070
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Lakeside Crystal Cave - Rear Room"""
+place = """
+[Position]
+In a demi-human campsite found by following the path in the cave without dropping down,
+past two braziers through a smaller cave in the back.
+
+[Vanilla Reward]
+- Spear Talisman
+"""
+dynamic = true
+vanilla_flag = 31057100
+lot_id = 31050100
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Laskyar Ruins - Cellar"""
+place = """
+[Position]
+Access via the stairs in the north-west corner of the ruins.
+
+[Vanilla Reward]
+- Wraith Calling Bell
+"""
+dynamic = true
+vanilla_flag = 1037427900
+lot_id = 1037420900
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Liurnia Highway South - Abandoned Chariot on the bridge"""
+place = """
+[Position]
+In the back of the chariot at the broken bridge.
+
+[Vanilla Reward]
+- Treespear
+"""
+dynamic = true
+vanilla_flag = 1040407000
+lot_id = 1040400000
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Purified Ruins - Cellar"""
+place = """
+[Position]
+Underneath the breakable wooden platform.
+
+[Vanilla Reward]
+- Two Fingers Heirloom
+"""
+dynamic = true
+vanilla_flag = 1039417100
+lot_id = 1039410100
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Raya Lucaria Crystal Tunnel - Side Room"""
+place = """
+[Position]
+In a storage area three levels down, guarded by trash mobs.
+
+[Vanilla Reward]
+- Crystal Knife
+"""
+dynamic = true
+vanilla_flag = 32027900
+lot_id = 32020900
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Raya Lucaria Crystal Tunnel - Wooden Plateform"""
+place = """
+[Position]
+Following the right path, after the site of grace.
+
+[Vanilla Reward]
+- Somber Smithing Stone [2]
+"""
+dynamic = true
+vanilla_flag = 32027000
+lot_id = 32020000
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Road's End Catacombs - Hidden Room"""
+place = """
+[Position]
+At the far end of Road's End Catacombs. 
+
+[Vanilla Reward]
+- Raya Lucaria Soldier Ashes
+"""
+dynamic = true
+vanilla_flag = 30037010
+lot_id = 30030010
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Temple Quarter - Ruined Bell Tower"""
+place = """
+[Position]
+Inside the ruined bell tower, adjacent to a ring of flowers.
+
+[Vanilla Reward]
+- Icerind Hatchet
+"""
+dynamic = true
+vanilla_flag = 1034447900
+lot_id = 1034440900
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """Testu's Rise - Top Floor of the tower"""
+place = """
+[Position]
+At the top of the Testu's Rise.
+
+[Requirements]
+You need to find and kill the three ghostly turtles:
+- Found to the left of the stairs
+- Found behind the tower, on a tree
+- Found to the right of the tower, below
+
+[Vanilla Reward]
+- Memory Stone
+"""
+dynamic = true
+vanilla_flag = 60420
+lot_id = 1035470100
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """The Four Belfries - Encampment Lower Level"""
+place = """
+[Position]
+At the entrance to the camp.
+
+[Vanilla Reward]
+- Cuckoo Glintstone x10
+"""
+dynamic = true
+vanilla_flag = 1033477910
+lot_id = 1033470910
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """The Four Belfries - Encampment Upper Level #1"""
+place = """
+[Position]
+In the right chest, under blue tent by barrels and crates.
+
+[Vanilla Reward]
+- Smithing Stone [4]
+"""
+dynamic = true
+vanilla_flag = 1033477010
+lot_id = 1033470010
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """The Four Belfries - Encampment Upper Level #2"""
+place = """
+[Position]
+In the left chest, under blue tent by barrels and crates.
+
+[Vanilla Reward]
+- Albinauric Bloodclot x6
+"""
+dynamic = true
+vanilla_flag = 1033477900
+lot_id = 1033470900
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """The Four Belfries - Fourth Belfry"""
+place = """
+[Position]
+At the summit of The Four Belfries.
+
+[Vanilla Reward]
+- Imbued Sword Key
+"""
+dynamic = true
+vanilla_flag = 1033477020
+lot_id = 1033470020
+
+[[check]]
+region = """Liurnia of the Lakes"""
+name = """The Four Belfries - Troll-Drawn Chariot"""
+place = """
+[Position]
+In the back of the moving chariot guarded by trolls.
+
+[Vanilla Reward]
+- Carian Knight's Sword
+"""
+dynamic = true
+vanilla_flag = 1033477200
+lot_id = 1033470200
+
+# Moonlight Altar (4 chests)
+[[check]]
+region = """Moonlight Altar"""
+name = """Chelona's Rise - Top Floor of the tower"""
+place = """
+[Position]
+At the top of Chelona's Rise.
+
+[Requirements]
+You need to kill three Ghostly Turtles to unlock the barrier:
+- Found directly west of the tower, hanging off the cliff.
+- Found far to the east, south of Lunar Estate Ruins.
+- Found in southeast of Ringleader's Evergaol, above a Spiritspring.
+
+[Vanilla Reward]
+- Ranni's Dark Moon
+"""
+dynamic = true
+vanilla_flag = 1033407100
+lot_id = 1033400100
+
+[[check]]
+region = """Moonlight Altar"""
+name = """Lunar Estate Ruins - Eastern Cellar"""
+place = """
+[Position]
+Behind an illusory floor in the Lunar Estate Ruins.
+
+[Vanilla Reward]
+- Smithing Stone [8] x3
+"""
+dynamic = true
+vanilla_flag = 1035417110
+lot_id = 1035410110
+
+[[check]]
+region = """Moonlight Altar"""
+name = """Lunar Estate Ruins - Western Cellar (Imp Fog Wall)"""
+place = """
+[Position]
+Hidden by the illusory stone floor with a Imp Seal Statue.
+
+[Requirements]
+Requires a Stonesword Key
+
+[Vanilla Reward]
+- Cerulean Amber Medallion +2
+"""
+dynamic = true
+vanilla_flag = 1035417100
+lot_id = 1035410100
+
+[[check]]
+region = """Moonlight Altar"""
+name = """Moonfolk Ruins - Cellar"""
+place = """
+[Position]
+Under hidden passage, northeast corner of the ruins.
+Must roll or attack to reveal.
+
+[Vanilla Reward]
+- Somber Smithing Stone [8]
+"""
+dynamic = true
+vanilla_flag = 1034427100
+lot_id = 1034420100
+
+# Academy of Raya Lucaria (7 chests)
+[[check]]
+region = """Academy of Raya Lucaria"""
+name = """Academy Rooftops - Bell Tower"""
+place = """
+[Position]
+First, go past the bell tower and drop down two levels.
+From there, perform a running jump across a gap to reach another section of rooftops to the west.
+
+[Vanilla Reward]
+- Full Moon Crossbow
+"""
+dynamic = true
+vanilla_flag = 14007970
+lot_id = 14000970
+
+[[check]]
+region = """Academy of Raya Lucaria"""
+name = """Debate Parlor - Ball Trap Summoning Circle"""
+place = """
+[Position]
+From the garden section where you encountered the hostile NPC,
+go through the gate to the South into the small balcony area.
+Follow the eastern wall and jump over the balcony railing onto the small ledge outcropping.
+Follow the path into the nearby alcove, and then climb the ladder
+
+[Vanilla Reward]
+- Glintstone Scarab
+"""
+dynamic = true
+vanilla_flag = 14007910
+lot_id = 14000910
+
+[[check]]
+region = """Academy of Raya Lucaria"""
+name = """Debate Parlor - Gallery"""
+place = """
+[Position]
+From the "Debate Parlor" Site of Grace,
+head out into the courtyard, and right around the building.
+Jump over a fence, climb a ladder,
+and jump through a broken window to reach an upper landing.
+
+[Vanilla Reward]
+- Radagon Icon
+"""
+dynamic = true
+vanilla_flag = 14007940
+lot_id = 14000940
+
+[[check]]
+region = """Academy of Raya Lucaria"""
+name = """Raya Lucaria Grand Library - Rennala Chest"""
+place = """
+[Position]
+Next to the "Raya Lucaria Grand Library" Site of Grace.
+
+[Requirements]
+- Requires having first defeated the boss.
+- Requires the Discarded Palace Key to unlock.
+
+[Vanilla Reward]
+- Dark Moon Ring
+"""
+dynamic = true
+vanilla_flag = 114
+lot_id = 14000960
+
+[[check]]
+region = """Academy of Raya Lucaria"""
+name = """Schoolhouse Classroom - Before Red Wolf's Arena"""
+place = """
+[Position]
+At the end of the room with some trash mobs.
+
+[Vanilla Reward]
+- Ritual Pot
+"""
+dynamic = true
+vanilla_flag = 66410
+lot_id = 14000900
+
+[[check]]
+region = """Academy of Raya Lucaria"""
+name = """Schoolhouse Classroom - Office"""
+place = """
+[Position]
+From the "Schoolhouse Classroom" Site of Grace, go to the hallway, turn left.
+
+[Vanilla Reward]
+- Glintstone Craftsman's Cookbook [5]
+"""
+dynamic = true
+vanilla_flag = 67420
+lot_id = 14000950
+
+[[check]]
+region = """Academy of Raya Lucaria"""
+name = """Schoolhouse Classroom - Secret Library"""
+place = """
+[Position]
+Through an Illusory Wall just before the Red Wolf's Arena.
+It can be identified as the bookshelf without books on it.
+
+[Vanilla Reward]
+- Comet
+"""
+dynamic = true
+vanilla_flag = 14007880
+lot_id = 14000880
+
+# Caelid (22 chests)
+[[check]]
+region = """Caelid"""
+name = """Caelem Ruins - Abandoned Chariot"""
+place = """
+[Position]
+In the back of the chariot, north-west to the "Caelem Ruins" Site of Grace.
+
+[Vanilla Reward]
+- Greatsword
+"""
+dynamic = true
+vanilla_flag = 1047407920
+lot_id = 1047400920
+
+[[check]]
+region = """Caelid"""
+name = """Caelem Ruins - Cellar"""
+place = """
+[Position]
+At the back of the boss arena.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Visage Shield
+"""
+dynamic = true
+vanilla_flag = 1048407900
+lot_id = 1048400900
+
+[[check]]
+region = """Caelid"""
+name = """Caelem Ruins - Encampment"""
+place = """
+[Position]
+Under a tent next to the abandoned chariot.
+
+[Vanilla Reward]
+- Rune Arc
+"""
+dynamic = true
+vanilla_flag = 1047407900
+lot_id = 1047400900
+
+[[check]]
+region = """Caelid"""
+name = """Caelid Waypoint Ruins - Cellar"""
+place = """
+[Position]
+In a small room at the back of an underground hall filled with sarcophagi.
+
+[Vanilla Reward]
+- Meteoric Ore Blade
+"""
+dynamic = true
+vanilla_flag = 1047387910
+lot_id = 1047380910
+
+[[check]]
+region = """Caelid"""
+name = """Forsaken Ruins - Imp Fog Wall"""
+place = """
+[Position]
+Behind the Imp Seal Statue.
+
+[Requirements]
+Requires a Stonesword Key
+
+[Vanilla Reward]
+- Sword of St. Trina
+"""
+dynamic = true
+vanilla_flag = 1047407910
+lot_id = 1047400910
+
+[[check]]
+region = """Caelid"""
+name = """Fort Gael - Lower Room"""
+place = """
+[Position]
+Inside the dark room on the elevated platform.
+
+[Vanilla Reward]
+- Katar
+"""
+dynamic = true
+vanilla_flag = 1047387920
+lot_id = 1047380920
+
+[[check]]
+region = """Caelid"""
+name = """Fort Gael - Upper Level"""
+place = """
+[Position]
+On the upper level of Fort Gael.
+
+[Vanilla Reward]
+- Starscourge Heirloom
+"""
+dynamic = true
+vanilla_flag = 1047387900
+lot_id = 1047380900
+
+[[check]]
+region = """Caelid"""
+name = """Gaol Cave - Entrance"""
+place = """
+[Position]
+Next to the "Gaol Cave" Site of Grace.
+
+[Vanilla Reward]
+- Rune Arc
+"""
+dynamic = true
+vanilla_flag = 31217400
+lot_id = 31210400
+
+[[check]]
+region = """Caelid"""
+name = """Gaol Cave - Barracks"""
+place = """
+[Position]
+Right before the lever to open the cages.
+
+[Vanilla Reward]
+- Somber Smithing Stone [5]
+"""
+dynamic = true
+vanilla_flag = 31217200
+lot_id = 31210200
+
+[[check]]
+region = """Caelid"""
+name = """Impassable Greatbridge - WatchTower"""
+place = """
+[Position]
+In the corner on the top floor.
+
+[Vanilla Reward]
+- Arrow's Sting Talisman
+"""
+dynamic = true
+vanilla_flag = 1050367900
+lot_id = 1050360900
+
+[[check]]
+region = """Caelid"""
+name = """Redmane Castle - Whetblade's Rooftop"""
+place = """
+[Position]
+Past Red-Hot Whetblade, up the stairs to the roof and continue until the end.
+
+[Requirements]
+The Radahn Festival must to be inactive or finished.
+
+[Vanilla Reward]
+- Smithing Stone [6]
+"""
+dynamic = true
+vanilla_flag = 1051367910
+lot_id = 1051360910
+
+[[check]]
+region = """Caelid"""
+name = """Sellia Crystal Tunnel - Mining Shack Lower Level"""
+place = """
+[Position]
+In the central mining shack.
+
+[Vanilla Rewards]
+- Gravity Stone Fan x6
+- Gravity Stone Chunk x3
+"""
+dynamic = true
+vanilla_flag = 32087900
+lot_id = 32080900
+
+[[check]]
+region = """Caelid"""
+name = """Sellia Crystal Tunnel - Mining Shack Upper Level"""
+place = """
+[Position]
+In the highest mining shack near the shortcut ladder.
+
+[Vanilla Reward]
+- Rock Blaster
+"""
+dynamic = true
+vanilla_flag = 32087910
+lot_id = 32080910
+
+[[check]]
+region = """Caelid"""
+name = """Sellia Hideaway - Illusory Wall"""
+place = """
+[Position]
+Behind a hidden wall in the large chamber before the boss room.
+
+[Vanilla Reward]
+- Crystal Spear
+"""
+dynamic = true
+vanilla_flag = 31117200
+lot_id = 31110200
+
+[[check]]
+region = """Caelid"""
+name = """Sellia Hideaway - Secret Sorcerer Room"""
+place = """
+[Position]
+After the Stake of Marika, climb the crystals in the large room to a ledge and drop into the hole beyond.
+
+[Vanilla Reward]
+- Crystalian Ashes
+"""
+dynamic = true
+vanilla_flag = 31117220
+lot_id = 31110220
+
+[[check]]
+region = """Caelid"""
+name = """Sellia, Town of Sorcery - Boss Room"""
+place = """
+[Position]
+In the chamber behind the boss.
+
+[Requirements]
+- Light the closest bell tower of the boss' arena to remove the magic barrier.
+- Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Lusat's Glintstone Staff
+"""
+dynamic = true
+vanilla_flag = 1049397900
+lot_id = 1049390900
+
+[[check]]
+region = """Caelid"""
+name = """Sellia, Town of Sorcery - Central Magic Barrier"""
+place = """
+[Position]
+In a small box in the central section of town.
+
+[Requirements]
+Light the central bell tower to remove the magic barrier.
+
+[Vanilla Reward]
+- Night Comet
+"""
+dynamic = true
+vanilla_flag = 1050397900
+lot_id = 1050390900
+
+[[check]]
+region = """Caelid"""
+name = """Sellia, Town of Sorcery - North Eastern Magic Barrier"""
+place = """
+[Position]
+In a small box in the northeast section of town.
+
+[Requirements]
+Light the northeast bell tower to remove the magic barrier.
+
+[Vanilla Reward]
+- Imbued Sword Key
+"""
+dynamic = true
+vanilla_flag = 1050397910
+lot_id = 1050390910
+
+[[check]]
+region = """Caelid"""
+name = """Sellia, Town of Sorcery - Western Magic Barrier"""
+place = """
+[Position]
+In a small box in the northwest section of town.
+
+[Requirements]
+Light the western bell tower to remove the magic barrier.
+
+[Vanilla Reward]
+- Spelldrake Talisman +1
+"""
+dynamic = true
+vanilla_flag = 1049397910
+lot_id = 1049390910
+
+[[check]]
+region = """Caelid"""
+name = """Smoldering Wall - Small Encampment"""
+place = """
+[Position]
+In the enemy camp beside the smoldering wall.
+
+[Vanilla Reward]
+- Slumbering Egg x2
+"""
+dynamic = true
+vanilla_flag = 1047397080
+lot_id = 1047390080
+
+[[check]]
+region = """Caelid"""
+name = """Street of Sages Ruins - Cellar"""
+place = """
+[Position]
+In an underground cellar, just north of the ruins.
+
+[Vanilla Reward]
+- Rock Sling
+"""
+dynamic = true
+vanilla_flag = 1048397900
+lot_id = 1048390900
+
+[[check]]
+region = """Caelid"""
+name = """War-Dead Catacombs - Putrified Bottom Floor"""
+place = """
+[Position]
+In the initial room with the enemies fighting each other,
+drop down to the lower level filled with scarlet rot.
+
+[Vanilla Reward]
+- Collapsing Stars
+"""
+dynamic = true
+vanilla_flag = 30167040
+lot_id = 30160040
+
+# Greyoll's Dragonbarrow (3 chests)
+[[check]]
+region = """Greyoll's Dragonbarrow"""
+name = """Divine Tower of Caelid - Boss Arena"""
+place = """
+[Position]
+Behind the boss arena.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Godslayer's Greatsword
+"""
+dynamic = true
+vanilla_flag = 34137900
+lot_id = 34130900
+
+[[check]]
+region = """Greyoll's Dragonbarrow"""
+name = """Fort Faroth - Tower"""
+place = """
+[Position]
+Enter the fort and take the ladder up immediately to your left.
+Will take you to a chest containing the medallion.
+
+[Vanilla Reward]
+- Dectus Medallion (Right)
+"""
+dynamic = true
+vanilla_flag = 1051397900
+lot_id = 1051390900
+
+[[check]]
+region = """Greyoll's Dragonbarrow"""
+name = """Lenne's Rise - Top Floor of the tower"""
+place = """
+[Position]
+At the top of Lenne's Rise.
+To access, you'll need to enter through a window
+using the nearest spiritspring.
+
+[Vanilla Reward]
+- Memory Stone
+"""
+dynamic = true
+vanilla_flag = 60460
+lot_id = 1052410900
+
+# Altus Plateau (29 chests)
+[[check]]
+region = """Altus Plateau"""
+name = """Altus Tunnel - Side Room near Entrance"""
+place = """
+[Position]
+Against the wall, in the first room.
+
+[Vanilla Reward]
+- Rune Arc
+"""
+dynamic = true
+vanilla_flag = 32057910
+lot_id = 32050910
+
+[[check]]
+region = """Altus Plateau"""
+name = """Altus Highway Junction - Small Encampment"""
+place = """
+[Position]
+In front of yellow tent.
+
+[Vanilla Reward]
+- Sacrificial Twig
+"""
+dynamic = true
+vanilla_flag = 1039517020
+lot_id = 1039510020
+
+[[check]]
+region = """Altus Plateau"""
+name = """Erdtree-Gazing Hill - Eastern Chariot"""
+place = """
+[Position]
+In the back of the eastern chariot.
+
+[Vanilla Reward]
+- Troll's Golden Sword
+"""
+dynamic = true
+vanilla_flag = 1038517090
+lot_id = 1038510090
+
+[[check]]
+region = """Altus Plateau"""
+name = """Erdtree-Gazing Hill - Western Chariot"""
+place = """
+[Position]
+In the back of the western chariot.
+
+[Vanilla Reward]
+- Greatshield Talisman
+"""
+dynamic = true
+vanilla_flag = 1038517030
+lot_id = 1038510030
+
+[[check]]
+region = """Altus Plateau"""
+name = """Highway Lookout Tower - Top Floor of the tower"""
+place = """
+[Position]
+At the top of Highway Lookout Tower.
+
+[Vanilla Rewards]
+- Greatbow
+- Great Arrow x20
+"""
+dynamic = true
+vanilla_flag = 1042547060
+lot_id = 1042540060
+
+[[check]]
+region = """Altus Plateau"""
+name = """Lux Ruins - Cellar"""
+place = """
+[Position]
+At the end of the boss arena.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Ritual Sword Talisman
+"""
+dynamic = true
+vanilla_flag = 1038517050
+lot_id = 1038510050
+
+[[check]]
+region = """Altus Plateau"""
+name = """Mirage Rise - Top Floor of the tower"""
+place = """
+[Position]
+At the top of Mirage Rise.
+
+[Requirements]
+You need to touch three Phantom Crests to make the tower appear.
+- Right next to the imp statue pedestal.
+- Head south-southwest toward the cliffside/alcove,
+  where spirit fanged imps guard the crest.
+- Ride east toward the broken bridge/ridge area and
+  strike the glowing illusory boulder to reveal the crest, then touch it.
+
+[Vanilla Rewards]
+- Unseen Blade
+- Unseen Form
+"""
+dynamic = true
+vanilla_flag = 1039537050
+lot_id = 1039530050
+
+[[check]]
+region = """Altus Plateau"""
+name = """Perfumer's Grotto - Behind the branch #1"""
+place = """
+[Position]
+Near the second large poison plant.
+
+[Vanilla Reward]
+- Perfume Bottle
+"""
+dynamic = true
+vanilla_flag = 66780
+lot_id = 31180000
+
+[[check]]
+region = """Altus Plateau"""
+name = """Perfumer's Grotto - Behind the branch #2"""
+place = """
+[Position]
+Near the second large poison plant.
+
+[Vanilla Reward]
+- Living Jar Shard x10
+"""
+dynamic = true
+vanilla_flag = 31187020
+lot_id = 31180020
+
+[[check]]
+region = """Altus Plateau"""
+name = """Perfumer's Ruins - Center of the ruins"""
+place = """
+[Position]
+In the center of the ruins, out in the open, near the table.
+
+[Vanilla Reward]
+- Perfumer's Cookbook [1]
+"""
+dynamic = true
+vanilla_flag = 67840
+lot_id = 1036510010
+
+[[check]]
+region = """Altus Plateau"""
+name = """Perfumer's Ruins - Wooden Barricade"""
+place = """
+[Position]
+In an area of the ruins there is a breakable wooden barricade on the ground hiding a staircase.
+
+[Vanilla Reward]
+- Perfumer's Talisman
+"""
+dynamic = true
+vanilla_flag = 1036527010
+lot_id = 1036520010
+
+[[check]]
+region = """Altus Plateau"""
+name = """Road of Iniquity Side Path - Troll-drawn Chariot"""
+place = """
+[Position]
+Inside the chariot pulled by Trolls.
+
+[Vanilla Reward]
+- Great Stars
+"""
+dynamic = true
+vanilla_flag = 1040547000
+lot_id = 1040540000
+
+[[check]]
+region = """Altus Plateau"""
+name = """Sage's Cave - First Room with one brazier #1"""
+place = """
+[Position]
+Past the illusory wall after the waterfall.
+
+[Vanilla Reward]
+- Rejuvenating Boluses x5
+"""
+dynamic = true
+vanilla_flag = 31197000
+lot_id = 31190000
+
+[[check]]
+region = """Altus Plateau"""
+name = """Sage's Cave - First Room with one brazier #2"""
+place = """
+[Position]
+Past the illusory wall after the waterfall.
+
+[Vanilla Reward]
+- Lost Ashes of War
+"""
+dynamic = true
+vanilla_flag = 31197010
+lot_id = 31190010
+
+[[check]]
+region = """Altus Plateau"""
+name = """Sage's Cave - Two braziers Illusionary Wall #1"""
+place = """
+[Position]
+After the first two chests on the path,
+a secret room is hidden behind an illusory wall between two burning braziers.
+
+[Vanilla Reward]
+- Silver-Pickled Fowl Foot x5
+"""
+dynamic = true
+vanilla_flag = 31197040
+lot_id = 31190040
+
+[[check]]
+region = """Altus Plateau"""
+name = """Sage's Cave - Two braziers Illusionary Wall #2"""
+place = """
+[Position]
+After the first two chests on the path,
+a secret room is hidden behind an illusory wall between two burning braziers.
+
+[Vanilla Reward]
+- Black Hood
+"""
+dynamic = true
+vanilla_flag = 31197050
+lot_id = 31190050
+
+[[check]]
+region = """Altus Plateau"""
+name = """Sage's Cave - Two braziers Illusionary Wall #3"""
+place = """
+[Position]
+After the first two chests on the path,
+a secret room is hidden behind an illusory wall between two burning braziers.
+
+[Vanilla Reward]
+- Candletree Wooden Shield
+"""
+dynamic = true
+vanilla_flag = 31197030
+lot_id = 31190030
+
+[[check]]
+region = """Altus Plateau"""
+name = """Sage's Cave - Two braziers Illusionary Wall #4"""
+place = """
+[Position]
+After the first two chests on the path,
+a secret room is hidden behind an illusory wall between two burning braziers.
+
+[Vanilla Reward]
+- Nascent Butterfly
+"""
+dynamic = true
+vanilla_flag = 31197060
+lot_id = 31190060
+
+[[check]]
+region = """Altus Plateau"""
+name = """Sage's Cave - Trash Mob Room Illusionary Wall"""
+place = """
+[Position]
+Hidden behind an illusory wall, guarded by some trash mob.
+
+[Vanilla Reward]
+- Stonesword Key
+"""
+dynamic = true
+vanilla_flag = 31197080
+lot_id = 31190080
+
+[[check]]
+region = """Altus Plateau"""
+name = """Sage's Cave - Before the second waterfall #1"""
+place = """
+[Position]
+On the path, before the second waterfall.
+
+[Vanilla Reward]
+- Raptor Talons
+"""
+dynamic = true
+vanilla_flag = 31197100
+lot_id = 31190100
+
+[[check]]
+region = """Altus Plateau"""
+name = """Sage's Cave - Before the second waterfall #2"""
+place = """
+[Position]
+On the path, before the second waterfall.
+
+[Vanilla Reward]
+- Dragonwound Grease x4
+"""
+dynamic = true
+vanilla_flag = 31197090
+lot_id = 31190090
+
+[[check]]
+region = """Altus Plateau"""
+name = """Sage's Cave - Before the second waterfall (in a nook)"""
+place = """
+[Position]
+On the path, before the second waterfall near the two chests.
+
+[Vanilla Reward]
+- Golden Great Arrow x10
+"""
+dynamic = true
+vanilla_flag = 31197110
+lot_id = 31190110
+
+[[check]]
+region = """Altus Plateau"""
+name = """Sage's Cave - Before Garris' Arena #1"""
+place = """
+[Position]
+Behind the waterfall there is an illusory wall,
+just before the boss room.
+
+[Vanilla Reward]
+- Raptor's Black Feathers
+"""
+dynamic = true
+vanilla_flag = 31197120
+lot_id = 31190120
+
+[[check]]
+region = """Altus Plateau"""
+name = """Sage's Cave - Before Garris' Arena #2"""
+place = """
+[Position]
+Behind the waterfall there is an illusory wall,
+just before the boss room.
+
+[Vanilla Reward]
+- Skeletal Mask
+"""
+dynamic = true
+vanilla_flag = 31197130
+lot_id = 31190130
+
+[[check]]
+region = """Altus Plateau"""
+name = """The Shaded Castle - West Wing of the castle"""
+place = """
+[Position]
+In the north-west of the castle.
+
+[Vanilla Reward]
+- Valkyrie's Prosthesis
+"""
+dynamic = true
+vanilla_flag = 1039547300
+lot_id = 1039540300
+
+[[check]]
+region = """Altus Plateau"""
+name = """Stormcaller Church - Corner"""
+place = """
+[Position]
+Inside the church, in a corner.
+
+[Vanilla Reward]
+- Dragonbolt Blessing
+"""
+dynamic = true
+vanilla_flag = 1040517020
+lot_id = 1040510020
+
+[[check]]
+region = """Altus Plateau"""
+name = """Woodfolk Ruins - Cellar"""
+place = """
+[Position]
+In the cellar of the southern ruins.
+
+[Vanilla Reward]
+- Wrath of Gold
+"""
+dynamic = true
+vanilla_flag = 1041537020
+lot_id = 1041530020
+
+[[check]]
+region = """Altus Plateau"""
+name = """Writheblood Ruins - Boss Arena"""
+place = """
+[Position]
+At the back of the boss arena.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Bloody Helice
+"""
+dynamic = true
+vanilla_flag = 1040537010
+lot_id = 1040530010
+
+[[check]]
+region = """Altus Plateau"""
+name = """Wyndham Ruins - Imp Fog Wall"""
+place = """
+[Position]
+Behind the Imp Seal Statue.
+
+[Requirements]
+Requires a Stonesword Key
+
+[Vanilla Reward]
+- Pearldrake Talisman +1
+"""
+dynamic = true
+vanilla_flag = 1038527000
+lot_id = 1038520000
+
+# Capital Outskirts (2 chests)
+[[check]]
+region = """Capital Outskirts"""
+name = """Outer Wall Phantom Tree - Ulcerated Chariot"""
+place = """
+[Position]
+South of the site of grace.
+
+[Vanilla Reward]
+- Giant-Crusher
+"""
+dynamic = true
+vanilla_flag = 1042507000
+lot_id = 1042500000
+
+[[check]]
+region = """Capital Outskirts"""
+name = """Sealed Tunnel - Entrance"""
+place = """
+[Position]
+In a secret area of the tunnel.
+
+[Vanilla Reward]
+- Smithing-Stone Miner's Bell Bearing [2]
+"""
+dynamic = true
+vanilla_flag = 34127900
+lot_id = 34120900
+
+# Mt. Gelmir (2 chests)
+[[check]]
+region = """Mt. Gelmir"""
+name = """Gelmir Hero's Grave - Boss Arena"""
+place = """
+[Position]
+At the back of the boss arena.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Deathroot
+"""
+dynamic = true
+vanilla_flag = 30097000
+lot_id = 30090000
+
+[[check]]
+region = """Mt. Gelmir"""
+name = """Gelmir Hero's Grave - Room across the Lava"""
+place = """
+[Position]
+Navigate down the chariot hallway using the side alcoves to avoid the chariot and skeletons.
+At the bottom where the lava pool begins, cross through the lava
+to the side passage on the left to reach the room.
+
+[Vanilla Reward]
+- Ringed Finger
+"""
+dynamic = true
+vanilla_flag = 30097010
+lot_id = 30090010
+
+# Leyndell, Royal Capital (6 chests)
+[[check]]
+region = """Leyndell, Royal Capital"""
+name = """Avenue Balcony - Room under the balcony"""
+place = """
+[Position]
+Just past the graveyard in the building with the lightning pot throwers in the chest behind the barred door.
+
+[Vanilla Reward]
+- Stonesword Key
+"""
+dynamic = true
+vanilla_flag = 11007980
+lot_id = 11000980
+
+[[check]]
+region = """Leyndell, Royal Capital"""
+name = """Cathedral of the Forsaken - Boss Arena"""
+place = """
+[Position]
+At the back of the boss arena.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Erdtree's Favor +1
+"""
+dynamic = true
+vanilla_flag = 35007700
+lot_id = 35000700
+
+[[check]]
+region = """Leyndell, Royal Capital"""
+name = """Divine Bridge - Sleeping Golem Chest"""
+place = """
+[Position]
+Near the Sleeping Golem.
+
+[Vanilla Reward]
+- Blessed Dew Talisman
+"""
+dynamic = true
+vanilla_flag = 11007994
+lot_id = 11001020
+
+[[check]]
+region = """Leyndell, Royal Capital"""
+name = """East Capital Rampart - Estate house"""
+place = """
+[Position]
+Second floor of the tower after climbing the ladder.
+
+[Vanilla Reward]
+- Perfume Bottle
+"""
+dynamic = true
+vanilla_flag = 66710
+lot_id = 11000130
+
+[[check]]
+region = """Leyndell, Royal Capital"""
+name = """Erdtree Sanctuary - Gallery"""
+place = """
+[Position]
+On the upper level of the Sanctuary.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Erdtree Bow
+"""
+dynamic = true
+vanilla_flag = 11007015
+lot_id = 11000015
+
+[[check]]
+region = """Leyndell, Royal Capital"""
+name = """Frenzied Flame Proscription - Illusory Wall"""
+place = """
+[Position]
+Found in the hallway of a secret passage near the "Frenzied Flame Proscription" Site of Grace.
+Carefully drop down the platforms to the bottom level.
+
+[Vanilla Reward]
+- Rune Arc
+"""
+dynamic = true
+vanilla_flag = 35007780
+lot_id = 35000780
+
+# Mountaintops of the Giants (6 chests)
+[[check]]
+region = """Mountaintops of the Giants"""
+name = """Giants' Mountaintop Catacombs - Boss Arena"""
+place = """
+[Position]
+At the back of the boss arena.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Deathroot
+"""
+dynamic = true
+vanilla_flag = 30187900
+lot_id = 30180900
+
+[[check]]
+region = """Mountaintops of the Giants"""
+name = """Giants' Mountaintop Catacombs - Secret Basement"""
+place = """
+[Position]
+Descend the first lift you find
+and then step on the plate again to send it back up.
+When fully raised, there is a second platform on the lift
+that will take you to the lowest levels of the catacombs.
+Continue through this path past two frost breath traps.
+
+[Vanilla Reward]
+- Fire Monk Ashes
+"""
+dynamic = true
+vanilla_flag = 30187070
+lot_id = 30180070
+
+[[check]]
+region = """Mountaintops of the Giants"""
+name = """Guardians' Garrison - Top Floor of the tower"""
+place = """
+[Position]
+At the top of the tallest tower of Guardians' Garrison.
+
+[Vanilla Reward]
+- Giant's Prayerbook
+"""
+dynamic = true
+vanilla_flag = 1052557900
+lot_id = 1052550900
+
+[[check]]
+region = """Mountaintops of the Giants"""
+name = """Heretical Rise - Top Floor of the tower"""
+place = """
+[Position]
+At the top of Heretical Rise, past an invisible bridge.
+
+[Vanilla Reward]
+- Founding Rain of Stars
+"""
+dynamic = true
+vanilla_flag = 1052577900
+lot_id = 1052570900
+
+[[check]]
+region = """Mountaintops of the Giants"""
+name = """Stargazers' Ruins - Cellar (Missable)"""
+place = """
+[Position]
+In a sealed cellar with a Jellyfish.
+Access by summoning the "Spirit Jellyfish Ashes" in front of the Jellyfish.
+
+[Requirements]
+Requires "Spirit Jellyfish Ashes"
+
+[Vanilla Reward]
+- Primal Glintstone Blade
+"""
+dynamic = true
+vanilla_flag = 1051567900
+lot_id = 1051560900
+
+[[check]]
+region = """Mountaintops of the Giants"""
+name = """Zamor Ruins - Cellar"""
+place = """
+[Position]
+In a cellar of the ruins.
+
+[Vanilla Reward]
+- Smithing-Stone Miner's Bell Bearing [3]
+"""
+dynamic = true
+vanilla_flag = 1049537900
+lot_id = 1049530900
+
+# Crumbling Farum Azula (3 chests)
+[[check]]
+region = """Crumbling Farum Azula"""
+name = """Crumbling Farum Azula - Bernahl Invasion"""
+place = """
+[Position]
+From the "Beside the Great Bridge" Site of Grace,
+climb up to the bridge, and head north, down some stairs and eventually a ladder,
+to reach a long walkway, where Bernahl will appear.
+
+[Vanilla Reward]
+- Old Lord's Talisman
+"""
+dynamic = true
+vanilla_flag = 13007950
+lot_id = 13000950
+
+[[check]]
+region = """Crumbling Farum Azula"""
+name = """Crumbling Farum Azula - Fallen Buildings"""
+place = """
+[Position]
+After birds and the Ancient Dragon,
+turn left and jump down the floating rocks to the building.
+Climb the ladder.
+
+[Vanilla Reward]
+- Dragon Towershield
+"""
+dynamic = true
+vanilla_flag = 13007940
+lot_id = 13000940
+
+[[check]]
+region = """Crumbling Farum Azula"""
+name = """Crumbling Farum Azula - Large Circular Elevator"""
+place = """
+[Position]
+Go to the "Dragon Temple Rooftop" Site of Grace.
+Head east and down the ladder.
+Immediately turn to look over the railing and you'll see a floating chunk of rock you can jump on.
+Hop down and follow that ledge around to a chest with the full set inside.
+
+[Vanilla Rewards]
+- Drake Knight Helm
+- Drake Knight Armor
+- Drake Knight Gauntlets
+- Drake Knight Greaves
+"""
+dynamic = true
+vanilla_flag = 13007920
+lot_id = 13000920
+
+# Consecrated Snowfield (6 chests)
+[[check]]
+region = """Consecrated Snowfield"""
+name = """Albinauric Rise - Small plateau"""
+place = """
+[Position]
+On the small plateau, you can either drop down from the cliff on the east side.
+Or jump from the Albinauric Rise's tower.
+
+[Requirements]
+{!} If you wish to go via the tower, you must solve the puzzle. {!}
+
+To break the seal you need to summon Fanged Imp Ashes
+(sold by the Isolated Merchant inside the Raya Lucaria Academy)
+and then kill the imps that appear.
+
+Alternatively, throw Crystal Darts or use a Bewitching Branch
+on one imp to cause it to attack the other
+
+[Vanilla Reward]
+- Rune Arc
+"""
+dynamic = true
+vanilla_flag = 1050557900
+lot_id = 1050550900
+
+[[check]]
+region = """Consecrated Snowfield"""
+name = """Consecrated Snowfield (Grace) - Troll-drawn Chariot"""
+place = """
+[Position]
+In a roaming chariot that spawns at this location.
+
+[Vanilla Reward]
+- St. Trina's Torch
+"""
+dynamic = true
+vanilla_flag = 1049547900
+lot_id = 1049540900
+
+[[check]]
+region = """Consecrated Snowfield"""
+name = """Hidden Path to the Haligtree - Boss Arena"""
+place = """
+[Position]
+At the back of the boss arena.
+
+[Vanilla Reward]
+- Deathroot
+"""
+dynamic = true
+vanilla_flag = 30207910
+lot_id = 30200910
+
+[[check]]
+region = """Consecrated Snowfield"""
+name = """Hidden Path to the Haligtree - Invisible Walkway"""
+place = """
+[Position]
+In the large central room, there is a broken section of railing.
+There, you can drop down to an invisible platform, and walk to a small room.
+
+[Vanilla Reward]
+- Silver Scarab
+"""
+dynamic = true
+vanilla_flag = 30207900
+lot_id = 30200900
+
+[[check]]
+region = """Consecrated Snowfield"""
+name = """Inner Consecrated Snowfield - Troll-drawn Chariot"""
+place = """
+[Position]
+Inside the large chariot on the road, guarded by the boss duo.
+
+[Vanilla Reward]
+- Flowing Curved Sword
+"""
+dynamic = true
+vanilla_flag = 1048557900
+lot_id = 1048550900
+
+[[check]]
+region = """Consecrated Snowfield"""
+name = """Yelough Anix Ruins - Cellar"""
+place = """
+[Position]
+In the basement of the ruin.
+Access by jumping from the broken wall of the main ruin on the left.
+
+[Vanilla Reward]
+- Unendurable Frenzy
+"""
+dynamic = true
+vanilla_flag = 1047557900
+lot_id = 1047550900
+
+# Miquella's Haligtree (7 chests)
+[[check]]
+region = """Miquella's Haligtree"""
+name = """Drainage Channel - Cathedral Gallery"""
+place = """
+[Position]
+Accessed via hole in the roof of the cathedral.
+
+[Vanilla Reward]
+- Dragoncrest Greatshield Talisman
+"""
+dynamic = true
+vanilla_flag = 15007930
+lot_id = 15000930
+
+[[check]]
+region = """Miquella's Haligtree"""
+name = """Elphael Inner Wall - Behind the branches"""
+place = """
+[Position]
+In a room, near the site of grace.
+
+[Vanilla Reward]
+- Rotten Crystal Sword
+"""
+dynamic = true
+vanilla_flag = 15007860
+lot_id = 15000860
+
+[[check]]
+region = """Miquella's Haligtree"""
+name = """Haligtree Promenade - Elevator Tower"""
+place = """
+[Position]
+At the top of the tower.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Ancient Dragon Smithing Stone
+"""
+dynamic = true
+vanilla_flag = 15007460
+lot_id = 15000460
+
+[[check]]
+region = """Miquella's Haligtree"""
+name = """Haligtree Town Plaza - Decadent Room under the snail"""
+place = """
+[Position]
+In a room two stories under the "Haligtree Town Plaza" Site of Grace.
+
+[Vanilla Reward]
+- Viridian Amber Medallion +2
+"""
+dynamic = true
+vanilla_flag = 15007350
+lot_id = 15000350
+
+[[check]]
+region = """Miquella's Haligtree"""
+name = """Prayer Room - High Room after Climbing Architecture"""
+place = """
+[Position]
+After the check "Prayer Room - Room near the Gazebo",
+go north west and climb diagonal architecture to ledge where the room is.
+
+[Vanilla Reward]
+- Somber Ancient Dragon Smithing Stone
+"""
+dynamic = true
+vanilla_flag = 15007590
+lot_id = 15000590
+
+[[check]]
+region = """Miquella's Haligtree"""
+name = """Prayer Room - Imp Fog Wall under the grace"""
+place = """
+[Position]
+Behind an Imp Seal Statue in the room,
+just under the site of grace.
+
+[Requirements]
+Requires a Stonesword Key
+
+[Vanilla Reward]
+- Triple Rings of Light
+"""
+dynamic = true
+vanilla_flag = 15007560
+lot_id = 15000560
+
+[[check]]
+region = """Miquella's Haligtree"""
+name = """Prayer Room - Room near the Gazebo"""
+place = """
+[Position]
+Jump to reach the area where the gazebo is.
+
+[Vanilla Reward]
+- Cleanrot Knight Finlay
+"""
+dynamic = true
+vanilla_flag = 15007580
+lot_id = 15000580
+
+# Siofra River (3 chests)
+[[check]]
+region = """Siofra River"""
+name = """Ancestral Woods - Water Ruins"""
+place = """
+[Position]
+In a ruin north of Hallowhorn Grounds (North).
+
+[Vanilla Reward]
+- Ancestral Infant's Head
+"""
+dynamic = true
+vanilla_flag = 12027090
+lot_id = 12020090
+
+[[check]]
+region = """Siofra River"""
+name = """Night's Sacred Ground - Imp Fog Wall"""
+place = """
+[Position]
+Behind the Imp Seal Statue in the cathedral.
+
+[Requirements]
+Requires a Stonesword Key
+
+[Vanilla Reward]
+- Mimic Tear Ashes
+"""
+dynamic = true
+vanilla_flag = 12027880
+lot_id = 12020880
+
+[[check]]
+region = """Siofra River"""
+name = """Night's Sacred Ground - Beneath the Giant Throne"""
+place = """
+[Position]
+Under the giant throne, at the end of this area.
+
+[Requirements]
+Requires Ranni's Quest
+
+[Vanilla Rewards]
+- Fingerslayer Blade
+- Great Ghost Glovewort
+"""
+dynamic = true
+vanilla_flag = 12027080
+lot_id = 12020080
+
+# Mohgwyn Dynasty Mausoleum (1 chest)
+[[check]]
+region = """Mohgwyn Dynasty Mausoleum"""
+name = """Dynasty Mausoleum Midpoint - Altar Scene"""
+place = """
+[Position]
+At the altar of a large figure.
+
+[Vanilla Reward]
+- Somber Ancient Dragon Smithing Stone
+"""
+dynamic = true
+vanilla_flag = 12057900
+lot_id = 12050900
+
+# Ainsel River (12 chests)
+[[check]]
+region = """Ainsel River"""
+name = """Ainsel River Downstream - Boss Arena"""
+place = """
+[Position]
+At the back of the boss arena, under the giant throne.
+
+[Requirements]
+Requires having first defeated the boss.
+
+[Vanilla Reward]
+- Great Ghost Glovewort
+"""
+dynamic = true
+vanilla_flag = 12017910
+lot_id = 12010910
+
+[[check]]
+region = """Ainsel River"""
+name = """Grand Cloister - Beneath the statue"""
+place = """
+[Position]
+Beneath an immense statue infested with scarlet rot,
+at the end of Grand Cloister.
+
+[Vanilla Reward]
+- Scorpion's Stinger
+"""
+dynamic = true
+vanilla_flag = 12017920
+lot_id = 12010920
+
+[[check]]
+region = """Ainsel River"""
+name = """Lake of Rot - Southwest of the lake"""
+place = """
+[Position]
+In a ruin in the western section of Lake of Rot.
+
+[Vanilla Reward]
+- Nomadic Warrior's Cookbook [22]
+"""
+dynamic = true
+vanilla_flag = 67890
+lot_id = 12010020
+
+[[check]]
+region = """Ainsel River"""
+name = """Nokstella - First Staircase Room"""
+place = """
+[Position]
+In a small room, after the stairs.
+
+[Vanilla Reward]
+- Ant's Skull Plate
+"""
+dynamic = true
+vanilla_flag = 12017970
+lot_id = 12010970
+
+[[check]]
+region = """Ainsel River"""
+name = """Nokstella - Second Staircase Room"""
+place = """
+[Position]
+On the second floor of the building.
+
+[Vanilla Reward]
+- Ghost-Glovewort Picker's Bell Bearing [2]
+"""
+dynamic = true
+vanilla_flag = 12017980
+lot_id = 12010980
+
+[[check]]
+region = """Ainsel River"""
+name = """Nokstella - Dark Room at top of staircases"""
+place = """
+[Position]
+On the floor of the building,
+accessible by a window on the right corridor.
+
+[Vanilla Reward]
+- Somber Smithing Stone [7]
+"""
+dynamic = true
+vanilla_flag = 12017940
+lot_id = 12010940
+
+[[check]]
+region = """Ainsel River"""
+name = """Nokstella - Imp Fog Wall"""
+place = """
+[Position]
+Behind the Imp Seal Statue, at very top of building.
+
+[Requirements]
+Requires a Stonesword Key
+
+[Vanilla Reward]
+- Nightmaiden & Swordstress Puppets
+"""
+dynamic = true
+vanilla_flag = 12017990
+lot_id = 12010990
+
+[[check]]
+region = """Ainsel River"""
+name = """Nokstella - At the back of large room"""
+place = """
+[Position]
+Inside the building, guarded by a Silver Ball.
+
+[Vanilla Reward]
+- Great Ghost Glovewort
+"""
+dynamic = true
+vanilla_flag = 12017690
+lot_id = 12010690
+
+[[check]]
+region = """Ainsel River"""
+name = """Nokstella - Back of large room with large ambush"""
+place = """
+[Position]
+Inside the building, guarded by a wave of spawning Silver Tears and a Silver Ball.
+
+[Vanilla Reward]
+- Somber Smithing Stone [7]
+"""
+dynamic = true
+vanilla_flag = 12017700
+lot_id = 12010700
+
+[[check]]
+region = """Ainsel River"""
+name = """Nokstella - Cathedral Altar"""
+place = """
+[Position]
+In the base of a Chair-Crypt housed within the cathedral.
+
+[Vanilla Reward]
+- Moon of Nokstella
+"""
+dynamic = true
+vanilla_flag = 12017960
+lot_id = 12010960
+
+[[check]]
+region = """Ainsel River"""
+name = """Nokstella - Staircase of an isolated tower"""
+place = """
+[Position]
+Inside the tower guarded by a trash mob.
+
+[Vanilla Reward]
+- Ghost Glovewort [9]
+"""
+dynamic = true
+vanilla_flag = 12017950
+lot_id = 12010950
+
+[[check]]
+region = """Ainsel River"""
+name = """Uhl Palace Ruins - Summit of the ruins"""
+place = """
+[Position]
+On top of the ruins.
+Access by following the northern wall from the "Ainsel River Main" Site of Grace.
+
+[Requirements]
+After giving Ranni the Fingerslayer Blade.
+
+[Vanilla Reward]
+- Wing of Astel
+"""
+dynamic = true
+vanilla_flag = 12017900
+lot_id = 12010900
+
+# Deeproot Depths (1 chest)
+[[check]]
+region = """Deeproot Depths"""
+name = """Deeproot Depths - Hollow Giant Tree"""
+place = """
+[Position]
+Inside the Hollow Giant Tree, behind the boss.
+
+[Vanilla Rewards]
+- Crucible Tree Helm
+- Crucible Tree Armor
+- Crucible Gauntlets
+- Crucible Greaves
+"""
+dynamic = true
+vanilla_flag = 12037300
+lot_id = 12030300
+
+# Gravesite Plain (12 chests)
+[[check]]
+region = """Gravesite Plain"""
+name = """Belurat Gaol - Wooden Platform"""
+place = """
+[Position]
+In the room where you drop down on hanging jars.
+If you take a certain route down, you can land on the wooden platform.
+
+[Vanilla Reward]
+- Hefty Cracked Pot
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 66900
+lot_id = 41000140
+
+[[check]]
+region = """Gravesite Plain"""
+name = """Castle Front - Encampment"""
+place = """
+[Position]
+Under grey tent
+
+[Vanilla Reward]
+- Firespark Perfume Bottle
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047447840
+lot_id = 2047440840
+
+[[check]]
+region = """Gravesite Plain"""
+name = """Castle Front - Watchtower"""
+place = """
+[Position]
+At the top of a watchtower.
+
+[Vanilla Reward]
+- Milady
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047447800
+lot_id = 2047440800
+
+[[check]]
+region = """Gravesite Plain"""
+name = """Castle Ensis Checkpoint - Small Room under the grace"""
+place = """
+[Position]
+Inside an armory room,
+right underneath the "Castle Ensis Checkpoint" Site of Grace.
+
+[Vanilla Reward]
+- Loyal Knight's Cookbook
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 68790
+lot_id = 2047440810
+
+[[check]]
+region = """Gravesite Plain"""
+name = """Castle Ensis Checkpoint - Storage Area near the invader"""
+place = """
+[Position]
+In the courtyard where you fight the invader,
+there is a gap in the wall in the northwest corner
+which leads downstairs to the storeroom.
+
+[Vanilla Reward]
+- Wolf Crest Shield
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047447830
+lot_id = 2047440830
+
+[[check]]
+region = """Gravesite Plain"""
+name = """Castle Ensis Checkpoint - Tower's Armory"""
+place = """
+[Position]
+Inside the tower’s armory,
+before the "Castle-Lord's Chamber" Site of Grace.
+
+[Vanilla Reward]
+- Imbued Sword Key
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2048447800
+lot_id = 2048440800
+
+[[check]]
+region = """Gravesite Plain"""
+name = """Castle-Lord's Chamber - Periphery Tower"""
+place = """
+[Position]
+On top of the tower.
+To get here, jump over the balcony directly east
+from the "Castle-Lord's Chamber" Site of Grace and down to the rocks below.
+Follow the rocks down to the tower, then climb the stairs/ladders to the tower roof.
+
+[Vanilla Reward]
+- Ash of War: Wing Stance
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2048447810
+lot_id = 2048440810
+
+[[check]]
+region = """Gravesite Plain"""
+name = """Fog Rift Catacombs - High Secret Ledge"""
+place = """
+[Position]
+Starting from the last room with the triple falling spiked ceiling,
+head to the raised dais on the other side (with the stone coffin).
+Trigger the trap, then jump in the alcove
+hidden in the ceiling trap to ride it back up to the chest.
+
+[Vanilla Reward]
+- Ash of War: Blinkbolt
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 40007900
+lot_id = 40000900
+
+[[check]]
+region = """Gravesite Plain"""
+name = """Highroad Cross - Rampart Gate"""
+place = """
+[Position]
+On the castle roof.
+To get here first gain access to the "Highroad Cross" Site of Grace,
+then head southwest and drop down to the roof just west of the waterfall.
+
+[Vanilla Reward]
+- Carian Sorcery Sword
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047447820
+lot_id = 2047440820
+
+[[check]]
+region = """Gravesite Plain"""
+name = """Prospect Town - Upstairs Room"""
+place = """
+[Position]
+Inside the tower.
+
+[Vanilla Reward]
+- Outer God Heirloom
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2045417800
+lot_id = 2045410800
+
+[[check]]
+region = """Gravesite Plain"""
+name = """Scorched Ruins - Upstairs Room"""
+place = """
+[Position]
+Behind a door, inside the highest tower of the ruins
+that's draped in fabric.
+
+[Vanilla Reward]
+- Blade of Mercy
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047417800
+lot_id = 2047410800
+
+[[check]]
+region = """Gravesite Plain"""
+name = """Suppressing Pillar - Top Floor of the Pillar"""
+place = """
+[Position]
+At the top of the suppressing pillar.
+
+[Vanilla Reward]
+- Ancient Dragon Smithing Stone
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2048417800
+lot_id = 2048410800
+
+# Scadu Altus (12 chests)
+[[check]]
+region = """Scadu Altus"""
+name = """Darklight Catacombs - Secret Room"""
+place = """
+[Position]
+After flipping the lever to activate the torches,
+jump over the railing and circle the edge to find a hidden chest.
+
+[Vanilla Reward]
+- Viridian Amber Medallion +3
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 40027020
+lot_id = 40020020
+
+[[check]]
+region = """Scadu Altus"""
+name = """Darklight Catacombs - Behind Giant Bigmouth Imp"""
+place = """
+[Position]
+In the room with the Giant Bigmouth Imp,
+activate the lever in the northern room to drop down the pedestal.
+
+[Vanilla Reward]
+- Bigmouth Imp Ashes
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 40027220
+lot_id = 40020220
+
+[[check]]
+region = """Scadu Altus"""
+name = """Fort of Reprimand - Behind the Fort of Reprimand"""
+place = """
+[Position]
+Take the ladder behind the spot where a Omenkiller (in vanilla) drops down onto you.
+
+[Requirements]
+Perform a running jump
+Or using a Spiritspring to jump over to the fort.
+
+[Vanilla Reward]
+- Ancient Dragon Smithing Stone
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2049437520
+lot_id = 2049430520
+
+[[check]]
+region = """Scadu Altus"""
+name = """Fort of Reprimand - Dungeon Cells"""
+place = """
+[Position]
+In the back of the courtyard, there is a staircase leading to a cellar.
+In this room, you will find a ladder going down right across the door you just entered.
+
+[Vanilla Rewards]
+- Smithing Stone [7]
+- Sunwarmth Stone x3
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2049437500
+lot_id = 2049430500
+
+[[check]]
+region = """Scadu Altus"""
+name = """Fort of Reprimand - Mess of Cages"""
+place = """
+[Position]
+Before taking the stairs up to the ramparts, jump over the knocked down cages.
+
+[Vanilla Reward]
+- Flamedrake Talisman +3
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2049437270
+lot_id = 2049430270
+
+[[check]]
+region = """Scadu Altus"""
+name = """Fort of Reprimand - Highest Tower behind the boss"""
+place = """
+[Position]
+At the top of the fort's tower,
+behind the boss.
+
+[Vanilla Reward]
+- Battlefield Priest's Cookbook [2]
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 68820
+lot_id = 2049430510
+
+[[check]]
+region = """Scadu Altus"""
+name = """Fog Rift Fort - Courtyard behind the Flamethrowers"""
+place = """
+[Position]
+In the fort's courtyard, on the other end from the boss.
+
+[Vanilla Reward]
+- Serpent Flail
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047457900
+lot_id = 2047450900
+
+[[check]]
+region = """Scadu Altus"""
+name = """Fog Rift Fort - Top of the Southernmost Rampart Tower"""
+place = """
+[Position]
+On top of the tallest tower in the fort.
+First find your way inside the fort, then drop down the cliff
+via the small gap east of the building with the boss and climb to the top of the tower.
+
+[Vanilla Reward]
+- Arrow's Soaring Sting Talisman
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047457910
+lot_id = 2047450910
+
+[[check]]
+region = """Scadu Altus"""
+name = """Fog Rift Fort - Boss Room"""
+place = """
+[Position]
+Inside the room, behind the boss.
+
+[Vanilla Rewards]
+- Blessed Bone Shard
+- Smithing Stone [8]
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047457920
+lot_id = 2047450920
+
+[[check]]
+region = """Scadu Altus"""
+name = """Moorth Ruins - Pit of the ruins"""
+place = """
+[Position]
+In an already opened chest within the pit in Moorth Ruins,
+in a shrine guarded by trash mobs.
+
+[Vanilla Reward]
+- Golden Arcs
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2049447900
+lot_id = 2049440900
+
+[[check]]
+region = """Scadu Altus"""
+name = """Rabbath's Rise - Top Floor of the tower"""
+place = """
+[Position]
+At the top of Rabbath's Rise.
+
+[Requirements]
+Accessible by sealed Spiritspring or dropping down from Hinterland.
+
+[Vanilla Reward]
+- Rabbath's Cannon
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2051467900
+lot_id = 2051460900
+
+[[check]]
+region = """Scadu Altus"""
+name = """Ruins of Unte - Courtyard Shrine"""
+place = """
+[Position]
+Inside the ruins, within the courtyard blocked
+by a deactivated Furnace Golem.
+
+[Requirements]
+Reactivate the Furnace Golem with a Hefty Furnace Pot
+thrown from the top of one of the outer ruins.
+Or, do a series of tricky jumps by using Torrent,
+from the back corner of the building near the break in the wall.
+
+[Vanilla Reward]
+- Giant Golden Arc
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2050467910
+lot_id = 2050460910
+
+# Rauh Base (5 chests)
+[[check]]
+region = """Rauh Base"""
+name = """Ancient Ruins Base - Small Encampment"""
+place = """
+[Position]
+Under a brown tent.
+
+[Vanilla Reward]
+- Pearl Shield Talisman
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047477900
+lot_id = 2047470900
+
+[[check]]
+region = """Rauh Base"""
+name = """Scorpion River Catacombs - Secret High Chamber"""
+place = """
+[Position]
+When you'll come across a bridge patrolled by a Death Blight Eyes.
+You can drop off the side onto a path.
+
+[Vanilla Reward]
+- Ancient Dragon Knight's Cookbook [2]
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 68780
+lot_id = 40010900
+
+[[check]]
+region = """Rauh Base"""
+name = """Temple Town Ruins - Upstairs Room"""
+place = """
+[Position]
+Inside the highest structure.
+
+[Vanilla Reward]
+- Two-Handed Sword Talisman
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2046457910
+lot_id = 2046450910
+
+[[check]]
+region = """Rauh Base"""
+name = """Temple Town Ruins - North Spiritspring #1"""
+place = """
+[Position]
+Use the spiritspring to get to the top of the ruins.
+
+[Vanilla Reward]
+- Beast Horn x2
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2045467910
+lot_id = 2045460910
+
+[[check]]
+region = """Rauh Base"""
+name = """Temple Town Ruins - North Spiritspring #2"""
+place = """
+[Position]
+Reach it by going up the spiritspring to the northwest and then through a small cave.
+
+[Vanilla Reward]
+- Divine Bird Warrior Ornis
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2046457920
+lot_id = 2046450920
+
+# Ancient Ruins of Rauh (2 chests)
+[[check]]
+region = """Ancient Ruins of Rauh"""
+name = """Rauh Ancient Ruins, West - Sealed Spiritspring"""
+place = """
+[Position]
+You must make your way through the ruin it was in front of,
+and once at the top proceed past the large stone structure all the way
+to the end of the area and unblock the spiritspring.
+Then jump down onto the spring and jump back up to the opposite side.
+The chest will be at the top of the stairs.
+
+[Requirements]
+Break the Stone Cairn to unlock spiritspring.
+Alternatively, you can use "Margit's Shackle" or "Mohg's Shackle" to unblock easily.
+
+[Vanilla Reward]
+- Mottled Necklace +2
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2045467900
+lot_id = 2045460900
+
+[[check]]
+region = """Ancient Ruins of Rauh"""
+name = """Rauh Ancient Ruins, West - Secret Elevator"""
+place = """
+[Position]
+Start from the "Rauh Ancient Ruins, West" Sit of Grace and enter the tunnel to the southwest.
+Follow the tunnel's left wall until you reach a lift,
+take it up and then round the corner to the left.
+Below the cliff is a walkable lattice structure,
+jump down onto it and follow the path.
+At the intersection, enter the room to your left,
+which contains the aforementioned square passage and the elevator
+to the site of grace "Ancient Ruins, Grand Stairway".
+
+[Vanilla Reward]
+- Talisman of All Crucibles
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2044457900
+lot_id = 2044450900
+
+# Regions
+[[region]]
+name = """Roundtable Hold"""
+subregions = [1110]
+
+[[region]]
+name = """Limgrave"""
+subregions = [1800, 3002, 3004, 3011, 3100, 3103, 3115, 3117, 3201, 3410, 6100, 6101]
+
+[[region]]
+name = """Weeping Peninsula"""
+subregions = [3000, 3001, 3101, 3102, 3200, 6102]
+
+[[region]]
+name = """Stormveil Castle"""
+subregions = [1000]
+
+[[region]]
+name = """Liurnia of the Lakes"""
+subregions = [1001, 3003, 3005, 3006, 3104, 3105, 3106, 3202, 3411, 3900, 3920, 6200, 6201]
+
+[[region]]
+name = """Moonlight Altar"""
+subregions = [6202]
+
+[[region]]
+name = """Academy of Raya Lucaria"""
+subregions = [1400]
+
+[[region]]
+name = """Caelid"""
+subregions = [3014, 3015, 3016, 3111, 3121, 3207, 3208, 6400]
+
+[[region]]
+name = """Greyoll's Dragonbarrow"""
+subregions = [3110, 3120, 3413, 6402]
+
+[[region]]
+name = """Altus Plateau"""
+subregions = [3007, 3008, 3012, 3118, 3119, 3204, 3205, 6300]
+
+[[region]]
+name = """Capital Outskirts"""
+subregions = [3010, 3013, 3412, 6301]
+
+[[region]]
+name = """Mt. Gelmir"""
+subregions = [3009, 3107, 3109, 6302]
+
+[[region]]
+name = """Volcano Manor"""
+subregions = [1600]
+
+[[region]]
+name = """Leyndell, Royal Capital"""
+subregions = [1100, 3414, 3415, 3500]
+
+[[region]]
+name = """Forbidden Lands"""
+subregions = [6500]
+
+[[region]]
+name = """Mountaintops of the Giants"""
+subregions = [3017, 3018, 3122, 6501, 6502]
+
+[[region]]
+name = """Crumbling Farum Azula"""
+subregions = [1300]
+
+[[region]]
+name = """Consecrated Snowfield"""
+subregions = [3019, 3020, 3112, 3211, 6503]
+
+[[region]]
+name = """Miquella's Haligtree"""
+subregions = [1500]
+
+[[region]]
+name = """Siofra River"""
+subregions = [1202, 1207, 1208, 1209]
+
+[[region]]
+name = """Mohgwyn Dynasty Mausoleum"""
+subregions = [1205]
+
+[[region]]
+name = """Ainsel River"""
+subregions = [1201, 1204]
+
+[[region]]
+name = """Deeproot Depths"""
+subregions = [1203]
+
+[[region]]
+name = """Leyndell, Ashen Capital"""
+subregions = [1105, 1900]
+
+[[region]]
+name = """Gravesite Plain"""
+subregions = [2000, 4000, 4100, 4102, 4300, 6800, 6801, 6804, 6805, 6806, 6810, 6815, 6820]
+
+[[region]]
+name = """Scadu Altus"""
+subregions = [2100, 2101, 2102, 4002, 4101, 6900, 6902, 6903, 6904, 6905, 6906]
+
+[[region]]
+name = """Rauh Base"""
+subregions = [4001, 6901]
+
+[[region]]
+name = """Ancient Ruins of Rauh"""
+subregions = [6940, 6941]
+
+[[region]]
+name = """Cerulean Coast"""
+subregions = [2200, 6830, 6835]
+
+[[region]]
+name = """Charo's Hidden Grave"""
+subregions = [6840]
+
+[[region]]
+name = """Jagged Peak"""
+subregions = [4200, 4202, 4203, 4301, 6841, 6850]
+
+[[region]]
+name = """Scaduview"""
+subregions = [2500, 6920, 6930, 6960]
+
+[[region]]
+name = """Abyssal Woods"""
+subregions = [2800, 6860]
+
+[[region]]
+name = """Enir-Ilim"""
+subregions = [2001]

@@ -1,0 +1,3474 @@
+# Elden Ring - 210 coffres (coffres "Missable" + coffres de la Tarnished Edition inclus)
+# Éditeur: Kurokiiro (avec Smithbox + validation/renommage en jeu)
+
+# Ordre d'affichage des régions
+region_display_order = [
+	"Bastion de la Table ronde",
+	"Nécrolimbe",
+	"Péninsule larmoyante",
+	"Château de Voilorage",
+	"Liurnia, contrée lacustre",
+	"Autel lunaire",
+	"Académie de Raya Lucaria",
+	"Caelid",
+	"Tertre draconique de Greyoll",
+	"Plateau Altus",
+	"Faubourgs de la capitale",
+	"Mont Gelmir",
+	"Leyndell, capitale royale",
+	"Cimes des Géants",
+	"Ruines de Farum Azula",
+	"Champs enneigés consacrés",
+	"Arbre-Sacré de Miquella",
+	"La Siofra",
+	"Mausolée de la dynastie Mohgwyn",
+	"L'Ainsel",
+	"Profondeurs de Fonderacine",
+	"Plaine sépulcrale",
+	"Altus Occulte",
+	"Base de Rauh",
+	"Ruines antiques de Rauh"
+]
+
+# Bastion de la Table ronde (2 coffres)
+[[check]]
+region = """Bastion de la Table ronde"""
+name = """Bastion de la Table ronde - Mur de brouillard des diablotins #1"""
+place = """
+[Position]
+Derrière la première statue de diablotin.
+
+[Conditions]
+Nécessite une Clé-lame de pierre
+
+[Récompenses Vanilla]
+- Arbalète noire de Crepus
+- Carreau torsadé noir x20
+"""
+dynamic = true
+vanilla_flag = 11107710
+lot_id = 11100710
+
+[[check]]
+region = """Bastion de la Table ronde"""
+name = """Bastion de la Table ronde - Mur de brouillard des diablotins #2"""
+place = """
+[Position]
+Derrière la deuxième statue de diablotin.
+
+[Conditions]
+Nécessite Clé-lame de pierre x3
+(1 pour la première statue de diablotin + 2 pour la deuxième statue de diablotin)
+
+[Récompense Vanilla]
+- Bréviaire de l'assassin
+"""
+dynamic = true
+vanilla_flag = 11107700
+lot_id = 11100700
+
+# Nécrolimbe (15 coffres)
+[[check]]
+region = """Nécrolimbe"""
+name = """Bâtisse abandonnée des Bois brumeux - Cave"""
+place = """
+[Position]
+Gardé par l'ours runique endormi.
+
+[Récompense Vanilla]
+- Talisman de la hache
+"""
+dynamic = true
+vanilla_flag = 1045377100
+lot_id = 1045371000
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Bâtisse abandonnée des Bois brumeux - Petite pièce"""
+place = """
+[Position]
+Au milieu des ruines des Bois brumeux, non loin de l'ours runique endormi.
+
+[Récompense Vanilla]
+- Pierre de forge (2)
+"""
+dynamic = true
+vanilla_flag = 1045377010
+lot_id = 1045370010
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Cavernes des eaux noires - Coffre de Pat"""
+place = """
+[Position]
+Le coffre qui déclenche le combat contre Pat.
+
+[Récompenses Vanilla]
+- Costume en tissu
+- Pantalon en tissu
+"""
+dynamic = true
+vanilla_flag = 31007010
+lot_id = 31000010
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Cavernes des eaux noires - Tunnel sans issue"""
+place = """
+[Position]
+Dans l'impasse avec des trash mobs.
+
+[Récompense Vanilla]
+- Champignon x5
+"""
+dynamic = true
+vanilla_flag = 31007000
+lot_id = 31000000
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Catacombes funestes - Arène du boss"""
+place = """
+[Position]
+Au fond de l'arène du boss.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Mortefleur
+"""
+dynamic = true
+vanilla_flag = 30117000
+lot_id = 30110000
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Fort Haight - Dernier étage de la tour"""
+place = """
+[Position]
+Au sommet de la plus haute tour de Fort Haight.
+
+[Récompense Vanilla]
+- Médaillon de Dectus (gauche)
+"""
+dynamic = true
+vanilla_flag = 1046367500
+lot_id = 1046360500
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Pont-saint - Campement"""
+place = """
+[Position]
+Au sein du camp ennemi.
+
+[Récompense Vanilla]
+- Écu bestial
+"""
+dynamic = true
+vanilla_flag = 1042397900
+lot_id = 1042390900
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Portes - Plateforme supérieure"""
+place = """
+[Position]
+Sur une plateforme située au dessus même de la porte.
+Accès par une porte en hauteur, sur la crête du côté sud.
+
+[Récompense Vanilla]
+- Talisman des flèches filantes
+"""
+dynamic = true
+vanilla_flag = 1042377300
+lot_id = 1042371300
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Relais en ruines - Campement"""
+place = """
+[Position]
+Près de l'entrée du camp ennemi.
+
+[Récompense Vanilla]
+- Grande rapière
+"""
+dynamic = true
+vanilla_flag = 1044357900
+lot_id = 1044350900
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Relais en ruines - Chariot de troll"""
+place = """
+[Position]
+À l'arrière du char qui se dirige vers le nord-ouest en traversant le pont.
+
+[Récompense Vanilla]
+- Grande hache
+"""
+dynamic = true
+vanilla_flag = 1044367200
+lot_id = 944360200
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Ruines calcinées par un dragon - Cave"""
+place = """
+[Position]
+Dans le sous-sol d'un bâtiment clos, situé du côté Est.
+Pour y accéder, franchissez les murs grâce au double saut de Torrent.
+Vous pouvez également sauter depuis le mur d'un bâtiment adjacent.
+
+[Récompense Vanilla]
+- Lame double
+"""
+dynamic = true
+vanilla_flag = 1043367110
+lot_id = 1043361010
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Ruines de la porte - Cave"""
+place = """
+[Position]
+À l'intérieur de la cave des Ruines de la Porte.
+
+[Récompenses Vanilla]
+- Couteau à aiguiser
+- Cendres de guerre : Piétinement orageux
+"""
+dynamic = true
+vanilla_flag = 1042377110
+lot_id = 1042371011
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Ruines de la porte - Chariot à l'Est"""
+place = """
+[Position]
+À l'arrière du grand chariot, en bordure des ruines.
+
+[Récompense Vanilla]
+- Fléau d'armes
+"""
+dynamic = true
+vanilla_flag = 1042377060
+lot_id = 942370060
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Ruines de la porte - Chariot à l'Ouest"""
+place = """
+[Position]
+À l'intérieur du grand chariot, au bord de la route.
+
+[Récompense Vanilla]
+- Espadon seigneurial
+"""
+dynamic = true
+vanilla_flag = 1042377070
+lot_id = 942370070
+
+[[check]]
+region = """Nécrolimbe"""
+name = """Village des Eaux nécromantes - Mur de brouillard des diablotins"""
+place = """
+[Position]
+Derrière la statue de diablotin.
+
+[Conditions]
+Nécessite une Clé-lame de pierre
+
+[Récompense Vanilla]
+- Talisman de tortue verte
+"""
+dynamic = true
+vanilla_flag = 1045397120
+lot_id = 1045390120
+
+# Péninsule larmoyante (9 coffres)
+[[check]]
+region = """Péninsule larmoyante"""
+name = """Cavernes insondables - Entrée"""
+place = """
+[Position]
+Derrière le sol fragile, au début de la caverne.
+
+[Récompense Vanilla]
+- Viande de tortue en saumure x3
+"""
+dynamic = true
+vanilla_flag = 31017060
+lot_id = 31010100
+
+[[check]]
+region = """Péninsule larmoyante"""
+name = """Château de Vent-Hurlant - Dernier étage de la tour arrière"""
+place = """
+[Position]
+Dans la tour inférieure, tout au sud-ouest du château.
+Accessible depuis le site de grâce "Arrière du château".
+
+[Récompense Vanilla]
+- Talisman de la lame double
+"""
+dynamic = true
+vanilla_flag = 1043317900
+lot_id = 1043310900
+
+[[check]]
+region = """Péninsule larmoyante"""
+name = """Château de Vent-Hurlant - Paravents en bois"""
+place = """
+[Position]
+Dans l'armurerie, depuis la cour principale,
+en gravissant l'amas de décombres et en accédant à la zone située derrière.
+
+[Récompense Vanilla]
+- Claymore
+"""
+dynamic = true
+vanilla_flag = 1043317910
+lot_id = 1043310910
+
+[[check]]
+region = """Péninsule larmoyante"""
+name = """Galerie de Vent-Hurlant - Cabane de mineur"""
+place = """
+[Position]
+À l'intérieur d'une cabane dans la galerie.
+
+[Récompense Vanilla]
+- Chair exaltée
+"""
+dynamic = true
+vanilla_flag = 32007900
+lot_id = 32000900
+
+[[check]]
+region = """Péninsule larmoyante"""
+name = """Pont du sacrifice - Chariot cassé"""
+place = """
+[Position]
+Dans le chariot cassé.
+
+[Récompense Vanilla]
+- Morgenstern
+"""
+dynamic = true
+vanilla_flag = 1044337210
+lot_id = 1044330210
+
+[[check]]
+region = """Péninsule larmoyante"""
+name = """Ruines du Val-aux-Tombes - Cave"""
+place = """
+[Position]
+Dans la cave souterraine.
+
+[Récompense Vanilla]
+- Faux ailée
+"""
+dynamic = true
+vanilla_flag = 1042347100
+lot_id = 1042340100
+
+[[check]]
+region = """Péninsule larmoyante"""
+name = """Ruines sylvestres des semi-humains - Cave"""
+place = """
+[Position]
+Dans la cave située sous les Ruines de la forêt des demi-humains.
+Pour trouver l'entrée, il faut franchir un mur,
+c'est facile à faire avec Torrent.
+
+[Récompense Vanilla]
+- Bouclier de culpabilité
+"""
+dynamic = true
+vanilla_flag = 1043347100
+lot_id = 1043340100
+
+[[check]]
+region = """Péninsule larmoyante"""
+name = """Tour de guet des bois - Dernier étage de la tour"""
+place = """
+[Position]
+Au sommet de la Tour de guet des bois.
+
+[Récompense Vanilla]
+- Baliste portative
+"""
+dynamic = true
+vanilla_flag = 1044347100
+lot_id = 1044340100
+
+[[check]]
+region = """Péninsule larmoyante"""
+name = """Tour d'Oridys - Dernier étage de la tour"""
+place = """
+[Position]
+Au sommet de la tour de guet de la Tour d'Oridys.
+
+[Conditions]
+Vous devez trouver et éliminer les trois tortues fantomatiques :
+- L'une se trouve sur le chemin menant à la tour, au nord du piédestal.
+- Une autre se trouve dans les buissons derrière le piédestal (à gauche de l'escalier).
+- La troisième se trouve dans un petit étang derrière la tour. 
+Cette tortue n'est pas visible, vous devrez donc guetter les éclaboussures
+à la surface de l'eau pour localiser sa position.
+
+[Récompense Vanilla]
+- Mémolithe
+"""
+dynamic = true
+vanilla_flag = 60400
+lot_id = 1045330100
+
+# Château de Voilorage (6 coffres)
+[[check]]
+region = """Château de Voilorage"""
+name = """Château de Voilorage - Balcon au-dessus du rejeton greffé"""
+place = """
+[Position]
+Sur une corniche surplombant la salle, où se trouve un rejeton greffé.
+
+[Récompense Vanilla]
+- Viande de tortue en saumure x3
+"""
+dynamic = true
+vanilla_flag = 10007960
+lot_id = 10000960
+
+[[check]]
+region = """Château de Voilorage"""
+name = """Château de Voilorage - Salle de banquet"""
+place = """
+[Position]
+Au 3e étage, sur une petite estrade en bois.
+
+[Récompense Vanilla]
+- Voile mimétique
+"""
+dynamic = true
+vanilla_flag = 10007970
+lot_id = 10000970
+
+[[check]]
+region = """Château de Voilorage"""
+name = """Château de Voilorage - Mur de brouillard du sous-sol de la caserne #1"""
+place = """
+[Position]
+Dans le coffre de gauche, après le mur de brouillard.
+
+[Conditions]
+Nécessite une Clé-lame de pierre
+
+[Récompense Vanilla]
+- Sceau du déicide
+"""
+dynamic = true
+vanilla_flag = 10007965
+lot_id = 10000965
+
+[[check]]
+region = """Château de Voilorage"""
+name = """Château de Voilorage - Mur de brouillard du sous-sol de la caserne #2"""
+place = """
+[Position]
+Dans le coffre de droite, après le mur de brouillard.
+
+[Conditions]
+Nécessite une Clé-lame de pierre
+
+[Récompense Vanilla]
+- Bréviaire sanctechair
+"""
+dynamic = true
+vanilla_flag = 10007990
+lot_id = 10000990
+
+[[check]]
+region = """Château de Voilorage"""
+name = """Château de Voilorage - Salle piégée de Gostoc"""
+place = """
+[Position]
+Au 3e étage, dans le coin de la pièce.
+
+[Récompense Vanilla]
+- Talisman d'épée courbée
+"""
+dynamic = true
+vanilla_flag = 10007975
+lot_id = 10000975
+
+[[check]]
+region = """Château de Voilorage"""
+name = """Château de Voilorage - Pièce à droite de la salle du trône (Tarnished)"""
+place = """
+[Position]
+À droite de la salle du trône, au-delà de l'arène du boss.
+
+[Conditions]
+- Nécessite le DLC Tarnished Pack
+- Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Atours de destrier spectral : Sentinelle de l'Arbre
+"""
+dynamic = true
+vanilla_flag = 60101
+lot_id = 10000995
+
+# Liurnia, contrée lacustre (33 coffres)
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Catacombes de l'impasse - Pièce cachée"""
+place = """
+[Position]
+À la toute fin des Catacombes de l'impasse.
+
+[Récompense Vanilla]
+- Cendres de soldats de Raya Lucaria
+"""
+dynamic = true
+vanilla_flag = 30037010
+lot_id = 30030010
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Catacombes des Couteaux noirs - Arène du boss"""
+place = """
+[Position]
+Au fond de l'arène du boss.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Mortefleur
+"""
+dynamic = true
+vanilla_flag = 30057030
+lot_id = 30050030
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Chapelle de l'anticipation - Galerie"""
+place = """
+[Position]
+Au dernier étage, accessible par un escalier extérieur.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Deenh le faucon des tempêtes
+"""
+dynamic = true
+vanilla_flag = 10017900
+lot_id = 10010900
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Église des voeux - Bassin de l'autel"""
+place = """
+[Position]
+À droite du bassin de l'autel.
+
+[Récompenses Vanilla]
+- Nécessaire de couture doré
+- Aiguille de couture en or
+"""
+dynamic = true
+vanilla_flag = 1037467000
+lot_id = 1037460000
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Flèche du prosélyte - Dernier étage de la tour (Missable)"""
+place = """
+[Position]
+Au sommet de la Flèche du prosélyte.
+
+[Conditions]
+Pour résoudre le puzzle, effectuez le geste "Érudition",
+tout en portant n'importe quelle masque de pierre d'éclat devant la porte.
+
+[Récompenses Vanilla]
+- Canon de Haima
+- Marteau de Haima
+"""
+dynamic = true
+vanilla_flag = 1039487100
+lot_id = 1039480100
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Galerie cristalline de Raya Lucaria - Salle latérale"""
+place = """
+[Position]
+Dans une zone de stockage trois niveaux plus bas,
+gardée par des trash mobs.
+
+[Récompense Vanilla]
+- Couteau de cristal
+"""
+dynamic = true
+vanilla_flag = 32027900
+lot_id = 32020900
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Galerie cristalline de Raya Lucaria - Plateforme en bois"""
+place = """
+[Position]
+Suivre le chemin de droite, après le site de grâce.
+
+[Récompense Vanilla]
+- Pierre de forge sombre (2)
+"""
+dynamic = true
+vanilla_flag = 32027000
+lot_id = 32020000
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Grand Ascenseur de Dectus - Campement"""
+place = """
+[Position]
+Dans le camp devant le Grand Ascenseur de Dectus.
+
+[Récompense Vanilla]
+- Grande masse
+"""
+dynamic = true
+vanilla_flag = 1037497200
+lot_id = 1037490200
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Grotte cristalline de l'Académie - Local de stockage"""
+place = """
+[Position]
+Juste en dessous du trash mob, près de la corniche.
+
+[Récompense Vanilla]
+- Arc runique
+"""
+dynamic = true
+vanilla_flag = 31067100
+lot_id = 31060100
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Grotte cristalline de l'Académie - Rebord supérieur du local de stockage"""
+place = """
+[Position]
+Derrière un mur illusoire, près du trash mob qui se tient en haut des escaliers.
+
+[Récompense Vanilla]
+- Bâton de cristal
+"""
+dynamic = true
+vanilla_flag = 31067030
+lot_id = 31060110
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Grotte cristalline de l'Académie - Dernier étage de la tour"""
+place = """
+[Position]
+Au sommet de la tour, accessible par l'ascenseur derrière le boss.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Domaine magique
+"""
+dynamic = true
+vanilla_flag = 14007920
+lot_id = 14000920
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Grotte cristalline du lac - Entrée"""
+place = """
+[Position]
+Juste à côté du site de grâce "Grotte cristalline du lac".
+
+[Récompense Vanilla]
+- Arteria
+"""
+dynamic = true
+vanilla_flag = 31057070
+lot_id = 31050070
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Grotte cristalline du lac - Salle arrière"""
+place = """
+[Position]
+Dans un campement demi-humain trouvé en suivant le chemin dans la grotte sans descendre,
+devant deux braseros à travers une grotte plus petite à l'arrière.
+
+[Récompense Vanilla]
+- Talisman de la lance
+"""
+dynamic = true
+vanilla_flag = 31057100
+lot_id = 31050100
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Les Quatre beffrois - Chariot de troll"""
+place = """
+[Position]
+À l'arrière du chariot en mouvement gardé par des trolls.
+
+[Récompense Vanilla]
+- Épée de chevalier de Caria
+"""
+dynamic = true
+vanilla_flag = 1033477200
+lot_id = 1033470200
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Les Quatre beffrois - Niveau inférieur du campement"""
+place = """
+[Position]
+A l'entrée du camp.
+
+[Récompense Vanilla]
+- Pierre d'éclat du Coucou x10
+"""
+dynamic = true
+vanilla_flag = 1033477910
+lot_id = 1033470910
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Les Quatre beffrois - Niveau supérieur du campement #1"""
+place = """
+[Position]
+Dans le coffre de droite, sous la tente bleue près des barils et des caisses.
+
+[Récompense Vanilla]
+- Pierre de forge (4)
+"""
+dynamic = true
+vanilla_flag = 1033477010
+lot_id = 1033470010
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Les Quatre beffrois - Niveau supérieur du campement #2"""
+place = """
+[Position]
+Dans le coffre de gauche, sous une tente bleue près de barils et de caisses.
+
+[Récompense Vanilla]
+- Caillot sanguin d'Albinaurique x6
+"""
+dynamic = true
+vanilla_flag = 1033477900
+lot_id = 1033470900
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Les Quatre beffrois - Quatrième Beffroi"""
+place = """
+[Position]
+Au sommet des Quatre beffrois.
+
+[Récompense Vanilla]
+- Clé-lame imprégnée
+"""
+dynamic = true
+vanilla_flag = 1033477020
+lot_id = 1033470020
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Manoir de Caria - Bureau au rez-de-chaussée"""
+place = """
+[Position]
+Commencez au site de grâce "Étage inférieur du manoir"
+et dirigez-vous vers l'est en traversant les toits,
+tout en restant sur vos gardes face aux éventuels soldats spectraux qui pourraient surgir.
+À la première intersection, allez vers le nord et poursuivez le long du chemin
+jusqu'à atteindre la bifurcation suivante.
+
+[Récompense Vanilla]
+- Épée de la nuit ardente
+"""
+dynamic = true
+vanilla_flag = 1035507900
+lot_id = 1035500900
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Manoir de Caria - Tour de Ranni (Tarnished)"""
+place = """
+[Position]
+Dans la première pièce de la Tour de Ranni.
+
+[Conditions]
+Nécessite le DLC Tarnished Pack
+
+[Récompense Vanilla]
+- Atours de destrier spectral : Argent de Caria
+"""
+dynamic = true
+vanilla_flag = 60102
+lot_id = 1034500300
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Manoir de Caria - Tour de Renna (Missable)"""
+place = """
+[Position]
+Il est nécessaire de faire avancer la quête de Ranni pour y accéder.
+
+[Conditions]
+Accessible après avoir remis la Lame digicide à Ranni.
+
+[Récompenses Vanilla]
+- Chapeau de sorcière des neiges
+- Robe de sorcière des neiges
+- Jupe de sorcière des neiges
+"""
+dynamic = true
+vanilla_flag = 1034517900
+lot_id = 1034510900
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Manoir de Caria - Tour de Seluvis"""
+place = """
+[Position]
+Au sommet de la Tour de Seluvis.
+
+[Récompense Vanilla]
+- Mémolithe
+"""
+dynamic = true
+vanilla_flag = 60430
+lot_id = 1034500100
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Quartier du temple - Clocher en ruine"""
+place = """
+[Position]
+A l'intérieur du clocher en ruine, adjacent à un anneau de fleurs.
+
+[Récompense Vanilla]
+- Hachette auréolée de glace
+"""
+dynamic = true
+vanilla_flag = 1034447900
+lot_id = 1034440900
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Ruines de Laskyar - Cave"""
+place = """
+[Position]
+Accès par les escaliers dans l'angle nord-ouest des ruines.
+
+[Récompense Vanilla]
+- Cloche mande-spectre
+"""
+dynamic = true
+vanilla_flag = 1037427900
+lot_id = 1037420900
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Ruines du domaine royal - Cave"""
+place = """
+[Position]
+Au bout de la grotte.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Aiguille givrée
+"""
+dynamic = true
+vanilla_flag = 1034487100
+lot_id = 1034480100
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Ruines purifiées - Cave"""
+place = """
+[Position]
+Sous la plate-forme en bois cassable.
+
+[Récompense Vanilla]
+- Héritage des Deux Doigts
+"""
+dynamic = true
+vanilla_flag = 1039417100
+lot_id = 1039410100
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Sud de la chaussée de Liurnia - Chariot abandonné sur le pont"""
+place = """
+[Position]
+À l'arrière du chariot au pont cassé.
+
+[Récompense Vanilla]
+- Lance arborescente
+"""
+dynamic = true
+vanilla_flag = 1040407000
+lot_id = 1040400000
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Tour de guet de la chaussée - Premier étage de la tour"""
+place = """
+[Position]
+Au premier étage de la Tour de guet de la chaussée.
+
+[Récompense Vanilla]
+- Manuel d'artisan des p. d'éclat (3)
+"""
+dynamic = true
+vanilla_flag = 67480
+lot_id = 1038420100
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Tour de la Flamme exaltée - 2e étage de la tour"""
+place = """
+[Position]
+Au 2ème étage de la Tour de la Flamme exaltée.
+
+[Récompense Vanilla]
+- Cri de Shabriri
+"""
+dynamic = true
+vanilla_flag = 1038497900
+lot_id = 1038490900
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Tour de Testu - Dernier étage de la tour"""
+place = """
+[Position]
+Au sommet de la Tour de Testu.
+
+[Conditions]
+Vous devez trouver et tuer les trois tortues fantomatiques :
+- Trouvé à gauche des escaliers
+- Trouvé derrière la tour, sur un arbre
+- Trouvé à droite de la tour, en contrebas
+
+[Récompense Vanilla]
+- Mémolithe
+"""
+dynamic = true
+vanilla_flag = 60420
+lot_id = 1035470100
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Tour du prosélyte - Dernier étage de la tour"""
+place = """
+[Position]
+Au sommet de la Tour du prosélyte.
+Accédez-y en résolvant le puzzle de la tour du prosélyte.
+
+[Récompense Vanilla]
+- Mémolithe
+"""
+dynamic = true
+vanilla_flag = 60410
+lot_id = 1034430100
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Village aux portes de l'Académie - Clocher en ruine central"""
+place = """
+[Position]
+À l'intérieur du clocher en ruine,
+accessible depuis le toit gardé d'une église partiellement submergée.
+
+[Récompense Vanilla]
+- Manuel d'artisan des p. d'éclat (4)
+"""
+dynamic = true
+vanilla_flag = 67400
+lot_id = 1036440100
+
+[[check]]
+region = """Liurnia, contrée lacustre"""
+name = """Village aux portes de l'Académie - Clocher en ruine à l'Ouest"""
+place = """
+[Position]
+À l'intérieur du clocher en ruine, en effectuant un double saut avec Torrent.
+
+[Récompense Vanilla]
+- Clé-lame de pierre
+"""
+dynamic = true
+vanilla_flag = 1036457110
+lot_id = 1036450110
+
+# Autel lunaire (4 coffres)
+[[check]]
+region = """Autel lunaire"""
+name = """Ruines des Séléniens - Cave"""
+place = """
+[Position]
+Sous passage caché, coin nord-est des ruines.
+Il faut lancer ou attaquer pour révéler.
+
+[Récompense Vanilla]
+- Pierre de forge sombre (8)
+"""
+dynamic = true
+vanilla_flag = 1034427100
+lot_id = 1034420100
+
+[[check]]
+region = """Autel lunaire"""
+name = """Ruines du Domaine lunaire - Cave à l'Est"""
+place = """
+[Position]
+Derrière un étage illusoire dans les Ruines du Domaine lunaire.
+
+[Récompense Vanilla]
+- Pierre de forge (8) x3
+"""
+dynamic = true
+vanilla_flag = 1035417110
+lot_id = 1035410110
+
+[[check]]
+region = """Autel lunaire"""
+name = """Ruines du Domaine lunaire - Cave à l'Ouest (Mur de brouillard des diablotins)"""
+place = """
+[Position]
+Caché par le sol en pierre illusoire avec une statue de diablotin.
+
+[Conditions]
+Nécessite une Clé-lame de pierre
+
+[Récompense Vanilla]
+- Médaillon d'ambre céruléen +2
+"""
+dynamic = true
+vanilla_flag = 1035417100
+lot_id = 1035410100
+
+[[check]]
+region = """Autel lunaire"""
+name = """Tour de Chelona - Dernier étage de la tour"""
+place = """
+[Position]
+Au sommet de la Tour de Chelona.
+
+[Conditions]
+Vous devez tuer trois tortues fantomatiques pour déverrouiller la barrière:
+- Trouvé directement à l'ouest de la tour, accroché à la falaise.
+- Trouvé loin à l'est, au sud des Ruines du Domaine lunaire.
+- Trouvé au sud-est de la Geôle éternelle de la meneuse des Couteaux noirs,
+au-dessus d'une source spirituelle.
+
+[Récompense Vanilla]
+- Lune noire de Ranni
+"""
+dynamic = true
+vanilla_flag = 1033407100
+lot_id = 1033400100
+
+# Académie de Raya Lucaria (7 coffres)
+[[check]]
+region = """Académie de Raya Lucaria"""
+name = """Grande bibliothèque Raya Lucaria - Coffre de Rennala"""
+place = """
+[Position]
+A côté du site de grâce "Grande bibliothèque Raya Lucaria".
+
+[Conditions]
+- Nécessite d'avoir d'abord vaincu le boss.
+- Nécessite "Clé du palais perdue" pour le déverrouiller.
+
+[Récompense Vanilla]
+- Anneau de la lune noire
+"""
+dynamic = true
+vanilla_flag = 114
+lot_id = 14000960
+
+[[check]]
+region = """Académie de Raya Lucaria"""
+name = """Salle de classe de l'école - Avant l'arène du Loup Rouge"""
+place = """
+[Position]
+Au fond de la pièce avec des trash mobs.
+
+[Récompense Vanilla]
+- Pot rituel
+"""
+dynamic = true
+vanilla_flag = 66410
+lot_id = 14000900
+
+[[check]]
+region = """Académie de Raya Lucaria"""
+name = """Salle de classe de l'école - Bibliothèque secrète"""
+place = """
+[Position]
+À travers un mur illusoire juste avant l'arène du loup rouge.
+On peut l'identifier comme une étagère sans livres.
+
+[Récompense Vanilla]
+- Comète
+"""
+dynamic = true
+vanilla_flag = 14007880
+lot_id = 14000880
+
+[[check]]
+region = """Académie de Raya Lucaria"""
+name = """Salle de classe de l'école - Office"""
+place = """
+[Position]
+Depuis le site de grâce "Salle de classe de l'école",
+allez dans le couloir, tournez à gauche.
+
+[Récompense Vanilla]
+- Manuel d'artisan des p. d'éclat (5)
+"""
+dynamic = true
+vanilla_flag = 67420
+lot_id = 14000950
+
+[[check]]
+region = """Académie de Raya Lucaria"""
+name = """Salon de débat - Cercle d'invocation de piège à balle"""
+place = """
+[Position]
+Depuis la section Jardin où vous avez rencontré l'envahisseur,
+franchissez la porte au sud et entrez dans le petit balcon.
+Suivez le mur est et sautez par-dessus la balustrade du balcon sur le petit rebord affleurant.
+Suivez le chemin jusqu'à l'alcôve voisine, puis montez à l'échelle.
+
+[Récompense Vanilla]
+- Scarabée de pierre d'éclat
+"""
+dynamic = true
+vanilla_flag = 14007910
+lot_id = 14000910
+
+[[check]]
+region = """Académie de Raya Lucaria"""
+name = """Salon de débat - Galerie"""
+place = """
+[Position]
+Du site de grâce "Salon de débat",
+dirigez-vous vers la cour et faites le tour du bâtiment.
+Sauter par-dessus une clôture, grimper sur une échelle,
+et sautez à travers une fenêtre cassée pour atteindre un palier supérieur.
+
+[Récompense Vanilla]
+- Icône de Radagon
+"""
+dynamic = true
+vanilla_flag = 14007940
+lot_id = 14000940
+
+[[check]]
+region = """Académie de Raya Lucaria"""
+name = """Toits de l'Académie - Clocher"""
+place = """
+[Position]
+Tout d'abord, passez devant le clocher et descendez de deux niveaux.
+De là, effectuez un saut en courant à travers une brèche
+pour atteindre une autre section de toits à l'ouest.
+
+[Récompense Vanilla]
+- Arbalète de la pleine lune
+"""
+dynamic = true
+vanilla_flag = 14007970
+lot_id = 14000970
+
+# Caelid (22 coffres)
+[[check]]
+region = """Caelid"""
+name = """Antre de Sellia - Mur illusoire"""
+place = """
+[Position]
+Derrière un mur dissimulé dans la grande salle qui précède la salle du boss.
+
+[Récompense Vanilla]
+- Lance de cristal
+"""
+dynamic = true
+vanilla_flag = 31117200
+lot_id = 31110200
+
+[[check]]
+region = """Caelid"""
+name = """Antre de Sellia - Salle secrète du sorcier"""
+place = """
+[Position]
+Après la statue de Marika, grimpez sur les cristaux dans la grande salle pour atteindre une corniche,
+puis laissez-vous tomber dans le trou qui se trouve au-delà.
+
+[Récompense Vanilla]
+- Cendres de cristalien
+"""
+dynamic = true
+vanilla_flag = 31117220
+lot_id = 31110220
+
+[[check]]
+region = """Caelid"""
+name = """Catacombes des défunts valeureux - Niveau inférieur putréfié"""
+place = """
+[Position]
+Dans la première salle, où des ennemis s'affrontent,
+descendez au niveau inférieur jonché de putréfaction écarlate.
+
+[Récompense Vanilla]
+- Effondrement stellaire
+"""
+dynamic = true
+vanilla_flag = 30167040
+lot_id = 30160040
+
+[[check]]
+region = """Caelid"""
+name = """Cavernes aux geôles - Entrée"""
+place = """
+[Position]
+À côté du site de grâce "Cavernes aux geôles".
+
+[Récompense Vanilla]
+- Arc runique
+"""
+dynamic = true
+vanilla_flag = 31217400
+lot_id = 31210400
+
+[[check]]
+region = """Caelid"""
+name = """Cavernes aux geôles - Caserne"""
+place = """
+[Position]
+Juste avant le levier permettant d'ouvrir les cages.
+
+[Récompense Vanilla]
+- Pierre de forge sombre (5)
+"""
+dynamic = true
+vanilla_flag = 31217200
+lot_id = 31210200
+
+[[check]]
+region = """Caelid"""
+name = """Château du Lion rouge - Toit de la Lame d'affûtage"""
+place = """
+[Position]
+Après la Lame d'affûtage incandescente,
+montez les escaliers jusqu'au toit et poursuivez jusqu'au bout.
+
+[Conditions]
+Le festival de Radahn doit être inactif ou terminé.
+
+[Récompense Vanilla]
+- Pierre de forge (6)
+"""
+dynamic = true
+vanilla_flag = 1051367910
+lot_id = 1051360910
+
+[[check]]
+region = """Caelid"""
+name = """Fort Gael - Niveau supérieur"""
+place = """
+[Position]
+Au niveau supérieur du Fort Gael.
+
+[Récompense Vanilla]
+- Héritage du Fléau des astres
+"""
+dynamic = true
+vanilla_flag = 1047387900
+lot_id = 1047380900
+
+[[check]]
+region = """Caelid"""
+name = """Fort Gael - Salle inférieure"""
+place = """
+[Position]
+À l'intérieur de la pièce sombre, sur la plateforme surélevée.
+
+[Récompense Vanilla]
+- Katar
+"""
+dynamic = true
+vanilla_flag = 1047387920
+lot_id = 1047380920
+
+[[check]]
+region = """Caelid"""
+name = """Galerie cristalline de Sellia - Cabane minière au niveau inférieur"""
+place = """
+[Position]
+Dans la cabane minière centrale.
+
+[Récompenses Vanilla]
+- Pierre gravitationnelle hérissée x6
+- Pierre gravitationnelle massive x3
+"""
+dynamic = true
+vanilla_flag = 32087900
+lot_id = 32080900
+
+[[check]]
+region = """Caelid"""
+name = """Galerie cristalline de Sellia - Cabane minière au niveau supérieur"""
+place = """
+[Position]
+Dans la cabane de mine la plus élevée, près de l'échelle de raccourci.
+
+[Récompense Vanilla]
+- Perce-roche
+"""
+dynamic = true
+vanilla_flag = 32087910
+lot_id = 32080910
+
+[[check]]
+region = """Caelid"""
+name = """Mur flamboyant - Petit Campement"""
+place = """
+[Position]
+Dans le camp ennemi, près du mur flamboyant.
+
+[Récompense Vanilla]
+- Oeuf endormi x2
+"""
+dynamic = true
+vanilla_flag = 1047397080
+lot_id = 1047390080
+
+[[check]]
+region = """Caelid"""
+name = """Relais en ruines de Caelid - Cave"""
+place = """
+[Position]
+Dans une petite pièce, au fond d'une salle souterraine remplie de sarcophages.
+
+[Récompense Vanilla]
+- Lame météorique
+"""
+dynamic = true
+vanilla_flag = 1047387910
+lot_id = 1047380910
+
+[[check]]
+region = """Caelid"""
+name = """Ruines abandonnées - Mur de brouillard des diablotins"""
+place = """
+[Position]
+Derrière la statue de diablotin.
+
+[Conditions]
+Nécessite une Clé-lame de pierre
+
+[Récompense Vanilla]
+- Épée de sainte Trina
+"""
+dynamic = true
+vanilla_flag = 1047407910
+lot_id = 1047400910
+
+[[check]]
+region = """Caelid"""
+name = """Ruines de Caelem - Campement"""
+place = """
+[Position]
+Sous une tente à côté du chariot abandonné.
+
+[Récompense Vanilla]
+- Arc runique
+"""
+dynamic = true
+vanilla_flag = 1047407900
+lot_id = 1047400900
+
+[[check]]
+region = """Caelid"""
+name = """Ruines de Caelem - Cave"""
+place = """
+[Position]
+Au fond de l'arène des boss.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Bouclier-visage
+"""
+dynamic = true
+vanilla_flag = 1048407900
+lot_id = 1048400900
+
+[[check]]
+region = """Caelid"""
+name = """Ruines de Caelem - Chariot abandonné"""
+place = """
+[Position]
+A l'arrière du char, au nord-ouest du site de grâce "Ruines de Caelem".
+
+[Récompense Vanilla]
+- Grand espadon
+"""
+dynamic = true
+vanilla_flag = 1047407920
+lot_id = 1047400920
+
+[[check]]
+region = """Caelid"""
+name = """Ruines de la rue des sages - Cave"""
+place = """
+[Position]
+Dans une cave souterraine, juste au nord des ruines.
+
+[Récompense Vanilla]
+- Fronde
+"""
+dynamic = true
+vanilla_flag = 1048397900
+lot_id = 1048390900
+
+[[check]]
+region = """Caelid"""
+name = """Sellia, cité de la sorcellerie - Salle du boss"""
+place = """
+[Position]
+Dans la salle située derrière le boss.
+
+[Conditions]
+- Allumez le clocher le plus proche de l'arène du boss
+  pour dissiper la barrière magique.
+- Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Bâton d'éclat de Lusat
+"""
+dynamic = true
+vanilla_flag = 1049397900
+lot_id = 1049390900
+
+[[check]]
+region = """Caelid"""
+name = """Sellia, cité de la sorcellerie - Barrière magique centrale"""
+place = """
+[Position]
+Dans une petite boîte, dans la partie centrale de la cité.
+
+[Conditions]
+Allumez le clocher central pour dissiper la barrière magique.
+
+[Récompense Vanilla]
+- Comète nocturne
+"""
+dynamic = true
+vanilla_flag = 1050397900
+lot_id = 1050390900
+
+[[check]]
+region = """Caelid"""
+name = """Sellia, cité de la sorcellerie - Barrière magique au Nord-Est"""
+place = """
+[Position]
+Dans une petite boîte, dans le quartier nord-est de la cité.
+
+[Conditions]
+Allumez le clocher nord-est pour dissiper la barrière magique.
+
+[Récompense Vanilla]
+- Clé-lame imprégnée
+"""
+dynamic = true
+vanilla_flag = 1050397910
+lot_id = 1050390910
+
+[[check]]
+region = """Caelid"""
+name = """Sellia, cité de la sorcellerie - Barrière magique au Nord-Ouest"""
+place = """
+[Position]
+Dans une petite boîte, dans la partie nord-ouest de la cité.
+
+[Conditions]
+Illuminez le clocher ouest pour dissiper la barrière magique.
+
+[Récompense Vanilla]
+- Talisman de dragon magique +1
+"""
+dynamic = true
+vanilla_flag = 1049397910
+lot_id = 1049390910
+
+[[check]]
+region = """Caelid"""
+name = """Viaduc infranchissable - Tour de guet"""
+place = """
+[Position]
+Dans le coin, au dernier étage.
+
+[Récompense Vanilla]
+- Talisman des flèches mordantes
+"""
+dynamic = true
+vanilla_flag = 1050367900
+lot_id = 1050360900
+
+# Tertre draconique de Greyoll (3 coffres)
+[[check]]
+region = """Tertre draconique de Greyoll"""
+name = """Fort Faroth - Tour"""
+place = """
+[Position]
+Entrez dans le fort et empruntez immédiatement l'échelle située sur votre gauche.
+Elle vous mènera à un coffre contenant le médaillon.
+
+[Récompense Vanilla]
+- Médaillon de Dectus (droite)
+"""
+dynamic = true
+vanilla_flag = 1051397900
+lot_id = 1051390900
+
+[[check]]
+region = """Tertre draconique de Greyoll"""
+name = """Tour de Lenne - Dernier étage de la tour"""
+place = """
+[Position]
+Au sommet de la tour de Lenne.
+Pour y accéder, vous devrez passer par une fenêtre
+en utilisant le saut spirituel.
+
+[Récompense Vanilla]
+- Mémolithe
+"""
+dynamic = true
+vanilla_flag = 60460
+lot_id = 1052410900
+
+[[check]]
+region = """Tertre draconique de Greyoll"""
+name = """Tour divine de Caelid - Arène du boss"""
+place = """
+[Position]
+Derrière l'arène du boss.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Espadon du déicide
+"""
+dynamic = true
+vanilla_flag = 34137900
+lot_id = 34130900
+
+# Plateau Altus (29 coffres)
+[[check]]
+region = """Plateau Altus"""
+name = """Cavernes du sage - Première salle avec un brasero #1"""
+place = """
+[Position]
+Au-delà du mur illusoire, après la cascade.
+
+[Récompense Vanilla]
+- Boulettes revigorantes x5
+"""
+dynamic = true
+vanilla_flag = 31197000
+lot_id = 31190000
+
+[[check]]
+region = """Plateau Altus"""
+name = """Cavernes du sage - Première salle avec un brasero #2"""
+place = """
+[Position]
+Au-delà du mur illusoire, après la cascade.
+
+[Récompense Vanilla]
+- Cendres de guerre perdues
+"""
+dynamic = true
+vanilla_flag = 31197010
+lot_id = 31190010
+
+[[check]]
+region = """Plateau Altus"""
+name = """Cavernes du sage - Mur illusoire aux deux braseros #1"""
+place = """
+[Position]
+Après les deux premiers coffres sur le chemin,
+une salle secrète se dissimule derrière un mur illusoire, entre deux braseros allumés.
+
+[Récompense Vanilla]
+- Patte de volaille en saumure argentée x5
+"""
+dynamic = true
+vanilla_flag = 31197040
+lot_id = 31190040
+
+[[check]]
+region = """Plateau Altus"""
+name = """Cavernes du sage - Mur illusoire aux deux braseros #2"""
+place = """
+[Position]
+Après les deux premiers coffres sur le chemin,
+une salle secrète se dissimule derrière un mur illusoire, entre deux braseros allumés.
+
+[Récompense Vanilla]
+- Capuche noire
+"""
+dynamic = true
+vanilla_flag = 31197050
+lot_id = 31190050
+
+[[check]]
+region = """Plateau Altus"""
+name = """Cavernes du sage - Mur illusoire aux deux braseros #3"""
+place = """
+[Position]
+Après les deux premiers coffres sur le chemin,
+une salle secrète se dissimule derrière un mur illusoire, entre deux braseros allumés.
+
+[Récompense Vanilla]
+- Bouclier du candélarbre
+"""
+dynamic = true
+vanilla_flag = 31197030
+lot_id = 31190030
+
+[[check]]
+region = """Plateau Altus"""
+name = """Cavernes du sage - Mur illusoire aux deux braseros #4"""
+place = """
+[Position]
+Après les deux premiers coffres sur le chemin,
+une salle secrète se dissimule derrière un mur illusoire, entre deux braseros allumés.
+
+[Récompense Vanilla]
+- Papillon naissant
+"""
+dynamic = true
+vanilla_flag = 31197060
+lot_id = 31190060
+
+[[check]]
+region = """Plateau Altus"""
+name = """Cavernes du sage - Mur illusoire dans une salle remplie d'ennemis"""
+place = """
+[Position]
+Dissimulé derrière un mur illusoire, gardé par des trash mobs.
+
+[Récompense Vanilla]
+- Clé-lame de pierre
+"""
+dynamic = true
+vanilla_flag = 31197080
+lot_id = 31190080
+
+[[check]]
+region = """Plateau Altus"""
+name = """Cavernes du sage - Avant la deuxième cascade #1"""
+place = """
+[Position]
+Sur le sentier, avant la deuxième cascade.
+
+[Récompense Vanilla]
+- Serres de rapace
+"""
+dynamic = true
+vanilla_flag = 31197100
+lot_id = 31190100
+
+[[check]]
+region = """Plateau Altus"""
+name = """Cavernes du sage - Avant la deuxième cascade #2"""
+place = """
+[Position]
+Sur le sentier, avant la deuxième cascade.
+
+[Récompense Vanilla]
+- Graisse de plaie draconique x4
+"""
+dynamic = true
+vanilla_flag = 31197090
+lot_id = 31190090
+
+[[check]]
+region = """Plateau Altus"""
+name = """Cavernes du sage - Avant la deuxième cascade (dans un recoin)"""
+place = """
+[Position]
+Sur le sentier, avant la deuxième cascade, près des deux coffres.
+
+[Récompense Vanilla]
+- Grande flèche dorée x10
+"""
+dynamic = true
+vanilla_flag = 31197110
+lot_id = 31190110
+
+[[check]]
+region = """Plateau Altus"""
+name = """Cavernes du sage - Avant l'arène de Garris #1"""
+place = """
+[Position]
+Derrière la cascade se trouve un mur illusoire, juste avant la salle du boss.
+
+[Récompense Vanilla]
+- Plumes noires de rapace
+"""
+dynamic = true
+vanilla_flag = 31197120
+lot_id = 31190120
+
+[[check]]
+region = """Plateau Altus"""
+name = """Cavernes du sage - Avant l'arène de Garris #2"""
+place = """
+[Position]
+Derrière la cascade se trouve un mur illusoire, juste avant la salle du boss.
+
+[Récompense Vanilla]
+- Masque squelettique
+"""
+dynamic = true
+vanilla_flag = 31197130
+lot_id = 31190130
+
+[[check]]
+region = """Plateau Altus"""
+name = """Chapelle de mande-orage - Coin"""
+place = """
+[Position]
+À l'intérieur de l'église, dans un coin.
+
+[Récompense Vanilla]
+- Bénédiction électrifiante du dragon
+"""
+dynamic = true
+vanilla_flag = 1040517020
+lot_id = 1040510020
+
+[[check]]
+region = """Plateau Altus"""
+name = """Chemin détourné de l'iniquité - Chariot de troll"""
+place = """
+[Position]
+À l'intérieur du chariot tiré par des trolls.
+
+[Récompense Vanilla]
+- Gourdin hérissé
+"""
+dynamic = true
+vanilla_flag = 1040547000
+lot_id = 1040540000
+
+[[check]]
+region = """Plateau Altus"""
+name = """Colline face à l'Arbre-Monde - Chariot à l'Est"""
+place = """
+[Position]
+À l'arrière du chariot de l'est.
+
+[Récompense Vanilla]
+- Épée dorée de troll
+"""
+dynamic = true
+vanilla_flag = 1038517090
+lot_id = 1038510090
+
+[[check]]
+region = """Plateau Altus"""
+name = """Colline face à l'Arbre-Monde - Chariot à l'Ouest"""
+place = """
+[Position]
+À l'arrière du chariot de l'ouest.
+
+[Récompense Vanilla]
+- Talisman de pavois
+"""
+dynamic = true
+vanilla_flag = 1038517030
+lot_id = 1038510030
+
+[[check]]
+region = """Plateau Altus"""
+name = """Croisée de la chaussée d'Altus - Petit Campement"""
+place = """
+[Position]
+Devant la tente jaune.
+
+[Récompense Vanilla]
+- Branche sacrificielle
+"""
+dynamic = true
+vanilla_flag = 1039517020
+lot_id = 1039510020
+
+[[check]]
+region = """Plateau Altus"""
+name = """Galerie d'Altus - Pièce latérale près de l'entrée"""
+place = """
+[Position]
+Contre le mur, dans la première pièce.
+
+[Récompense Vanilla]
+- Arc runique
+"""
+dynamic = true
+vanilla_flag = 32057910
+lot_id = 32050910
+
+[[check]]
+region = """Plateau Altus"""
+name = """Grotte du Parfumeur - Derrière la branche #1"""
+place = """
+[Position]
+Près de la deuxième grande plante toxique.
+
+[Récompense Vanilla]
+- Flacon de parfum
+"""
+dynamic = true
+vanilla_flag = 66780
+lot_id = 31180000
+
+[[check]]
+region = """Plateau Altus"""
+name = """Grotte du Parfumeur - Derrière la branche #2"""
+place = """
+[Position]
+Près de la deuxième grande plante toxique.
+
+[Récompense Vanilla]
+- Fragment de Vivejarre x10
+"""
+dynamic = true
+vanilla_flag = 31187020
+lot_id = 31180020
+
+[[check]]
+region = """Plateau Altus"""
+name = """Le Bastiombre - Aile ouest du château"""
+place = """
+[Position]
+Au nord-ouest du château.
+
+[Récompense Vanilla]
+- Prothèse de valkyrie
+"""
+dynamic = true
+vanilla_flag = 1039547300
+lot_id = 1039540300
+
+[[check]]
+region = """Plateau Altus"""
+name = """Ruines de Lux - Cave"""
+place = """
+[Position]
+Au fond de l'arène du boss.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Talisman d'épée rituelle
+"""
+dynamic = true
+vanilla_flag = 1038517050
+lot_id = 1038510050
+
+[[check]]
+region = """Plateau Altus"""
+name = """Ruines de Wyndham - Mur de brouillard des diablotins"""
+place = """
+[Position]
+Derrière la statue de diablotin.
+
+[Conditions]
+Nécessite une Clé-lame de pierre
+
+[Récompense Vanilla]
+- Talisman de dragon de perle +1
+"""
+dynamic = true
+vanilla_flag = 1038527000
+lot_id = 1038520000
+
+[[check]]
+region = """Plateau Altus"""
+name = """Ruines des Parfumeurs - Centre des ruines"""
+place = """
+[Position]
+Au centre des ruines, à découvert, près de la table.
+
+[Récompense Vanilla]
+- Manuel de Parfumeur (1)
+"""
+dynamic = true
+vanilla_flag = 67840
+lot_id = 1036510010
+
+[[check]]
+region = """Plateau Altus"""
+name = """Ruines des Parfumeurs - Barricade en bois"""
+place = """
+[Position]
+Dans une zone des ruines, on trouve une barricade en bois destructible posée au sol,
+qui dissimule un escalier.
+
+[Récompense Vanilla]
+- Talisman de Parfumeur
+"""
+dynamic = true
+vanilla_flag = 1036527010
+lot_id = 1036520010
+
+[[check]]
+region = """Plateau Altus"""
+name = """Ruines des Sylvains - Cave"""
+place = """
+[Position]
+Dans la cave des ruines sud.
+
+[Récompense Vanilla]
+- Courroux doré
+"""
+dynamic = true
+vanilla_flag = 1041537020
+lot_id = 1041530020
+
+[[check]]
+region = """Plateau Altus"""
+name = """Ruines Grouille-Sang - Arène du boss"""
+place = """
+[Position]
+Au fond de l'arène du boss.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Spirale sanglante
+"""
+dynamic = true
+vanilla_flag = 1040537010
+lot_id = 1040530010
+
+[[check]]
+region = """Plateau Altus"""
+name = """Tour de guet de la chaussée - Dernier étage de la tour"""
+place = """
+[Position]
+Au sommet de la Tour de guet de la chaussée.
+
+[Récompenses Vanilla]
+- Arc géant
+- Grande flèche x20
+"""
+dynamic = true
+vanilla_flag = 1042547060
+lot_id = 1042540060
+
+[[check]]
+region = """Plateau Altus"""
+name = """Tour illusoire - Dernier étage de la tour"""
+place = """
+[Position]
+Au sommet de la Tour illusoire.
+
+[Conditions]
+Vous devez toucher trois Emblèmes fantômes pour faire apparaître la tour.
+- Juste à côté du socle de la statue de diablotin.
+- Dirigez-vous vers le sud-sud-ouest, en direction de la falaise ou de l'alcôve,
+  des diablotins aux crocs spectraux y montent la garde autour de l'emblème.
+- Allez vers l'est, en direction du pont brisé ou de la crête,
+  puis frappez le rocher illusoire lumineux pour révéler l'emblème et touchez-le.
+
+[Récompenses Vanilla]
+- Lame indiscernable
+- Forme indiscernable
+"""
+dynamic = true
+vanilla_flag = 1039537050
+lot_id = 1039530050
+
+# Faubourgs de la capitale (2 coffres)
+[[check]]
+region = """Faubourgs de la capitale"""
+name = """Arbre fantôme du mur extérieur - Chariot de l'ulcéreux"""
+place = """
+[Position]
+Au sud du site de grâce.
+
+[Récompense Vanilla]
+- Fléau des Géants
+"""
+dynamic = true
+vanilla_flag = 1042507000
+lot_id = 1042500000
+
+[[check]]
+region = """Faubourgs de la capitale"""
+name = """Galerie scellée - Entrée"""
+place = """
+[Position]
+Dans une zone secrète du tunnel.
+
+[Récompense Vanilla]
+- Perle de mineur de pierre de forge (2)
+"""
+dynamic = true
+vanilla_flag = 34127900
+lot_id = 34120900
+
+# Mont Gelmir (2 coffres)
+[[check]]
+region = """Mont Gelmir"""
+name = """Tombe des héros de Gelmir - Arène du boss"""
+place = """
+[Position]
+Au fond de l'arène du boss.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Mortefleur
+"""
+dynamic = true
+vanilla_flag = 30097000
+lot_id = 30090000
+
+[[check]]
+region = """Mont Gelmir"""
+name = """Tombe des héros de Gelmir - Pièce de l'autre côté de la lave"""
+place = """
+[Position]
+Avancez dans le couloir du char en utilisant les alcôves latérales
+pour éviter le char et les squelettes.
+Au fond, là où commence la mare de lave, traversez la lave
+pour rejoindre le passage latéral sur la gauche et accéder à la salle.
+
+[Récompense Vanilla]
+- Annulaire
+"""
+dynamic = true
+vanilla_flag = 30097010
+lot_id = 30090010
+
+# Leyndell, capitale royale (6 coffres)
+[[check]]
+region = """Leyndell, capitale royale"""
+name = """Balcon sur l'avenue - Pièce sous le balcon"""
+place = """
+[Position]
+Juste après le cimetière, dans le bâtiment où se trouvent les lanceurs de jarres de foudre,
+dans le coffre situé derrière la porte grillagée.
+
+[Récompense Vanilla]
+- Clé-lame de pierre
+"""
+dynamic = true
+vanilla_flag = 11007980
+lot_id = 11000980
+
+[[check]]
+region = """Leyndell, capitale royale"""
+name = """Cathédrale des parias - Arène du boss"""
+place = """
+[Position]
+Au fond de l'arène du boss.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Faveur de l'Arbre-Monde +1
+"""
+dynamic = true
+vanilla_flag = 35007700
+lot_id = 35000700
+
+[[check]]
+region = """Leyndell, capitale royale"""
+name = """Pont divin - Coffre du Golem endormi"""
+place = """
+[Position]
+Près du Golem endormi.
+
+[Récompense Vanilla]
+- Talisman de la larme bénie
+"""
+dynamic = true
+vanilla_flag = 11007994
+lot_id = 11001020
+
+[[check]]
+region = """Leyndell, capitale royale"""
+name = """Rempart oriental de la capitale - Demeure seigneuriale"""
+place = """
+[Position]
+Deuxième étage de la tour, après avoir gravi l'échelle.
+
+[Récompense Vanilla]
+- Flacon de parfum
+"""
+dynamic = true
+vanilla_flag = 66710
+lot_id = 11000130
+
+[[check]]
+region = """Leyndell, capitale royale"""
+name = """Sanctuaire de l'Arbre-Monde - Galerie"""
+place = """
+[Position]
+Au niveau supérieur du Sanctuaire.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Arc de l'Arbre-Monde
+"""
+dynamic = true
+vanilla_flag = 11007015
+lot_id = 11000015
+
+[[check]]
+region = """Leyndell, capitale royale"""
+name = """Sceau de la Flamme exaltée - Mur illusoire"""
+place = """
+[Position]
+Se trouve dans le couloir d'un passage secret,
+près du site de grâce "Sceau de la Flamme exaltée".
+Laissez-vous tomber prudemment de plateforme en plateforme jusqu'au niveau inférieur.
+
+[Récompense Vanilla]
+- Arc runique
+"""
+dynamic = true
+vanilla_flag = 35007780
+lot_id = 35000780
+
+# Cimes des Géants (6 coffres)
+[[check]]
+region = """Cimes des Géants"""
+name = """Catacombes des Cimes des Géants - Arène du boss"""
+place = """
+[Position]
+Au fond de l'arène du boss.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Mortefleur
+"""
+dynamic = true
+vanilla_flag = 30187900
+lot_id = 30180900
+
+[[check]]
+region = """Cimes des Géants"""
+name = """Catacombes des Cimes des Géants - Sous-sol secret"""
+place = """
+[Position]
+Empruntez le premier ascenseur que vous trouvez,
+puis marchez de nouveau sur la plaque pour le faire remonter.
+Une fois totalement remonté, vous découvrirez une seconde plateforme sur l'ascenseur
+qui vous mènera aux niveaux les plus profonds des catacombes.
+Poursuivez votre chemin en passant devant deux pièges à souffle glacial.
+
+[Récompense Vanilla]
+- Cendres de moine-gardien du feu
+"""
+dynamic = true
+vanilla_flag = 30187070
+lot_id = 30180070
+
+[[check]]
+region = """Cimes des Géants"""
+name = """Garnison des gardiens - Dernier étage de la tour"""
+place = """
+[Position]
+Au sommet de la plus haute tour de la Garnison des gardiens.
+
+[Récompense Vanilla]
+- Bréviaire des Géants
+"""
+dynamic = true
+vanilla_flag = 1052557900
+lot_id = 1052550900
+
+[[check]]
+region = """Cimes des Géants"""
+name = """Ruines de l'observatoire céleste - Cave (Missable)"""
+place = """
+[Position]
+Dans une cave scellée, en présence d'une méduse.
+L'accès s'obtient en invoquant "Cendres de méduse spirituelle" devant la méduse.
+
+[Conditions]
+Nécessite "Cendres de méduse spirituelle"
+
+[Récompense Vanilla]
+- Lame de pierre d'éclat primordiale
+"""
+dynamic = true
+vanilla_flag = 1051567900
+lot_id = 1051560900
+
+[[check]]
+region = """Cimes des Géants"""
+name = """Ruines de Zamor - Cave"""
+place = """
+[Position]
+Dans une cave des ruines.
+
+[Récompense Vanilla]
+- Perle de mineur de pierre de forge (3)
+"""
+dynamic = true
+vanilla_flag = 1049537900
+lot_id = 1049530900
+
+[[check]]
+region = """Cimes des Géants"""
+name = """Tour hérétique - Dernier étage de la tour"""
+place = """
+[Position]
+Au sommet de la Tour hérétique, au-delà d'un pont invisible.
+
+[Récompense Vanilla]
+- Pluie d'étoiles primordiale
+"""
+dynamic = true
+vanilla_flag = 1052577900
+lot_id = 1052570900
+
+# Ruines de Farum Azula (3 coffres)
+[[check]]
+region = """Ruines de Farum Azula"""
+name = """Ruines de Farum Azula - Bâtiments effondrés"""
+place = """
+[Position]
+Après les oiseaux et le Dragon ancien dans le jeu en Vanilla,
+tournez à gauche et sautez sur les rochers flottants pour rejoindre le bâtiment.
+Grimpez à l'échelle.
+
+[Récompense Vanilla]
+- Égide draconique
+"""
+dynamic = true
+vanilla_flag = 13007940
+lot_id = 13000940
+
+[[check]]
+region = """Ruines de Farum Azula"""
+name = """Ruines de Farum Azula - Grand ascenseur circulaire"""
+place = """
+[Position]
+Rendez-vous au site de grâce "Toit du Temple des dragons".
+Dirigez-vous vers l'est et descendez l'échelle.
+Regardez immédiatement par-dessus la rambarde :
+vous apercevrez un bloc rocheux en suspension sur lequel vous pouvez sauter.
+Sautez dessus et longez la corniche jusqu'à atteindre un coffre contenant l'ensemble complet.
+
+[Récompenses Vanilla]
+- Casque de chevalier draconique
+- Armure de chevalier draconique
+- Gantelets de chevalier draconique
+- Jambières de chevalier draconique
+"""
+dynamic = true
+vanilla_flag = 13007920
+lot_id = 13000920
+
+[[check]]
+region = """Ruines de Farum Azula"""
+name = """Ruines de Farum Azula - Invasion de Bernahl"""
+place = """
+[Position]
+Depuis le site de grâce "Abords du grand pont",
+montez sur le pont et dirigez-vous vers le nord,
+descendez quelques marches, puis une échelle,
+pour atteindre une longue passerelle où apparaîtra Bernahl.
+
+[Récompense Vanilla]
+- Talisman d'ancien seigneur
+"""
+dynamic = true
+vanilla_flag = 13007950
+lot_id = 13000950
+
+# Champs enneigés consacrés (6 coffres)
+[[check]]
+region = """Champs enneigés consacrés"""
+name = """Champs enneigés consacrés (Grâce) - Chariot de troll"""
+place = """
+[Position]
+Dans un chariot itinérant qui apparaît à cet emplacement.
+
+[Récompense Vanilla]
+- Torche de sainte Trina
+"""
+dynamic = true
+vanilla_flag = 1049547900
+lot_id = 1049540900
+
+[[check]]
+region = """Champs enneigés consacrés"""
+name = """Champs enneigés consacrés intérieurs - Chariot de troll"""
+place = """
+[Position]
+À l'intérieur du grand chariot sur la route, gardé par le duo de chefs.
+
+[Récompense Vanilla]
+- Épée courbée gracieuse
+"""
+dynamic = true
+vanilla_flag = 1048557900
+lot_id = 1048550900
+
+[[check]]
+region = """Champs enneigés consacrés"""
+name = """Chemin secret vers l'Arbre-Sacré - Arène du boss"""
+place = """
+[Position]
+Au fond de l'arène du boss.
+
+[Récompense Vanilla]
+- Mortefleur
+"""
+dynamic = true
+vanilla_flag = 30207910
+lot_id = 30200910
+
+[[check]]
+region = """Champs enneigés consacrés"""
+name = """Chemin secret vers l'Arbre-Sacré - Passerelle invisible"""
+place = """
+[Position]
+Dans la grande salle centrale, une section de la rambarde est brisée.
+À cet endroit, vous pouvez vous laisser tomber sur une plateforme invisible
+et rejoindre une petite pièce.
+
+[Récompense Vanilla]
+- Scarabée d'argent
+"""
+dynamic = true
+vanilla_flag = 30207900
+lot_id = 30200900
+
+[[check]]
+region = """Champs enneigés consacrés"""
+name = """Ruines d'anis jaune - Cave"""
+place = """
+[Position]
+Dans le sous-sol de la ruine.
+On y accède en sautant depuis le mur effondré de la ruine principale, sur la gauche.
+
+[Récompense Vanilla]
+- Frénésie intolérable
+"""
+dynamic = true
+vanilla_flag = 1047557900
+lot_id = 1047550900
+
+[[check]]
+region = """Champs enneigés consacrés"""
+name = """Tour de p. d'éclat de l'Albinaurique - Petit plateau"""
+place = """
+[Position]
+Sur le petit plateau, vous pouvez soit descendre depuis la falaise, côté est,
+soit sauter depuis la Tour de p. d'éclat de l'Albinaurique.
+
+[Conditions]
+{!} Si vous souhaitez passer par la tour, vous devez résoudre l'énigme. {!}
+
+Pour briser le sceau, vous devez invoquer les Cendres de diablotin à crocs
+(vendues par le Marchand isolé au sein de l'Académie de Raya Lucaria)
+puis éliminer les diablotins qui apparaissent.
+
+Autrement, lancez des fléchettes de cristal ou utilisez une branche ensorcelante
+sur l'un des diablotins pour qu'il s'en prenne à l'autre.
+
+[Récompense Vanilla]
+- Arc runique
+"""
+dynamic = true
+vanilla_flag = 1050557900
+lot_id = 1050550900
+
+# Arbre-Sacré de Miquella (7 coffres)
+[[check]]
+region = """Arbre-Sacré de Miquella"""
+name = """Canal de drainage - Galerie de la cathédrale"""
+place = """
+[Position]
+Accessible par une ouverture dans le toit de la cathédrale.
+
+[Récompense Vanilla]
+- Talisman de pavois draconique
+"""
+dynamic = true
+vanilla_flag = 15007930
+lot_id = 15000930
+
+[[check]]
+region = """Arbre-Sacré de Miquella"""
+name = """Charmille de l'Arbre-Sacré - Tour d'ascenseur"""
+place = """
+[Position]
+Au sommet de la tour.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Pierre de forge des dragons anciens
+"""
+dynamic = true
+vanilla_flag = 15007460
+lot_id = 15000460
+
+[[check]]
+region = """Arbre-Sacré de Miquella"""
+name = """Mur intérieur d'Elphael - Derrière les branches"""
+place = """
+[Position]
+Dans une pièce, près du site de grâce.
+
+[Récompense Vanilla]
+- Épée de cristal putréfiée
+"""
+dynamic = true
+vanilla_flag = 15007860
+lot_id = 15000860
+
+[[check]]
+region = """Arbre-Sacré de Miquella"""
+name = """Place du village de l'Arbre-Sacré - Pièce décadente sous l'escargot"""
+place = """
+[Position]
+Dans une pièce située deux étages en dessous du
+site de grâce "Place du village de l'Arbre-Sacré".
+
+[Récompense Vanilla]
+- Médaillon d'ambre vert émeraude +2
+"""
+dynamic = true
+vanilla_flag = 15007350
+lot_id = 15000350
+
+[[check]]
+region = """Arbre-Sacré de Miquella"""
+name = """Salle de prière - Chambre près du belvédère"""
+place = """
+[Position]
+Sautez pour atteindre la zone où se trouve le belvédère.
+
+[Récompense Vanilla]
+- Finlay, chev. de la Noble putréfaction
+"""
+dynamic = true
+vanilla_flag = 15007580
+lot_id = 15000580
+
+[[check]]
+region = """Arbre-Sacré de Miquella"""
+name = """Salle de prière - Mur de brouillard des diablotins sous la grâce"""
+place = """
+[Position]
+Derrière une statue de diablotin dans la salle,
+juste en dessous du site de grâce.
+
+[Conditions]
+Nécessite une Clé-lame de pierre
+
+[Récompense Vanilla]
+- Triple halos de lumière
+"""
+dynamic = true
+vanilla_flag = 15007560
+lot_id = 15000560
+
+[[check]]
+region = """Arbre-Sacré de Miquella"""
+name = """Salle de prière - Pièce en hauteur après une ascension architecturale"""
+place = """
+[Position]
+Après le check "Salle de prière - Chambre près du belvédère",
+dirigez-vous vers le nord-ouest et gravissez la structure en diagonale jusqu'à la corniche où se trouve la pièce.
+
+[Récompense Vanilla]
+- Pierre de forge sombre des dragons anciens
+"""
+dynamic = true
+vanilla_flag = 15007590
+lot_id = 15000590
+
+# La Siofra (3 coffres)
+[[check]]
+region = """La Siofra"""
+name = """Bois ancestraux - Ruines aquatiques"""
+place = """
+[Position]
+Dans une ruine au nord de Domaine de Sacrecorne (Nord).
+
+[Récompense Vanilla]
+- Tête de progéniture ancestrale
+"""
+dynamic = true
+vanilla_flag = 12027090
+lot_id = 12020090
+
+[[check]]
+region = """La Siofra"""
+name = """Sanctuaire de la nuit - Mur de brouillard des diablotins"""
+place = """
+[Position]
+Derrière la statue de diablotin, dans la cathédrale.
+
+[Conditions]
+Nécessite une Clé-lame de pierre
+
+[Récompense Vanilla]
+- Cendres de larme imitatrice
+"""
+dynamic = true
+vanilla_flag = 12027880
+lot_id = 12020880
+
+[[check]]
+region = """La Siofra"""
+name = """Sanctuaire de la nuit - Sous le trône géant"""
+place = """
+[Position]
+Sous le trône géant, au fond de cette zone.
+
+[Conditions]
+Nécessite la quête de Ranni
+
+[Récompenses Vanilla]
+- Lame digicide
+- Grand muguet fantomatique
+"""
+dynamic = true
+vanilla_flag = 12027080
+lot_id = 12020080
+
+# Mausolée de la dynastie Mohgwyn (1 coffre)
+[[check]]
+region = """Mausolée de la dynastie Mohgwyn"""
+name = """Centre du Mausolée de la dynastie - Scène de l'Autel"""
+place = """
+[Position]
+Devant l'autel d'une grande figure.
+
+[Récompense Vanilla]
+- Pierre de forge sombre des dragons anciens
+"""
+dynamic = true
+vanilla_flag = 12057900
+lot_id = 12050900
+
+# L'Ainsel (12 coffres)
+[[check]]
+region = """L'Ainsel"""
+name = """Aval de l'Ainsel - Arène du boss"""
+place = """
+[Position]
+Au fond de l'arène du boss, sous le trône géant.
+
+[Conditions]
+Nécessite d'avoir d'abord vaincu le boss.
+
+[Récompense Vanilla]
+- Grand muguet fantomatique
+"""
+dynamic = true
+vanilla_flag = 12017910
+lot_id = 12010910
+
+[[check]]
+region = """L'Ainsel"""
+name = """Grand cloître - Sous la statue"""
+place = """
+[Position]
+Sous une immense statue infestée par la putréfaction écarlate,
+au bout du Grand cloître.
+
+[Récompense Vanilla]
+- Aiguillon de scorpion
+"""
+dynamic = true
+vanilla_flag = 12017920
+lot_id = 12010920
+
+[[check]]
+region = """L'Ainsel"""
+name = """Lac putréfié - Sud-Ouest du lac"""
+place = """
+[Position]
+Dans une ruine, dans la partie Ouest du Lac putréfié.
+
+[Récompense Vanilla]
+- Manuel de guerrier nomade (22)
+"""
+dynamic = true
+vanilla_flag = 67890
+lot_id = 12010020
+
+[[check]]
+region = """L'Ainsel"""
+name = """Nokstella - Première salle de l'escalier"""
+place = """
+[Position]
+Dans une petite pièce, après l'escalier.
+
+[Récompense Vanilla]
+- Targe de la fourmi
+"""
+dynamic = true
+vanilla_flag = 12017970
+lot_id = 12010970
+
+[[check]]
+region = """L'Ainsel"""
+name = """Nokstella - Salle du second escalier"""
+place = """
+[Position]
+Au deuxième étage de l'immeuble.
+
+[Récompense Vanilla]
+- Perle de cueilleur de muguet fant. (2)
+"""
+dynamic = true
+vanilla_flag = 12017980
+lot_id = 12010980
+
+[[check]]
+region = """L'Ainsel"""
+name = """Nokstella - Pièce sombre en haut des escaliers"""
+place = """
+[Position]
+À l'étage du bâtiment,
+accessible par une fenêtre située dans le couloir de droite.
+
+[Récompense Vanilla]
+- Pierre de forge sombre (7)
+"""
+dynamic = true
+vanilla_flag = 12017940
+lot_id = 12010940
+
+[[check]]
+region = """L'Ainsel"""
+name = """Nokstella - Mur de brouillard des diablotins"""
+place = """
+[Position]
+Derrière la statue de diablotin, tout en haut du bâtiment.
+
+[Conditions]
+Nécessite une Clé-lame de pierre
+
+[Récompense Vanilla]
+- Pantins de noctedame et d'épéiste
+"""
+dynamic = true
+vanilla_flag = 12017990
+lot_id = 12010990
+
+[[check]]
+region = """L'Ainsel"""
+name = """Nokstella - Au fond d'une grande salle"""
+place = """
+[Position]
+À l'intérieur du bâtiment, gardé par une Sphère d'argent.
+
+[Récompense Vanilla]
+- Grand muguet fantomatique
+"""
+dynamic = true
+vanilla_flag = 12017690
+lot_id = 12010690
+
+[[check]]
+region = """L'Ainsel"""
+name = """Nokstella - Fond d'une grande salle, avec une embuscade d'envergure"""
+place = """
+[Position]
+À l'intérieur du bâtiment, gardé par une vague de Larmes d'argent qui surgissent,
+ainsi que par une Sphère d'argent.
+
+[Récompense Vanilla]
+- Pierre de forge sombre (7)
+"""
+dynamic = true
+vanilla_flag = 12017700
+lot_id = 12010700
+
+[[check]]
+region = """L'Ainsel"""
+name = """Nokstella - Autel de la cathédrale"""
+place = """
+[Position]
+Dans la base d'une crypte-chaire située au sein de la cathédrale.
+
+[Récompense Vanilla]
+- Lune de Nokstella
+"""
+dynamic = true
+vanilla_flag = 12017960
+lot_id = 12010960
+
+[[check]]
+region = """L'Ainsel"""
+name = """Nokstella - Escalier d'une tour isolée"""
+place = """
+[Position]
+À l'intérieur de la tour, gardée par un trash mob.
+
+[Récompense Vanilla]
+- Muguet fantomatique (9)
+"""
+dynamic = true
+vanilla_flag = 12017950
+lot_id = 12010950
+
+[[check]]
+region = """L'Ainsel"""
+name = """Ruines du palais d'Uhl - Sommet des ruines"""
+place = """
+[Position]
+Au sommet des ruines.
+On y accède en longeant le mur nord
+depuis le site de grâce "Lit principal de l'Ainsel".
+
+[Conditions]
+Après avoir remis la Lame digicide à Ranni.
+
+[Récompense Vanilla]
+- Aile d'Astel
+"""
+dynamic = true
+vanilla_flag = 12017900
+lot_id = 12010900
+
+# Profondeurs de Fonderacine (1 coffre)
+[[check]]
+region = """Profondeurs de Fonderacine"""
+name = """Profondeurs de Fonderacine - Arbre géant creux"""
+place = """
+[Position]
+À l'intérieur de l'arbre géant creux, derrière le boss.
+
+[Récompenses Vanilla]
+- Heaume arboriforme du Creuset
+- Armure arboriforme du Creuset
+- Gantelets du Creuset
+- Jambières du Creuset
+"""
+dynamic = true
+vanilla_flag = 12037300
+lot_id = 12030300
+
+# Plaine sépulcrale (12 coffres)
+[[check]]
+region = """Plaine sépulcrale"""
+name = """Catacombes de la faille brumeuse - Rebord secret en hauteur"""
+place = """
+[Position]
+En partant de la dernière salle, celle dotée d'un plafond hérissé de pointes qui s'abaisse à trois reprises,
+dirigez-vous vers l'estrade surélevée située de l'autre côté (où se trouve un sarcophage en pierre).
+Déclenchez le piège, puis sautez dans l'alcôve
+dissimulée au sein du plafond mobile pour remonter jusqu'au coffre.
+
+[Récompense Vanilla]
+- Cendres de guerre : Charge fulminante
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 40007900
+lot_id = 40000900
+
+[[check]]
+region = """Plaine sépulcrale"""
+name = """Chambre du seigneur du château - Tour périphérique"""
+place = """
+[Position]
+Au sommet de la tour.
+Pour y accéder, sautez par-dessus le balcon situé juste à l'Est
+du site de grâce "Chambre du seigneur du château", puis descendez sur les rochers en contrebas.
+Suivez les rochers jusqu'à la tour, puis empruntez les escaliers et les échelles pour atteindre le toit.
+
+[Récompense Vanilla]
+- Cendres de guerre : Posture unilatérale
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2048447810
+lot_id = 2048440810
+
+[[check]]
+region = """Plaine sépulcrale"""
+name = """Croix de la Chaussée royale - Porte des remparts"""
+place = """
+[Position]
+Sur le toit du château.
+Pour y parvenir, rejoignez d'abord le site de grâce "Croix de la Chaussée royale",
+puis dirigez-vous vers le sud-ouest et laissez-vous tomber sur le toit
+situé juste à l'ouest de la cascade.
+
+[Récompense Vanilla]
+- Lame sorcière de Caria
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047447820
+lot_id = 2047440820
+
+[[check]]
+region = """Plaine sépulcrale"""
+name = """Entrée du château - Campement"""
+place = """
+[Position]
+Sous une tente grise
+
+[Récompense Vanilla]
+- Flacon de parfum incendiaire
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047447840
+lot_id = 2047440840
+
+[[check]]
+region = """Plaine sépulcrale"""
+name = """Entrée du château - Tour de guet"""
+place = """
+[Position]
+Au sommet d'une tour de guet.
+
+[Récompense Vanilla]
+- Damoiselle
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047447800
+lot_id = 2047440800
+
+[[check]]
+region = """Plaine sépulcrale"""
+name = """Geôles de Belurat - Plateforme en bois"""
+place = """
+[Position]
+Dans la salle où l'on descend sur des bocaux suspendus.
+En empruntant un certain chemin lors de la descente,
+il est possible d'atterrir sur la plateforme en bois.
+
+[Récompense Vanilla]
+- Grand pot fissuré
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 66900
+lot_id = 41000140
+
+[[check]]
+region = """Plaine sépulcrale"""
+name = """Pilier de suppression - Dernier étage du pilier"""
+place = """
+[Position]
+Au sommet du Pilier de suppression.
+
+[Récompense Vanilla]
+- Pierre de forge des dragons anciens
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2048417800
+lot_id = 2048410800
+
+[[check]]
+region = """Plaine sépulcrale"""
+name = """Poste de garde du château d'Ensis - Petite pièce sous la grâce"""
+place = """
+[Position]
+Dans une salle d'armurerie,
+juste en dessous du site de grâce "Poste de garde du château d'Ensis".
+
+[Récompense Vanilla]
+- Manuel de chevalier loyal
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 68790
+lot_id = 2047440810
+
+[[check]]
+region = """Plaine sépulcrale"""
+name = """Poste de garde du château d'Ensis - Local de stockage près de l'envahisseur"""
+place = """
+[Position]
+Dans la cour où vous affrontez l'envahisseur,
+il y a une brèche dans le mur, dans l'angle nord-ouest,
+qui mène, en descendant, au local de stockage.
+
+[Récompense Vanilla]
+- Bouclier lupin
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047447830
+lot_id = 2047440830
+
+[[check]]
+region = """Plaine sépulcrale"""
+name = """Poste de garde du château d'Ensis - Armurerie de la Tour"""
+place = """
+[Position]
+Dans l'armurerie de la tour,
+devant le site de grâce "Chambre du seigneur du château".
+
+[Récompense Vanilla]
+- Clé-lame imprégnée
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2048447800
+lot_id = 2048440800
+
+[[check]]
+region = """Plaine sépulcrale"""
+name = """Ruines calcinées - Pièce à l'étage"""
+place = """
+[Position]
+Derrière une porte, dans la plus haute tour des ruines,
+qui est drapée d'étoffe.
+
+[Récompense Vanilla]
+- Lame de miséricorde
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047417800
+lot_id = 2047410800
+
+[[check]]
+region = """Plaine sépulcrale"""
+name = """Ville panoramique - Pièce à l'étage"""
+place = """
+[Position]
+À l'intérieur de la tour.
+
+[Récompense Vanilla]
+- Héritage de la Divinité extérieure
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2045417800
+lot_id = 2045410800
+
+# Altus Occulte (12 coffres)
+[[check]]
+region = """Altus Occulte"""
+name = """Catacombes de la lumière noire - Pièce secrète"""
+place = """
+[Position]
+Après avoir actionné le levier pour allumer les torches,
+sautez par-dessus la rambarde et longez le bord pour trouver un coffre dissimulé.
+
+[Récompense Vanilla]
+- Médaillon d'ambre vert émeraude +3
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 40027020
+lot_id = 40020020
+
+[[check]]
+region = """Altus Occulte"""
+name = """Catacombes de la lumière noire - Derrière le Diablotin à grande gueule"""
+place = """
+[Position]
+Dans la pièce où se trouve le Diablotin à grande gueule géant,
+actionnez le levier situé dans la salle au nord pour faire descendre le piédestal.
+
+[Récompense Vanilla]
+- Cendres de diablotin à grande gueule
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 40027220
+lot_id = 40020220
+
+[[check]]
+region = """Altus Occulte"""
+name = """Fort de la réprimande - Arrière du fort de la réprimande"""
+place = """
+[Position]
+Empruntez l'échelle située derrière l'endroit
+où un tueur de Réprouvés (en Vanilla) vous tombe dessus.
+
+[Conditions]
+Effectuez un saut avec élan,
+ou utilisez un saut spirituel pour sauter jusqu'au fort.
+
+[Récompense Vanilla]
+- Pierre de forge des dragons anciens
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2049437520
+lot_id = 2049430520
+
+[[check]]
+region = """Altus Occulte"""
+name = """Fort de la réprimande - Cellules de donjon"""
+place = """
+[Position]
+Au fond de la cour, se trouve un escalier menant à une cave.
+Dans cette pièce, vous trouverez une échelle descendant
+juste en face de la porte par laquelle vous venez d'entrer.
+
+[Récompenses Vanilla]
+- Pierre de forge (7)
+- Pierre solaire x3
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2049437500
+lot_id = 2049430500
+
+[[check]]
+region = """Altus Occulte"""
+name = """Fort de la réprimande - Enchevêtrement de cages"""
+place = """
+[Position]
+Avant d'emprunter les escaliers qui mènent aux remparts,
+sautez par-dessus les cages renversées.
+
+[Récompense Vanilla]
+- Talisman de dragon de feu +3
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2049437270
+lot_id = 2049430270
+
+[[check]]
+region = """Altus Occulte"""
+name = """Fort de la réprimande - Haute tour derrière le boss"""
+place = """
+[Position]
+Au sommet de la tour du fort,
+derrière le boss.
+
+[Récompense Vanilla]
+- Manuel de prêtre de bataille (2)
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 68820
+lot_id = 2049430510
+
+[[check]]
+region = """Altus Occulte"""
+name = """Fort de la faille brumeuse - Cour derrière les lance-flammes"""
+place = """
+[Position]
+Dans la cour du fort, à l'opposé du boss.
+
+[Récompense Vanilla]
+- Fléau serpentin
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047457900
+lot_id = 2047450900
+
+[[check]]
+region = """Altus Occulte"""
+name = """Fort de la faille brumeuse - Sommet de la tour du rempart le plus au sud"""
+place = """
+[Position]
+Au sommet de la plus haute tour du fort.
+Commencez par pénétrer dans le fort, puis descendez le long de la falaise
+par la petite brèche située à l'est du bâtiment
+où se trouve le boss, et grimpez jusqu'au sommet de la tour.
+
+[Récompense Vanilla]
+- Talisman des flèches mordantes
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047457910
+lot_id = 2047450910
+
+[[check]]
+region = """Altus Occulte"""
+name = """Fort de la faille brumeuse - Salle du boss"""
+place = """
+[Position]
+À l'intérieur de la pièce, derrière le boss.
+
+[Récompenses Vanilla]
+- Fragment d'os béni
+- Pierre de forge (8)
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047457920
+lot_id = 2047450920
+
+[[check]]
+region = """Altus Occulte"""
+name = """Ruines de Moorth - Fosse des ruines"""
+place = """
+[Position]
+Dans un coffre déjà ouvert, situé au sein de la fosse dans les Ruines de Moorth,
+dans un sanctuaire gardé par des ennemis de base.
+
+[Récompense Vanilla]
+- Arcs dorés
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2049447900
+lot_id = 2049440900
+
+[[check]]
+region = """Altus Occulte"""
+name = """Ruines d'Unte - Sanctuaire de cour"""
+place = """
+[Position]
+À l'intérieur des ruines, dans la cour
+bloquée par un Golem-Fourneau désactivé.
+
+[Conditions]
+Réactivez le Golem-Fourneau à l'aide d'un "Grand pot du fourneau",
+lancé depuis le sommet de l'une des ruines extérieures.
+Sinon, effectuez une série de sauts périlleux à dos de Torrent,
+en partant de l'angle arrière du bâtiment, près de la brèche dans le mur.
+
+[Récompense Vanilla]
+- Arc doré géant
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2050467910
+lot_id = 2050460910
+
+[[check]]
+region = """Altus Occulte"""
+name = """Tour de Rabbath - Dernier étage de la tour"""
+place = """
+[Position]
+Au sommet de la Tour de Rabbath.
+
+[Conditions]
+Accessible via un saut spirituel scellé
+ou en descendant depuis l'Arrière-pays.
+
+[Récompense Vanilla]
+- Canon de Rabbath
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2051467900
+lot_id = 2051460900
+
+# Base de Rauh (5 coffres)
+[[check]]
+region = """Base de Rauh"""
+name = """Base des ruines antiques - Petit Campement"""
+place = """
+[Position]
+Sous une tente brune.
+
+[Récompense Vanilla]
+- Talisman du bouclier perlé
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2047477900
+lot_id = 2047470900
+
+[[check]]
+region = """Base de Rauh"""
+name = """Catacombes du Scorpion - Chambre haute secrète"""
+place = """
+[Position]
+Lorsque vous tomberez sur un pont patrouillé par un Yeux de Malemort,
+vous pourrez vous laisser tomber sur le côté, sur un sentier en contrebas.
+
+[Récompense Vanilla]
+- Manuel du chev. des dragons anc. (2)
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 68780
+lot_id = 40010900
+
+[[check]]
+region = """Base de Rauh"""
+name = """Ruines de la ville du temple - Pièce à l'étage"""
+place = """
+[Position]
+À l'intérieur de la structure la plus élevée.
+
+[Récompense Vanilla]
+- Talisman d'épée à deux mains
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2046457910
+lot_id = 2046450910
+
+[[check]]
+region = """Base de Rauh"""
+name = """Ruines de la ville du temple - Saut spirituel au Nord #1"""
+place = """
+[Position]
+Utilisez le saut spirituel pour atteindre le sommet des ruines.
+
+[Récompense Vanilla]
+- Corne de bête x2
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2045467910
+lot_id = 2045460910
+
+[[check]]
+region = """Base de Rauh"""
+name = """Ruines de la ville du temple - Saut spirituel au Nord #2"""
+place = """
+[Position]
+Atteignez-le en empruntant le saut spirituel vers le nord-ouest,
+puis en passant par une petite grotte.
+
+[Récompense Vanilla]
+- Guerrier aviaire divin Ornis
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2046457920
+lot_id = 2046450920
+
+# Ruines antiques de Rauh (2 coffres)
+[[check]]
+region = """Ruines antiques de Rauh"""
+name = """Ruines antiques orientales de Rauh - Ascenseur secret"""
+place = """
+[Position]
+Partez du site de grâce "Ruines antiques orientales de Rauh" et empruntez le tunnel situé au sud-ouest.
+Suivez la paroi gauche du tunnel jusqu'à atteindre un ascenseur,
+empruntez-le pour monter, puis tournez à gauche au niveau de l'angle.
+En contrebas de la falaise se trouve une structure en treillis sur laquelle il est possible de marcher,
+sautez dessus et suivez le chemin.
+À l'intersection, entrez dans la pièce située sur votre gauche,
+qui abrite le passage carré mentionné précédemment
+ainsi que l'ascenseur menant au site de grâce "Grand escalier des ruines antiques".
+
+[Récompense Vanilla]
+- Talisman de tous les Creusets
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2044457900
+lot_id = 2044450900
+
+[[check]]
+region = """Ruines antiques de Rauh"""
+name = """Ruines antiques orientales de Rauh - Saut spirituel scellé"""
+place = """
+[Position]
+Vous devez traverser les ruines qui se trouvent devant vous,
+une fois arrivé en haut, passez devant la grande structure en pierre,
+continuez jusqu'au bout de la zone et débloquez le saut spirituel.
+Sautez ensuite sur le saut, puis bondissez vers le côté opposé.
+Le coffre se trouve en haut des escaliers.
+
+[Conditions]
+Détruisez le cairn pour débloquer le saut spirituel.
+Vous pouvez également utiliser "Entraves de Margit" ou "Entraves de Mohg"
+pour y parvenir facilement.
+
+[Récompense Vanilla]
+- Pendentif bariolé +2
+"""
+dlc = true
+dynamic = true
+vanilla_flag = 2045467900
+lot_id = 2045460900
+
+# Régions
+[[region]]
+name = """Bastion de la Table ronde"""
+subregions = [1110]
+
+[[region]]
+name = """Nécrolimbe"""
+subregions = [1800, 3002, 3004, 3011, 3100, 3103, 3115, 3117, 3201, 3410, 6100, 6101]
+
+[[region]]
+name = """Péninsule larmoyante"""
+subregions = [3000, 3001, 3101, 3102, 3200, 6102]
+
+[[region]]
+name = """Château de Voilorage"""
+subregions = [1000]
+
+[[region]]
+name = """Liurnia, contrée lacustre"""
+subregions = [1001, 3003, 3005, 3006, 3104, 3105, 3106, 3202, 3411, 3900, 3920, 6200, 6201]
+
+[[region]]
+name = """Autel lunaire"""
+subregions = [6202]
+
+[[region]]
+name = """Académie de Raya Lucaria"""
+subregions = [1400]
+
+[[region]]
+name = """Caelid"""
+subregions = [3014, 3015, 3016, 3111, 3121, 3207, 3208, 6400]
+
+[[region]]
+name = """Tertre draconique de Greyoll"""
+subregions = [3110, 3120, 3413, 6402]
+
+[[region]]
+name = """Plateau Altus"""
+subregions = [3007, 3008, 3012, 3118, 3119, 3204, 3205, 6300]
+
+[[region]]
+name = """Faubourgs de la capitale"""
+subregions = [3010, 3013, 3412, 6301]
+
+[[region]]
+name = """Mont Gelmir"""
+subregions = [3009, 3107, 3109, 6302]
+
+[[region]]
+name = """Manoir du volcan"""
+subregions = [1600]
+
+[[region]]
+name = """Leyndell, capitale royale"""
+subregions = [1100, 3414, 3415, 3500]
+
+[[region]]
+name = """Terres interdites"""
+subregions = [6500]
+
+[[region]]
+name = """Cimes des Géants"""
+subregions = [3017, 3018, 3122, 6501, 6502]
+
+[[region]]
+name = """Ruines de Farum Azula"""
+subregions = [1300]
+
+[[region]]
+name = """Champs enneigés consacrés"""
+subregions = [3019, 3020, 3112, 3211, 6503]
+
+[[region]]
+name = """Arbre-Sacré de Miquella"""
+subregions = [1500]
+
+[[region]]
+name = """La Siofra"""
+subregions = [1202, 1207, 1208, 1209]
+
+[[region]]
+name = """Mausolée de la dynastie Mohgwyn"""
+subregions = [1205]
+
+[[region]]
+name = """L'Ainsel"""
+subregions = [1201, 1204]
+
+[[region]]
+name = """Profondeurs de Fonderacine"""
+subregions = [1203]
+
+[[region]]
+name = """Leyndell, capitale des cendres"""
+subregions = [1105, 1900]
+
+[[region]]
+name = """Plaine sépulcrale"""
+subregions = [2000, 4000, 4100, 4102, 4300, 6800, 6801, 6804, 6805, 6806, 6810, 6815, 6820]
+
+[[region]]
+name = """Altus Occulte"""
+subregions = [2100, 2101, 2102, 4002, 4101, 6900, 6902, 6903, 6904, 6905, 6906]
+
+[[region]]
+name = """Base de Rauh"""
+subregions = [4001, 6901]
+
+[[region]]
+name = """Ruines antiques de Rauh"""
+subregions = [6940, 6941]
+
+[[region]]
+name = """Côte céruléenne"""
+subregions = [2200, 6830, 6835]
+
+[[region]]
+name = """Tombeau secret de Charo"""
+subregions = [6840]
+
+[[region]]
+name = """Pic déchiqueté"""
+subregions = [4200, 4202, 4203, 4301, 6841, 6850]
+
+[[region]]
+name = """Panorama occulte"""
+subregions = [2500, 6920, 6930, 6960]
+
+[[region]]
+name = """Bois abyssaux"""
+subregions = [2800, 6860]
+
+[[region]]
+name = """Enir-Ilim"""
+subregions = [2001]

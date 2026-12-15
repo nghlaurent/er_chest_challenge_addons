@@ -1,0 +1,4926 @@
+# Elden Ring - 207 rencontres de boss (barre de santé pleine)
+# Éditeur: Kurokiiro (avec Smithbox + validation/renommage en jeu)
+
+# Ordre d'affichage des régions (Régions triées en Region Locked, pour le "Chest Challenge")
+region_display_order = [
+	"""Grand Nécrolimbe""",
+	"""Grand Liurnia""",
+	"""Grand Altus""",
+	"""Mont Gelmir""",
+	"""Grandes Cimes""",
+	"""Ruines de Farum Azula""",
+	"""Grand Caelid""",
+	"""Grande Siofra""",
+	"""Profondeurs de Fonderacine""",
+	"""Grand Ainsel""",
+	"""Autel lunaire""",
+	"""Palais Mohgwyn""",
+	"""Grandes Champs enneigés""",
+	"""Leyndell, capitale des cendres""",
+	"""Grande Sépulcrale""",
+	"""Grande Céruléenne""",
+	"""Grande Occulte""",
+	"""Bois abyssaux""",
+	"""Grands Pics déchiquetés""",
+	"""Grand Rauh""",
+	"""Belurat & Enir-Ilim"""
+]
+
+
+# Grand Nécrolimbe (31 boss)
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[01] Soldat de Godrick"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Grotte du savoir
+Site de grâce le plus proche : Grotte du savoir
+
+[Récompenses]
+Runes : 400
+
+[Points forts]
+Dégâts physiques : Tranchants
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = false
+flag_id = 18000850
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[03] Sentinelle de l'Arbre"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Abords du Église d'Elleh
+Site de grâce le plus proche : Église d'Elleh
+
+[Récompenses]
+Runes : 3200
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu, Sacré
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1042360800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[01] Chef semi-humain & Chef semi-humain"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Grotte marine
+Site de grâce le plus proche : Grotte marine
+
+[Récompenses]
+Runes : 1200
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = false
+flag_id = 31150800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[01] Veilleur de l'Arbre-Monde"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Catacombes orageuses
+Site de grâce le plus proche : Catacombes orageuses
+
+[Récompenses]
+Runes : 1300
+
+[Points forts]
+Effet de statut : Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts physiques : Contondants
+"""
+dlc = false
+flag_id = 30020800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[01] Homme-bête de Farum Azula"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Grotte du bosquet
+Site de grâce le plus proche : Grotte du bosquet
+
+[Récompenses]
+Runes : 1000
+
+[Points forts]
+Dégâts élémentaires : Foudre
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 31030800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[03] Chevalier du Creuset"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Geôle éternelle de Valorage
+Site de grâce le plus proche : Cabane de Valorage
+
+[Récompenses]
+Runes : 2100
+
+[Points forts]
+Effet de statut : Immunisé contre Saignement
+
+[Points faibles]
+Dégâts élémentaires : Feu, Foudre
+"""
+dlc = false
+flag_id = 1042370800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[05] Agheel le dragon volant"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Lac d'Agheel
+Site de grâce le plus proche : Le commencement
+
+[Récompenses]
+Runes : 5000
+
+[Points faibles]
+Dégâts physiques : Perçants
+"""
+dlc = false
+flag_id = 1043360800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[01] Troll fouisseur"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Galeries de Nécrolimbe
+Site de grâce le plus proche : Galeries de Nécrolimbe
+
+[Récompenses]
+Runes : 1800
+
+[Points forts]
+Effet de statut : Poison
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Magie, Sacré
+"""
+dlc = false
+flag_id = 32010800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[01] Pat"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Cavernes des eaux noires
+Site de grâce le plus proche : Cavernes des eaux noires
+
+[Récompenses]
+Runes : 800
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 31000800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[01] Duelliste gardien du tombeau"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Catacombes des eaux noires
+Site de grâce le plus proche : Catacombes des eaux noires
+
+[Récompenses]
+Runes : 1700
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Effet de statut : Saignement
+"""
+dlc = false
+flag_id = 30040800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[01] Golem gardien"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Cavernes de la Chaussée royale
+Site de grâce le plus proche : Cavernes de la Chaussée royale
+
+[Récompenses]
+Runes : 1700
+
+[Points forts]
+Effet de statut : Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Magie
+"""
+dlc = false
+flag_id = 31170800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[01] Assassin des Couteaux noirs"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Catacombes funestes
+Site de grâce le plus proche : Catacombes funestes
+
+[Récompenses]
+Runes : 1600
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Sacré
+Immunisé contre Poison, Putréfaction écarlate, Saignement
+
+[Points faibles]
+Effet de statut : Congélation
+"""
+dlc = false
+flag_id = 30110800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[03] Nocher diaphane"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Village des Eaux nécromantes
+Site de grâce le plus proche : Abords du village des Eaux nécromantes
+
+[Récompenses]
+Runes : 2400
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 1045390800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[03] Darriwil, Chevalier-limier"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Geôle éternelle du limier esseulé
+Site de grâce le plus proche : Geôle éternelle du limier esseulé
+
+[Récompenses]
+Runes : 1900
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1044350800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[01] Tête de citrouille démente"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Relais en ruines
+Site de grâce le plus proche : Sud du lac d'Agheel
+
+[Récompenses]
+Runes : 1100
+
+[Points forts]
+Dégâts physiques : Contondants
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Foudre
+Effet de statut : Saignement, Congélation
+"""
+dlc = false
+flag_id = 1044360800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[03] Cavalier crépusculaire"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Pont du lac d'Agheel
+Site de grâce le plus proche : Nord du lac d'Agheel
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 2400
+
+[Points forts]
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1043370800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[03] Rapace funeste"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Abords des Portes
+Site de grâce le plus proche : Cabane du maître de guerre
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 2800
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 1042380800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[03] Chasseur de perles cinéraires"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Cabane du maître de guerre
+Site de grâce le plus proche : Cabane du maître de guerre
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 2700
+
+[Points forts]
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1042380850
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[06] Esprit d'arbre ulcéreux"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Tombe des héros des confins
+Site de grâce le plus proche : Cimetière abandonné
+
+[Prérequis]
+Clé-lame de pierre x2
+
+[Récompenses]
+Runes : 15000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+Effet de statut : Poison, Putréfaction écarlate, Saignement
+
+[Points faibles]
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 18000800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[02] Ours runique"""
+place = """
+[Position]
+Emplacement : Péninsule larmoyante - Cavernes insondables
+Site de grâce le plus proche : Cavernes insondables
+
+[Récompenses]
+Runes : 2600
+
+[Points forts]
+Dégâts élémentaires : Magie
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 31010800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[02] Chimère écailleuse"""
+place = """
+[Position]
+Emplacement : Péninsule larmoyante - Galerie de Vent-Hurlant
+Site de grâce le plus proche : Galerie de Vent-Hurlant
+
+[Récompenses]
+Runes : 2000
+
+[Points forts]
+Dégâts physiques : Tranchants
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 32000800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[02] Ombre du cimetière"""
+place = """
+[Position]
+Emplacement : Péninsule larmoyante - Catacombes du Val-aux-Tombes
+Site de grâce le plus proche : Catacombes du Val-aux-Tombes
+
+[Récompenses]
+Runes : 2200
+
+[Points forts]
+Dégâts physiques : Perçants
+Effet de statut : Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 30000800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[04] Avatar de l'Arbre-Monde"""
+place = """
+[Position]
+Emplacement : Péninsule larmoyante - Arbre-Monde mineur de Péninsule larmoyante
+Site de grâce le plus proche : Catacombes du Val-aux-Tombes
+
+[Récompenses]
+Runes : 3600
+
+[Points forts]
+Dégâts élémentaires : Sacré
+Effet de statut : Saignement
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 1043330800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[04] Ancien héros de Zamor"""
+place = """
+[Position]
+Emplacement : Péninsule larmoyante - Geôle éternelle des lamentations
+Site de grâce le plus proche : Quatrième église de Marika
+
+[Prérequis]
+Clé-lame de pierre
+
+[Récompenses]
+Runes : 5400
+
+[Points forts]
+Effet de statut : Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Feu, Foudre
+"""
+dlc = false
+flag_id = 1042330800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[02] Fleur de Miranda"""
+place = """
+[Position]
+Emplacement : Péninsule larmoyante - Cavernes du Val-aux-Tombes
+Site de grâce le plus proche : Cavernes du Val-aux-Tombes
+
+[Récompenses]
+Runes : 2100
+
+[Points forts]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Foudre, Sacré
+Effet de statut : Poison
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+Effet de statut : Congélation
+"""
+dlc = false
+flag_id = 31020800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[02] Veilleur de l'Arbre-Monde"""
+place = """
+[Position]
+Emplacement : Péninsule larmoyante - Catacombes de l'empaleur
+Site de grâce le plus proche : Catacombes de l'empaleur
+
+[Récompenses]
+Runes : 2880
+
+[Points forts]
+Effet de statut : Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts physiques : Contondants
+"""
+dlc = false
+flag_id = 30010800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[04] Cavalier crépusculaire"""
+place = """
+[Position]
+Emplacement : Péninsule larmoyante - Rempart du Château de Vent-Hurlant
+Site de grâce le plus proche : Rempart du Château de Vent-Hurlant
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 3400
+
+[Points forts]
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1044320850
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[02] Rapace funeste"""
+place = """
+[Position]
+Emplacement : Péninsule larmoyante - Abords du Château de Vent-Hurlant
+Site de grâce le plus proche : Rempart du Château de Vent-Hurlant
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 3900
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 1044320800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[03] Chimère léonine"""
+place = """
+[Position]
+Emplacement : Péninsule larmoyante - Tombe de Vent-Hurlant
+Site de grâce le plus proche : Au-delà de la geôle des remparts
+
+[Récompenses]
+Runes : 3800
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 1043300800
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[03] Margit le Déchu"""
+place = """
+[Position]
+Emplacement : Nécrolimbe - Entrée du Château de Voilorage
+Site de grâce le plus proche : Tunnel de Gardefort
+
+[Récompenses]
+Runes : 12000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 10000850
+icon = ""
+
+[[boss]]
+region = """Grand Nécrolimbe"""
+name = """[04] Godrick le Greffé"""
+place = """
+[Position]
+Emplacement : Château de Voilorage
+Site de grâce le plus proche : Cellule isolée
+
+[Récompenses]
+Runes : 20000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 10000800
+icon = ""
+
+# Grand Liurnia (27 boss)
+[[boss]]
+region = """Grand Liurnia"""
+name = """[06] Chevalier de la Noble putréfaction"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Grotte aux eaux stagnantes
+Site de grâce le plus proche : Grotte aux eaux stagnantes
+
+[Récompenses]
+Runes : 3300
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Sacré
+Effet de statut : Immunisé contre Poison
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 31040800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[08] Adan le Voleur du feu"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Geôle éternelle du scélérat
+Site de grâce le plus proche : Rive sud du lac de Liurnia
+
+[Récompenses]
+Runes : 3800
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1038410800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[06] Chevalier-limier"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Grotte cristalline du lac
+Site de grâce le plus proche : Grotte cristalline du lac
+
+[Récompenses]
+Runes : 3600
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 31050800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[08] Tueur de Réprouvés"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Village des Albinauriques
+Site de grâce le plus proche : Village des Albinauriques
+
+[Récompenses]
+Runes : 4900
+
+[Points forts]
+Dégâts élémentaires : Feu
+Effet de statut : Poison, Putréfaction écarlate
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 1035420800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[08] Rapace funeste"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Abords de l'Île panoramique
+Site de grâce le plus proche : Île panoramique
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 6600
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 1037420800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[08] Cavalier crépusculaire"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Abords du Pont du village
+Site de grâce le plus proche : Pont du village
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 5600
+
+[Points forts]
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1039430800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[08] Nocher diaphane"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Forêt de la Cabane de l'artiste
+Site de grâce le plus proche : Cabane de l'artiste
+
+[Récompenses]
+Runes : 4700
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 1039440800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[06] Veilleur de l'Arbre-Monde"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Catacombes au pied des falaises
+Site de grâce le plus proche : Catacombes au pied des falaises
+
+[Récompenses]
+Runes : 3200
+
+[Points forts]
+Effet de statut : Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts physiques : Contondants
+"""
+dlc = false
+flag_id = 30060800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[10] Smarag, dragon de pierre d'éclat"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Nid de Smarag
+Site de grâce le plus proche : Quartier du temple
+
+[Récompenses]
+Runes : 14000
+
+[Points forts]
+Dégâts élémentaires : Magie
+
+[Points faibles]
+Dégâts physiques : Perçants
+"""
+dlc = false
+flag_id = 1034450800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[06] Sorcier cristalien & Lancier cristalien"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Grotte cristalline de l'Académie
+Site de grâce le plus proche : Grotte cristalline de l'Académie
+
+[Prérequis]
+Clé-lame de pierre x2
+
+[Récompenses]
+Runes : 3300
+
+[Points forts]
+Effet de statut : Immunisé contre Saignement
+
+[Points faibles]
+Dégâts physiques : Ordinaires, Contondants
+"""
+dlc = false
+flag_id = 31060800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[08] Bols, chevalier de Caria"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Geôle éternelle du Coucou
+Site de grâce le plus proche : Quartier du temple
+
+[Récompenses]
+Runes : 4600
+
+[Points forts]
+Dégâts élémentaires : Magie
+Effet de statut : Congélation
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 1033450800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[06] Rejeton greffé"""
+place = """
+[Position]
+Emplacement : Chapelle de l'anticipation
+Site de grâce le plus proche : Les Quatre beffrois (pour la deuxième rencontre)
+
+[Récompenses]
+Runes : 3200
+
+[Points forts]
+Effet de statut : Poison, Putréfaction écarlate
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 10010800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[08] Avatar de l'Arbre-Monde"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Arbre-Monde mineur à l'ouest Liurnia
+Site de grâce le plus proche : Tour du prosélyte
+
+[Récompenses]
+Runes : 5800
+
+[Points forts]
+Dégâts élémentaires : Sacré
+Effet de statut : Saignement
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 1033430800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[06] Escargot mande-esprit"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Catacombes de l'impasse
+Site de grâce le plus proche : Catacombes de l'impasse
+
+[Récompenses]
+Runes : 3000
+
+[Points forts]
+Dégâts élémentaires : Magie
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 30030800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[08] Volatile funéraire"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Abords du Village aux portes de l'Académie
+Site de grâce le plus proche : Porte nord de la ville
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 7800
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 1036450800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[06] Cristalien"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Galerie cristalline de Raya Lucaria
+Site de grâce le plus proche : Galerie cristalline de Raya Lucaria
+
+[Récompenses]
+Runes : 3000
+
+[Points forts]
+Effet de statut : Immunisé contre Saignement
+
+[Points faibles]
+Dégâts physiques : Ordinaires, Contondants
+"""
+dlc = false
+flag_id = 32020800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[06] Spectre royal"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Ruines du domaine royal
+Site de grâce le plus proche : Rive nord du lac de Liurnia
+
+[Récompenses]
+Runes : 3100
+
+[Points forts]
+Dégâts élémentaires : Sacré
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 1034480800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[06] Loretta, chevaleresse royale"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Manoir de Caria
+Site de grâce le plus proche : Étage supérieur du manoir
+
+[Récompenses]
+Runes : 10000
+
+[Points forts]
+Dégâts élémentaires : Magie, Feu
+Effet de statut : Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1035500800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[08] Seigneur d'onyx"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Geôle éternelle de la tombe royale
+Site de grâce le plus proche : Arrière du Manoir de Caria
+
+[Récompenses]
+Runes : 3600
+
+[Points forts]
+Effet de statut : Immunisé contre Congélation
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 1036500800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[08] Cavalier crépusculaire"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Abords de l'Église martiale
+Site de grâce le plus proche : Porte orientale de Raya Lucaria
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 5600
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = false
+flag_id = 1036480800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[06] Ombre du cimetière"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Catacombes des Couteaux noirs (Boss principal)
+Site de grâce le plus proche : Catacombes des Couteaux noirs
+
+[Récompenses]
+Runes : 4200
+
+[Points forts]
+Dégâts physiques : Perçants
+Effet de statut : Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 30050800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[06] Assassin des Couteaux noirs"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Catacombes des Couteaux noirs (Boss caché)
+Site de grâce le plus proche : Catacombes des Couteaux noirs
+
+[Récompenses]
+Runes : 4200
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Sacré
+Immunisé contre Poison, Putréfaction écarlate, Saignement
+
+[Points faibles]
+Effet de statut : Congélation
+"""
+dlc = false
+flag_id = 30050850
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[08] Avatar de l'Arbre-Monde"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Arbre-Monde mineur du nord de Liurnia
+Site de grâce le plus proche : Enceinte du Mausolée
+
+[Récompenses]
+Runes : 5800
+
+[Points forts]
+Dégâts élémentaires : Sacré
+Effet de statut : Saignement
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 1038480800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[08] Chasseur de perles cinéraires"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Église des voeux
+Site de grâce le plus proche : Église des voeux
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 6000
+
+[Points forts]
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1037460800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[07] Makar le Dragon du magma"""
+place = """
+[Position]
+Emplacement : Liurnia, contrée lacustre - Ruines des falaises
+Site de grâce le plus proche : Surplomb des ruines des falaises
+
+[Récompenses]
+Runes : 24000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+Effet de statut : Congélation
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 39200800
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[06] Loup cramoisi de Radagon"""
+place = """
+[Position]
+Emplacement : Académie de Raya Lucaria - Salon de débat
+Site de grâce le plus proche : Salle de classe de l'école
+
+[Récompenses]
+Runes : 14000
+
+[Points forts]
+Dégâts élémentaires : Magie
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 14000850
+icon = ""
+
+[[boss]]
+region = """Grand Liurnia"""
+name = """[07] Rennala, reine de la pleine lune"""
+place = """
+[Position]
+Emplacement : Académie de Raya Lucaria - Grande bibliothèque de Raya Lucaria
+Site de grâce le plus proche : Salon de débat
+
+[Récompenses]
+Runes : 40000
+
+[Points forts]
+Dégâts élémentaires : Magie
+Effet de statut : Tous les effets de statut
+
+[Points faibles]
+Dégâts physiques : Ordinaires, Tranchants, Perçants
+"""
+dlc = false
+flag_id = 14000800
+icon = ""
+
+# Grand Altus (31 boss)
+[[boss]]
+region = """Grand Altus"""
+name = """[08] Parfumeuse Tricia & Chimère léonine"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Catacombes des aberrations
+Site de grâce le plus proche : Catacombes des aberrations
+
+[Prérequis]
+Clé-lame de pierre x2
+
+[Récompenses]
+Runes : 9400
+
+<Parfumeuse Tricia>
+ [Points forts]
+ Dégâts physiques : Contondants
+ Dégâts élémentaires : Magie, Feu, Foudre
+
+ [Points faibles]
+ Effet de statut : Saignement, Congélation
+
+<Chimère léonine>
+ [Points forts]
+ Aucun
+
+ [Points faibles]
+ Dégâts physiques : Tranchants
+ Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 30120800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[10] Garris le Nécromancien"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Cavernes du sage (Boss caché)
+Site de grâce le plus proche : Cavernes du sage
+
+[Récompenses]
+Runes : 9000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 31190850
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[08] Assassin des Couteaux noirs"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Cavernes du sage (Boss principal)
+Site de grâce le plus proche : Cavernes du sage
+
+[Récompenses]
+Runes : 9000
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Sacré
+Immunisé contre Poison, Putréfaction écarlate, Saignement
+
+[Points faibles]
+Effet de statut : Congélation
+"""
+dlc = false
+flag_id = 31190800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[08] Gilika, reine semi-humaine"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Ruines de Lux
+Site de grâce le plus proche : Plateau Altus
+
+[Récompenses]
+Runes : 8500
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = false
+flag_id = 1038510800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[11] Nocher diaphane"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Ruines de Wyndham
+Site de grâce le plus proche : Colline face à l'Arbre-Monde
+
+[Récompenses]
+Runes : 14000
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 1038520800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[09] Veilleur de l'Arbre-Monde"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Catacombes de Wyndham
+Site de grâce le plus proche : Catacombes de Wyndham
+
+[Récompenses]
+Runes : 12000
+
+[Points forts]
+Effet de statut : Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts physiques : Contondants
+"""
+dlc = false
+flag_id = 30070800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[08] Troll fouisseur"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Vieille galerie d'Altus
+Site de grâce le plus proche : Vieille galerie d'Altus
+
+[Prérequis]
+Clé-lame de pierre x2
+
+[Récompenses]
+Runes : 9600
+
+[Points forts]
+Effet de statut : Poison
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Magie, Sacré
+"""
+dlc = false
+flag_id = 32040800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[09] Elemer du Roncier"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Le Bastiombre
+Site de grâce le plus proche : Porte intérieure du Bastiombre
+
+[Récompenses]
+Runes : 24000
+
+[Points forts]
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1039540800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[10] Cavalier crépusculaire"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Abords de la chaussée d'Altus
+Site de grâce le plus proche : Croisée de la chaussée d'Altus
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 10000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = false
+flag_id = 1039510800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[10] Godefroy le Greffé"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Geôle étern. de la lignée dorée
+Site de grâce le plus proche : Plateau Altus
+
+[Prérequis]
+Clé-lame de pierre x2
+
+[Récompenses]
+Runes : 26000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 1039500800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[10] Créature stellaire"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Cratère de chute d'étoiles Altus
+Site de grâce le plus proche : Croisée de la chaussée d'Altus
+
+[Récompenses]
+Runes : 11000
+
+[Points forts]
+Dégâts physiques : Ordinaires, Tranchants, Contondants, Perçants
+Effet de statut : Immunisé contre Saignement, Congélation
+
+[Points faibles]
+Dégâts élémentaires : Magie, Feu, Foudre, Sacré
+"""
+dlc = false
+flag_id = 1041500800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[10] Sentinelle de l'Arbre & Sentinelle de l'Arbre"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Entrée principale du mur extérieur
+Site de grâce le plus proche : Croisée de la chaussée d'Altus
+
+[Récompenses]
+Runes : 20000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu, Sacré
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1041510800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[08] Tueur de Réprouvés & Miranda la Fleur galeuse"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Grotte du Parfumeur
+Site de grâce le plus proche : Grotte du Parfumeur
+
+[Récompenses]
+Runes : 8400
+
+<Tueur de Réprouvés>
+ [Points forts]
+ Dégâts élémentaires : Feu
+ Effet de statut : Poison, Putréfaction écarlate
+
+ [Points faibles]
+ Aucun
+
+<Miranda la Fleur galeuse>
+ [Points forts]
+ Dégâts physiques : Contondants
+ Dégâts élémentaires : Foudre, Sacré
+ Effet de statut : Poison
+
+ [Points faibles]
+ Dégâts physiques : Tranchants
+ Dégâts élémentaires : Feu
+ Effet de statut : Congélation
+"""
+dlc = false
+flag_id = 31180800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[08] Noble sanglant"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Ruines Grouille-Sang
+Site de grâce le plus proche : Chemin détourné de l'iniquité
+
+[Récompenses]
+Runes : 8800
+
+[Points forts]
+Dégâts élémentaires : Feu
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Effet de statut : Saignement
+"""
+dlc = false
+flag_id = 1040530800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[10] Face de ver"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Arbre-Monde mineur centrale de Altus
+Site de grâce le plus proche : Forêt de l'abondance
+
+[Récompenses]
+Runes : 10000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 1041530800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[08] Lancier cristalien & Danseur cristalien"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Galerie d'Altus
+Site de grâce le plus proche : Galerie d'Altus
+
+[Prérequis]
+Clé-lame de pierre x2
+
+[Récompenses]
+Runes : 9000
+
+[Points forts]
+Effet de statut : Immunisé contre Saignement
+
+[Points faibles]
+Dégâts physiques : Ordinaires, Contondants
+"""
+dlc = false
+flag_id = 32050800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[10] Apôtre sanctechair"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Dominula, village aux moulins
+Site de grâce le plus proche : Village aux moulins
+
+[Récompenses]
+Runes : 14000
+
+[Points forts]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Feu, Sacré
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Effet de statut : Saignement
+"""
+dlc = false
+flag_id = 1042550800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[12] Lansseax le Dragon ancien"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Abords de la Chapelle de mande-orage
+Site de grâce le plus proche : Chemin des remparts
+
+[Récompenses]
+Runes : 60000
+
+[Points forts]
+Dégâts élémentaires : Foudre
+
+[Points faibles]
+Dégâts physiques : Perçants
+"""
+dlc = false
+flag_id = 1041520800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[08] Ancien héros de Zamor"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Tombe du héros canonisé
+Site de grâce le plus proche : Tombe du héros canonisé
+
+[Récompenses]
+Runes : 24000
+
+[Points forts]
+Effet de statut : Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Feu, Foudre
+"""
+dlc = false
+flag_id = 30080800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[10] Assassin des Couteaux noirs"""
+place = """
+[Position]
+Emplacement : Plateau Altus - Entrée de la Tombe du héros canonisé
+Site de grâce le plus proche : Chemin des remparts
+
+[Récompenses]
+Runes : 10800
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Sacré
+Immunisé contre Poison, Putréfaction écarlate, Saignement
+
+[Points faibles]
+Effet de statut : Congélation
+"""
+dlc = false
+flag_id = 1040520800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[09] Seigneur d'onyx"""
+place = """
+[Position]
+Emplacement : Faubourgs de la capitale - Galerie scellée
+Site de grâce le plus proche : Galerie scellée
+
+[Récompenses]
+Runes : 16000
+
+[Points forts]
+Effet de statut : Immunisé contre Congélation
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 34120800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[11] Chasseur de perles cinéraires"""
+place = """
+[Position]
+Emplacement : Faubourgs de la capitale - Cabane du marchand ermite
+Site de grâce le plus proche : Cabane du marchand ermite
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 20000
+
+[Points forts]
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1043530800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[11] Rapace funeste"""
+place = """
+[Position]
+Emplacement : Faubourgs de la capitale - Cimetière des Faubourgs de la capitale 
+Site de grâce le plus proche : Cabane du marchand ermite
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 29000
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 1044530800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[11] Sentinelle draconique de l'Arbre"""
+place = """
+[Position]
+Emplacement : Faubourgs de la capitale - Entrée de la Rempart de la capitale
+Site de grâce le plus proche : Champ de bataille du mur extérieur
+
+[Récompenses]
+Runes : 50000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu, Foudre
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 1045520800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[09] Duelliste gardien du tombeau"""
+place = """
+[Position]
+Emplacement : Faubourgs de la capitale - Tombe auxiliaire d'Auriza
+Site de grâce le plus proche : Tombe auxiliaire d'Auriza
+
+[Récompenses]
+Runes : 15000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Effet de statut : Saignement
+"""
+dlc = false
+flag_id = 30130800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[09] Chevalier du Creuset & Ordovis, chevalier du Creuset"""
+place = """
+[Position]
+Emplacement : Faubourgs de la capitale - Tombe des héros d'Auriza
+Site de grâce le plus proche : Tombe des héros d'Auriza
+
+[Récompenses]
+Runes : 28000
+
+[Points forts]
+Effet de statut : Immunisé contre Saignement
+
+[Points faibles]
+Dégâts élémentaires : Feu, Foudre
+"""
+dlc = false
+flag_id = 30100800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[13] Esgar, prêtre du sang"""
+place = """
+[Position]
+Emplacement : Leyndell, capitale royale - Catacombes de Leyndell
+Site de grâce le plus proche : Catacombes de Leyndell
+
+[Récompenses]
+Runes : 30000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 35000850
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[13] Mohg le Réprouvé"""
+place = """
+[Position]
+Emplacement : Leyndell, capitale royale - Cathédrale des parias
+Site de grâce le plus proche : Profondeurs abandonnées
+
+[Récompenses]
+Runes : 100000
+
+[Points forts]
+Dégâts élémentaires : Feu
+
+[Points faibles]
+Effet de statut : Saignement
+"""
+dlc = false
+flag_id = 35000800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[11] Godfrey, premier Seigneur d'Elden (Esprit doré)"""
+place = """
+[Position]
+Emplacement : Leyndell, capitale royale - Sanctuaire de l'Arbre-Monde
+Site de grâce le plus proche : Rempart occidental de la capitale
+
+[Récompenses]
+Runes : 80000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Immunisé contre tous les effets de statut
+"""
+dlc = false
+flag_id = 11000850
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[11] Morgott, roi Réprouvé"""
+place = """
+[Position]
+Emplacement : Leyndell, capitale royale - Trône d'Elden
+Site de grâce le plus proche : Chambre de la reine
+
+[Récompenses]
+Runes : 120000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 11000800
+icon = ""
+
+[[boss]]
+region = """Grand Altus"""
+name = """[12] Jumeau abominable & Jumeau abominable"""
+place = """
+[Position]
+Emplacement : Leyndell, capitale royale - Pont de la Tour divine d'Altus-Est
+Site de grâce le plus proche : Rempart oriental de la capitale
+
+[Récompenses]
+Runes : 29000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 34140850
+icon = ""
+
+# Mont Gelmir (10 boss)
+[[boss]]
+region = """Mont Gelmir"""
+name = """[09] Adepte de la putréfaction & Adepte de la putréfaction"""
+place = """
+[Position]
+Emplacement : Mont Gelmir - Cavernes aux eaux ignées
+Site de grâce le plus proche : Cavernes aux eaux ignées
+
+[Prérequis]
+Clé-lame de pierre x2
+
+[Récompenses]
+Runes : 10000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Effet de statut : Poison, Putréfaction écarlate
+
+[Points faibles]
+Dégâts élémentaires : Feu
+Effet de statut : Saignement, Congélation
+"""
+dlc = false
+flag_id = 31070800
+icon = ""
+
+[[boss]]
+region = """Mont Gelmir"""
+name = """[11] Dragon du magma"""
+place = """
+[Position]
+Emplacement : Mont Gelmir - Cascade de lave de Fort Laiedd
+Site de grâce le plus proche : Fin des eaux ignées
+
+[Récompenses]
+Runes : 19000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Immunisé contre Feu
+Effet de statut : Congélation
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 1035530800
+icon = ""
+
+[[boss]]
+region = """Mont Gelmir"""
+name = """[11] Maggie, reine semi-humaine"""
+place = """
+[Position]
+Emplacement : Mont Gelmir - Village des ermites
+Site de grâce le plus proche : Cabane de l'artisan
+
+[Récompenses]
+Runes : 13000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = false
+flag_id = 1037530800
+icon = ""
+
+[[boss]]
+region = """Mont Gelmir"""
+name = """[09] Loup rouge du champion"""
+place = """
+[Position]
+Emplacement : Mont Gelmir - Tombe des héros de Gelmir
+Site de grâce le plus proche : Tombe des héros de Gelmir
+
+[Récompenses]
+Runes : 21000
+
+[Points forts]
+Dégâts élémentaires : Magie
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 30090800
+icon = ""
+
+[[boss]]
+region = """Mont Gelmir"""
+name = """[09] Margot, reine semi-humaine"""
+place = """
+[Position]
+Emplacement : Mont Gelmir - Grotte volcanique
+Site de grâce le plus proche : Grotte volcanique
+
+[Récompenses]
+Runes : 11000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = false
+flag_id = 31090800
+icon = ""
+
+[[boss]]
+region = """Mont Gelmir"""
+name = """[11] Créature stellaire adulte"""
+place = """
+[Position]
+Emplacement : Mont Gelmir - Cratère de chute d'étoiles de Mont Gelmir
+Site de grâce le plus proche : Neuvième camp du Mont Gelmir
+
+[Récompenses]
+Runes : 21000
+
+[Points forts]
+Effet de statut : Immunisé contre Saignement, Congélation
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 1036540800
+icon = ""
+
+[[boss]]
+region = """Mont Gelmir"""
+name = """[11] Esprit d'arbre ulcéreux"""
+place = """
+[Position]
+Emplacement : Mont Gelmir - Arbre-Monde mineur à l'est de Mont Gelmir
+Site de grâce le plus proche : Route de l'iniquité
+
+[Récompenses]
+Runes : 18000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+Effet de statut : Poison, Putréfaction écarlate, Saignement
+
+[Points faibles]
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 1037540810
+icon = ""
+
+[[boss]]
+region = """Mont Gelmir"""
+name = """[11] Noble sanctechair"""
+place = """
+[Position]
+Emplacement : Manoir du volcan - Temple d'Eiglay
+Site de grâce le plus proche : Quartiers des invités
+
+[Récompenses]
+Runes : 50000
+
+[Points forts]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Feu, Sacré
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Effet de statut : Saignement
+"""
+dlc = false
+flag_id = 16000850
+icon = ""
+
+[[boss]]
+region = """Mont Gelmir"""
+name = """[08] Vierge ravisseuse aux faucilles & Vierge ravisseuse aux rouets"""
+place = """
+[Position]
+Emplacement : Manoir du volcan - Souterraine du Manoir du volcan
+Site de grâce le plus proche : Chambre souterraine de l'Inquisition
+
+[Récompenses]
+Runes : 10000
+
+[Points forts]
+Dégâts élémentaires : Feu, Sacré
+Effet de statut : Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 16000860
+icon = ""
+
+[[boss]]
+region = """Mont Gelmir"""
+name = """[12] Serpent dévoreur de dieux | Rykard, seigneur du blasphème"""
+place = """
+[Position]
+Emplacement : Manoir du volcan - Audience de Rykard
+Site de grâce le plus proche : Allée d'audience
+
+[Récompenses]
+Runes : 130000
+
+[Points forts]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Feu
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+Effet de statut : Congélation
+"""
+dlc = false
+flag_id = 16000800
+icon = ""
+
+# Grandes Cimes (11 boss)
+[[boss]]
+region = """Grandes Cimes"""
+name = """[14] Cavalier crépusculaire"""
+place = """
+[Position]
+Emplacement : Terres interdites - Abords des Terres interdites
+Site de grâce le plus proche : Terres interdites
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 36000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = false
+flag_id = 1048510800
+icon = ""
+
+[[boss]]
+region = """Grandes Cimes"""
+name = """[12] Adepte de la Lame d'ébène"""
+place = """
+[Position]
+Emplacement : Terres interdites - Escaliers du Grand Ascenseur de Rold
+Site de grâce le plus proche : Terres interdites
+
+[Récompenses]
+Runes : 60000
+
+[Points forts]
+Dégâts physiques : Tranchants, Perçants
+Dégâts élémentaires : Sacré
+Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Magie
+"""
+dlc = false
+flag_id = 1049520800
+icon = ""
+
+[[boss]]
+region = """Grandes Cimes"""
+name = """[12] Esprit d'arbre ulcéreux"""
+place = """
+[Position]
+Emplacement : Cimes des Géants - Catacombes des Cimes des Géants
+Site de grâce le plus proche : Catacombes des Cimes des Géants
+
+[Récompenses]
+Runes : 48000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+Effet de statut : Poison, Putréfaction écarlate, Saignement
+
+[Points faibles]
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 30180800
+icon = ""
+
+[[boss]]
+region = """Grandes Cimes"""
+name = """[14] Volatile funéraire"""
+place = """
+[Position]
+Emplacement : Cimes des Géants - Cimetière des ruines de la vallée
+Site de grâce le plus proche : Surplomb des ruines de la vallée
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 77000
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 1050570800
+icon = ""
+
+[[boss]]
+region = """Grandes Cimes"""
+name = """[14] Avatar de l'Arbre-Monde"""
+place = """
+[Position]
+Emplacement : Cimes des Géants - Arbre-Monde mineur des Cimes des Géants
+Site de grâce le plus proche : Surplomb des ruines de la vallée
+
+[Récompenses]
+Runes : 84000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+Effet de statut : Saignement
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 1052560800
+icon = ""
+
+[[boss]]
+region = """Grandes Cimes"""
+name = """[13] Commandant Niall"""
+place = """
+[Position]
+Emplacement : Cimes des Géants - Solcastel
+Site de grâce le plus proche : Église de l'éclipse
+
+[Récompenses]
+Runes : 90000
+
+[Points forts]
+Dégâts physiques : Tranchants
+
+[Points faibles]
+Dégâts physiques : Perçants
+"""
+dlc = false
+flag_id = 1051570800
+icon = ""
+
+[[boss]]
+region = """Grandes Cimes"""
+name = """[16] Borealis la Brume glaciale"""
+place = """
+[Position]
+Emplacement : Cimes des Géants - Lac gelé
+Site de grâce le plus proche : Lac gelé
+
+[Récompenses]
+Runes : 100000
+
+[Points forts]
+Dégâts physiques : Tranchants, Perçants
+Effet de statut : Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+"""
+dlc = false
+flag_id = 1254560800
+icon = ""
+
+[[boss]]
+region = """Grandes Cimes"""
+name = """[12] Apôtre sanctechair & Noble sanctechair & Escargot mande-esprit"""
+place = """
+[Position]
+Emplacement : Cimes des Géants - Grotte du mande-esprit
+Site de grâce le plus proche : Grotte du mande-esprit
+
+[Prérequis]
+Clé-lame de pierre x2
+
+[Récompenses]
+Runes : 70000
+
+[Points forts]
+Dégâts physiques : Inconnu
+Dégâts élémentaires : Inconnu
+Effet de statut : Inconnu
+
+[Points faibles]
+Dégâts physiques : Inconnu
+Dégâts élémentaires : Inconnu
+Effet de statut : Inconnu
+"""
+dlc = false
+flag_id = 31220800
+icon = ""
+
+[[boss]]
+region = """Grandes Cimes"""
+name = """[14] Vyke, chevalier de la Table ronde"""
+place = """
+[Position]
+Emplacement : Cimes des Géants - Geôle éternelle du prétendant
+Site de grâce le plus proche : Première église de Marika
+
+[Récompenses]
+Runes : 75000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1053560800
+icon = ""
+
+[[boss]]
+region = """Grandes Cimes"""
+name = """[12] Ancien héros de Zamor"""
+place = """
+[Position]
+Emplacement : Cimes des Géants - Tombe des pourfendeurs de Géants
+Site de grâce le plus proche : Tombe des pourfendeurs de Géants
+
+[Récompenses]
+Runes : 83000
+
+[Points forts]
+Effet de statut : Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Feu, Foudre
+"""
+dlc = false
+flag_id = 30170800
+icon = ""
+
+[[boss]]
+region = """Grandes Cimes"""
+name = """[14] Géant de feu"""
+place = """
+[Position]
+Emplacement : Cimes des Géants - Pic de la Flamme
+Site de grâce le plus proche : Pied de la forge
+
+[Récompenses]
+Runes : 180000
+
+[Points forts]
+Dégâts élémentaires : Feu
+Effet de statut : Congélation
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 1052520800
+icon = ""
+
+# Ruines de Farum Azula (3 boss)
+[[boss]]
+region = """Ruines de Farum Azula"""
+name = """[14] Duo sanctechair"""
+place = """
+[Position]
+Emplacement : Ruines de Farum Azula - Autel du Temple des dragons
+Site de grâce le plus proche : Temple des dragons
+
+[Récompenses]
+Runes : 170000
+
+[Points forts]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Feu, Sacré
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Effet de statut : Saignement
+"""
+dlc = false
+flag_id = 13000850
+icon = ""
+
+[[boss]]
+region = """Ruines de Farum Azula"""
+name = """[17] Placidusax, seigneur draconique"""
+place = """
+[Position]
+Emplacement : Ruines de Farum Azula - Sanctuaire intemporel
+Site de grâce le plus proche : Abords du grand pont
+
+[Récompenses]
+Runes : 280000
+
+[Points forts]
+Effet de statut : Tous les effets de statut
+
+[Points faibles]
+Dégâts physiques : Perçants
+"""
+dlc = false
+flag_id = 13000830
+icon = ""
+
+[[boss]]
+region = """Ruines de Farum Azula"""
+name = """[15] Clerc bestial | Maliketh la Lame d'ébène"""
+place = """
+[Position]
+Emplacement : Ruines de Farum Azula - Coeur de Farum Azula
+Site de grâce le plus proche : Abords du grand pont
+
+[Récompenses]
+Runes : 220000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 13000800
+icon = ""
+
+# Grand Caelid (25 boss)
+[[boss]]
+region = """Grand Caelid"""
+name = """[09] Avatar putride"""
+place = """
+[Position]
+Emplacement : Caelid - Arbre-Monde mineur à l'ouest de Caelid
+Site de grâce le plus proche : Église incandescente
+
+[Récompenses]
+Runes : 9600
+
+[Points forts]
+Dégâts élémentaires : Sacré
+Effet de statut : Congélation
+Immunisé contre Poison, Putréfaction écarlate, Saignement
+
+[Points faibles]
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 1047400800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[07] Veilleur épéiste de l'Arbre-Monde & Veilleur sorcier de l'Arbre-Monde"""
+place = """
+[Position]
+Emplacement : Caelid - Catacombes de l'Arbre-Monde mineur
+Site de grâce le plus proche : Catacombes de l'Arbre-Monde mineur
+
+[Récompenses]
+Runes : 7400
+
+[Points forts]
+Effet de statut : Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts physiques : Contondants
+"""
+dlc = false
+flag_id = 30140800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[07] Tête de citrouille démente au marteau & Tête de citrouille démente au fléau d'armes"""
+place = """
+[Position]
+Emplacement : Caelid - Ruines de Caelem
+Site de grâce le plus proche : Ruines de Caelem
+
+[Récompenses]
+Runes : 6300
+
+[Points forts]
+Dégâts physiques : Contondants
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Foudre
+Effet de statut : Saignement, Congélation
+"""
+dlc = false
+flag_id = 1048400800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[07] Danseur cristalien putride & Lancier cristalien putride & Sorcier cristalien putride"""
+place = """
+[Position]
+Emplacement : Caelid - Antre de Sellia
+Site de grâce le plus proche : Antre de Sellia
+
+[Récompenses]
+Runes : 7100
+
+[Points forts]
+Effet de statut : Poison
+Immunisé contre Putréfaction écarlate, Saignement
+
+[Points faibles]
+Dégâts physiques : Ordinaires, Contondants
+"""
+dlc = false
+flag_id = 31110800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[09] Mage de bataille Hugues"""
+place = """
+[Position]
+Emplacement : Caelid - Geôle éternelle de Sellia
+Site de grâce le plus proche : Tertre draconique occidental
+
+[Récompenses]
+Runes : 7800
+
+[Points forts]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Magie
+
+[Points faibles]
+Dégâts élémentaires : Sacré
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = false
+flag_id = 1049390850
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[07] Chevalier lancier de la Noble putréfaction & Chevalier faucheur de la Noble putréfaction"""
+place = """
+[Position]
+Emplacement : Caelid - Grotte désertée
+Site de grâce le plus proche : Grotte désertée
+
+[Récompenses]
+Runes : 7000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Sacré
+Effet de statut : Immunisé contre Putréfaction écarlate
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Feu, Foudre
+Effet de statut : Sleep
+"""
+dlc = false
+flag_id = 31200800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[07] Dragon du magma"""
+place = """
+[Position]
+Emplacement : Caelid - Galerie de Gael
+Site de grâce le plus proche : Galerie de Gael
+
+[Récompenses]
+Runes : 7500
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+Effet de statut : Congélation
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 32070800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[07] Duelliste frénétique"""
+place = """
+[Position]
+Emplacement : Caelid - Cavernes aux geôles
+Site de grâce le plus proche : Cavernes aux geôles
+
+[Prérequis]
+Clé-lame de pierre x2
+
+[Récompenses]
+Runes : 6700
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Effet de statut : Saignement
+"""
+dlc = false
+flag_id = 31210800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[11] Ekzykes le Putréfié"""
+place = """
+[Position]
+Emplacement : Caelid - Abords du Cathédrale de la communion draconique
+Site de grâce le plus proche : Cathédrale de la communion draconique
+
+[Récompenses]
+Runes : 38000
+
+[Points forts]
+Effet de statut : Poison, Putréfaction écarlate
+
+[Points faibles]
+Dégâts physiques : Ordinaires, Tranchants, Contondants
+Dégâts élémentaires : Feu
+Effet de statut : Saignement, Congélation
+"""
+dlc = false
+flag_id = 1048370800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[09] Cavalier crépusculaire"""
+place = """
+[Position]
+Emplacement : Caelid - Abords du Marais d'Ivoine
+Site de grâce le plus proche : Rive sud du marais d'Ivoine
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 8500
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = false
+flag_id = 1049370800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[09] Volatile funéraire"""
+place = """
+[Position]
+Emplacement : Caelid - Abords du Marais d'Ivoine
+Site de grâce le plus proche : Rive sud du marais d'Ivoine
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 15000
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 1049370850
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[09] Commandant O'Neil"""
+place = """
+[Position]
+Emplacement : Caelid - Coeur d'Ivoine
+Site de grâce le plus proche : Intérieur d'Ivoine
+
+[Récompenses]
+Runes : 12000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Effet de statut : Immunisé contre Putréfaction écarlate
+
+[Points faibles]
+Dégâts physiques : Perçants
+"""
+dlc = false
+flag_id = 1049380800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[07] Créature stellaire"""
+place = """
+[Position]
+Emplacement : Caelid - Galerie cristalline de Sellia
+Site de grâce le plus proche : Galerie cristalline de Sellia
+
+[Récompenses]
+Runes : 7600
+
+[Points forts]
+Dégâts physiques : Ordinaires, Tranchants, Contondants, Perçants
+Effet de statut : Immunisé contre Saignement, Congélation
+
+[Points faibles]
+Dégâts élémentaires : Magie, Feu, Foudre, Sacré
+"""
+dlc = false
+flag_id = 32080800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[07] Moine nokrien & Épéiste nokrienne"""
+place = """
+[Position]
+Emplacement : Caelid - Sellia
+Site de grâce le plus proche : Sous l'escalier de Sellia
+
+[Prérequis]
+Les trois flammes des braseros doivent être activées.
+
+[Récompenses]
+Runes : 6400
+
+[Points forts]
+Dégâts élémentaires : Magie
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 1049390800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[07] Ombre du cimetière"""
+place = """
+[Position]
+Emplacement : Caelid - Catacombes de Caelid
+Site de grâce le plus proche : Catacombes de Caelid
+
+[Récompenses]
+Runes : 6800
+
+[Points forts]
+Dégâts physiques : Perçants
+Effet de statut : Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 30150800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[10] Radahn le Fléau des astres"""
+place = """
+[Position]
+Emplacement : Caelid - Festival de Radahn
+Site de grâce le plus proche : Place du Château du Lion rouge
+
+[Récompenses]
+Runes : 70000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+
+[Points faibles]
+Dégâts physiques : Perçants
+Effet de statut : Putréfaction écarlate
+"""
+dlc = false
+flag_id = 1252380800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[08] Chevalier du Creuset & Chimère léonine"""
+place = """
+[Position]
+Emplacement : Caelid - Place du Château du Lion rouge
+Site de grâce le plus proche : Antichambre de la place
+
+[Récompenses]
+Runes : 16000
+
+<Chevalier du Creuset>
+ [Points forts]
+ Effet de statut : Immunisé contre Saignement
+
+ [Points faibles]
+ Dégâts élémentaires : Feu, Foudre
+
+<Chimère léonine>
+ [Points forts]
+ Aucun
+
+ [Points faibles]
+ Dégâts physiques : Tranchants
+ Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 1051360800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[15] Esprit d'arbre putride"""
+place = """
+[Position]
+Emplacement : Tertre draconique de Greyoll - Catacombes des défunts valeureux
+Site de grâce le plus proche : Catacombes des défunts valeureux
+
+[Récompenses]
+Runes : 64000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+
+[Points faibles]
+Dégâts élémentaires : Feu
+Effet de statut : Congélation
+"""
+dlc = false
+flag_id = 30160800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[17] Chasseur de perles cinéraires"""
+place = """
+[Position]
+Emplacement : Tertre draconique de Greyoll - Cabane du marchand ascétique
+Site de grâce le plus proche : Cabane du marchand ascétique
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 50000
+
+[Points forts]
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 1048410800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[15] Apôtre sanctechair"""
+place = """
+[Position]
+Emplacement : Tertre draconique de Greyoll - Tour divine de Caelid
+Site de grâce le plus proche : Sous-sol de la tour divine de Caelid
+
+[Récompenses]
+Runes : 94000
+
+[Points forts]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Feu, Sacré
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Effet de statut : Saignement
+"""
+dlc = false
+flag_id = 34130800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[15] Homme-bête guerrier de Farum Azula & Homme-bête aux couteaux de Farum Azula"""
+place = """
+[Position]
+Emplacement : Tertre draconique de Greyoll - Cavernes du Tertre draconique
+Site de grâce le plus proche : Cavernes du Tertre draconique
+
+[Récompenses]
+Runes : 65000
+
+[Points forts]
+Dégâts élémentaires : Foudre
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Feu
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = false
+flag_id = 31100800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[17] Avatar putride"""
+place = """
+[Position]
+Emplacement : Tertre draconique de Greyoll - Arbre-Monde mineur à l'est de Caelid
+Site de grâce le plus proche : Fort Faroth
+
+[Récompenses]
+Runes : 91000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+Effet de statut : Congélation
+Immunisé contre Poison, Putréfaction écarlate, Saignement
+
+[Points faibles]
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 1051400800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[17] Greyll le Dragon volant"""
+place = """
+[Position]
+Emplacement : Tertre draconique de Greyoll - Viaduc de Farum
+Site de grâce le plus proche : Viaduc de Farum
+
+[Récompenses]
+Runes : 80000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Perçants
+"""
+dlc = false
+flag_id = 1052410800
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[17] Cavalier crépusculaire"""
+place = """
+[Position]
+Emplacement : Tertre draconique de Greyoll - Pont de la Tour de Lenne
+Site de grâce le plus proche : Tour de Lenne
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 42000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = false
+flag_id = 1052410850
+icon = ""
+
+[[boss]]
+region = """Grand Caelid"""
+name = """[17] Adepte de la Lame d'ébène"""
+place = """
+[Position]
+Emplacement : Tertre draconique de Greyoll - Sanctuaire bestial
+Site de grâce le plus proche : Viaduc de Farum
+
+[Récompenses]
+Runes : 88000
+
+[Points forts]
+Dégâts physiques : Tranchants, Perçants
+Dégâts élémentaires : Sacré
+Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Magie
+"""
+dlc = false
+flag_id = 1051430800
+icon = ""
+
+# Grande Siofra (5 boss)
+[[boss]]
+region = """Grande Siofra"""
+name = """[06] Esprit ancestral"""
+place = """
+[Position]
+Emplacement : La Siofra - Domaine de Sacrecorne
+Site de grâce le plus proche : Berge de la Siofra
+
+[Prérequis]
+Vous devez allumer les huit obélisques.
+
+[Récompenses]
+Runes : 13000
+
+[Points forts]
+Dégâts élémentaires : Magie
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu, Sacré
+"""
+dlc = false
+flag_id = 12080800
+icon = ""
+
+[[boss]]
+region = """Grande Siofra"""
+name = """[11] Soldat draconide"""
+place = """
+[Position]
+Emplacement : La Siofra - Cascade de la Siofra
+Site de grâce le plus proche : Bois des fidèles
+
+[Récompenses]
+Runes : 16000
+
+[Points forts]
+Dégâts élémentaires : Foudre
+Effet de statut : Congélation
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 12020830
+icon = ""
+
+[[boss]]
+region = """Grande Siofra"""
+name = """[09] Larme imitatrice"""
+place = """
+[Position]
+Emplacement : Nokron, la Ville éternelle - Temple de la Larme imitatrice
+Site de grâce le plus proche : Nokron, la Ville éternelle
+
+[Prérequis]
+Vous devez tuer Radahn le Fléau des astres pour accéder à Nokron.
+
+[Récompenses]
+Runes : 10000
+
+[Points forts]
+Effet de statut : Inconnu
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+Effet de statut : Inconnu
+"""
+dlc = false
+flag_id = 12020850
+icon = ""
+
+[[boss]]
+region = """Grande Siofra"""
+name = """[09] Esprit ancestral royal"""
+place = """
+[Position]
+Emplacement : Nokron, la Ville éternelle - Domaine de Sacrecorne
+Site de grâce le plus proche : Bois ancestraux
+
+[Prérequis]
+Vous devez allumer les six obélisques.
+
+[Récompenses]
+Runes : 24000
+
+[Points forts]
+Dégâts élémentaires : Magie
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu, Sacré
+"""
+dlc = false
+flag_id = 12090800
+icon = ""
+
+[[boss]]
+region = """Grande Siofra"""
+name = """[09] Gargouille vaillante & Gargouille vaillante à la lame double"""
+place = """
+[Position]
+Emplacement : Nokron, la Ville éternelle - Bassin de la grande cascade
+Site de grâce le plus proche : Falaises face à l'aqueduc
+
+[Récompenses]
+Runes : 30000
+
+[Points forts]
+Dégâts physiques : Tranchants, Perçants
+Effet de statut : Immunisé contre tous les effets de statut
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Magie
+"""
+dlc = false
+flag_id = 12020800
+icon = ""
+
+# Profondeurs de Fonderacine (3 boss)
+[[boss]]
+region = """Profondeurs de Fonderacine"""
+name = """[11] Champion de Fia & Rogier le Sorcier & Lionel Coeur-de-Lion"""
+place = """
+[Position]
+Emplacement : Profondeurs de Fonderacine - Trône du Prince de la Mort
+Site de grâce le plus proche : Au-delà des racines
+
+[Récompenses]
+Runes : 40000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 12030800
+icon = ""
+
+[[boss]]
+region = """Profondeurs de Fonderacine"""
+name = """[11] Fortissax la Liche draconique"""
+place = """
+[Position]
+Emplacement : Profondeurs de Fonderacine - Rêve mortuaire
+Site de grâce le plus proche : Trône du Prince de la Mort
+
+[Prérequis]
+Vous devez donner la Marque de la Mort à Fia à Profondeurs de Fonderacine.
+
+[Récompenses]
+Runes : 90000
+
+[Points forts]
+Dégâts élémentaires : Foudre, Sacré
+
+[Points faibles]
+Dégâts physiques : Perçants
+"""
+dlc = false
+flag_id = 12030850
+icon = ""
+
+[[boss]]
+region = """Profondeurs de Fonderacine"""
+name = """[13] Siluria du Creuset"""
+place = """
+[Position]
+Emplacement : Profondeurs de Fonderacine - Vieux tronc
+Site de grâce le plus proche : La Ville éternelle sans nom
+
+[Récompenses]
+Runes : 25000
+
+[Points forts]
+Effet de statut : Immunisé contre Saignement
+
+[Points faibles]
+Dégâts élémentaires : Feu, Foudre
+"""
+dlc = false
+flag_id = 12030390
+icon = ""
+
+# Grand Ainsel (3 boss)
+[[boss]]
+region = """Grand Ainsel"""
+name = """[05] Soldat draconide de Nokstella"""
+place = """
+[Position]
+Emplacement : L'Ainsel - Trône du cadavre géant
+Site de grâce le plus proche : Aval de l'Ainsel
+
+[Récompenses]
+Runes : 12000
+
+[Points forts]
+Dégâts élémentaires : Foudre
+Effet de statut : Congélation
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 12010800
+icon = ""
+
+[[boss]]
+region = """Grand Ainsel"""
+name = """[13] Soldat draconide"""
+place = """
+[Position]
+Emplacement : Lac putréfié
+Site de grâce le plus proche : Rives du Lac putréfié
+
+[Récompenses]
+Runes : 58000
+
+[Points forts]
+Dégâts élémentaires : Foudre
+Effet de statut : Congélation
+Immunisé contre Putréfaction écarlate
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 12010850
+icon = ""
+
+[[boss]]
+region = """Grand Ainsel"""
+name = """[11] Astel le Rejeton du vide"""
+place = """
+[Position]
+Emplacement : Lac putréfié - Grotte du Rejeton du vide
+Site de grâce le plus proche : Grand cloître
+
+[Récompenses]
+Runes : 80000
+
+[Points forts]
+Effet de statut : Immunisé contre Congélation
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 12040800
+icon = ""
+
+# Autel lunaire (2 boss)
+[[boss]]
+region = """Autel lunaire"""
+name = """[17] Adula, dragon de pierre d'éclat"""
+place = """
+[Position]
+Emplacement : Autel lunaire - Cathédrale de Manus Celes
+Site de grâce le plus proche : Autel lunaire
+
+[Récompenses]
+Runes : 120000
+
+[Points forts]
+Dégâts élémentaires : Magie
+
+[Points faibles]
+Dégâts physiques : Perçants
+"""
+dlc = false
+flag_id = 1034420800
+icon = ""
+
+[[boss]]
+region = """Autel lunaire"""
+name = """[15] Alecto, meneuse des Couteaux noirs"""
+place = """
+[Position]
+Emplacement : Autel lunaire - Geôle éternelle de la meneuse des Couteaux noirs
+Site de grâce le plus proche : Autel lunaire
+
+[Récompenses]
+Runes : 80000
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Sacré
+Immunisé contre Poison, Putréfaction écarlate, Saignement
+
+[Points faibles]
+Effet de statut : Congélation
+"""
+dlc = false
+flag_id = 1033420800
+icon = ""
+
+# Palais Mohgwyn (1 boss)
+[[boss]]
+region = """Palais Mohgwyn"""
+name = """[18] Mohg, seigneur du sang"""
+place = """
+[Position]
+Emplacement : Palais Mohgwyn - Audience de Mohgwyn
+Site de grâce le plus proche : Centre du Mausolée de la dynastie
+
+[Récompenses]
+Runes : 420000
+
+[Points forts]
+Dégâts élémentaires : Feu
+
+[Points faibles]
+Effet de statut : Saignement
+"""
+dlc = false
+flag_id = 12050800
+icon = ""
+
+# Grandes Champs enneigés (10 boss)
+[[boss]]
+region = """Grandes Champs enneigés"""
+name = """[16] Larme imitatrice égarée"""
+place = """
+[Position]
+Emplacement : Champs enneigés consacrés - Chemin secret vers l'Arbre-Sacré
+Site de grâce le plus proche : Chemin secret vers l'Arbre-Sacré
+
+[Récompenses]
+Runes : 50000
+
+[Points forts]
+Effet de statut : Inconnu
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+Effet de statut : Inconnu
+"""
+dlc = false
+flag_id = 30200800
+icon = ""
+
+[[boss]]
+region = """Grandes Champs enneigés"""
+name = """[16] Duelliste putride gardien du tombeau"""
+place = """
+[Position]
+Emplacement : Champs enneigés consacrés - Crypte des Champs enneigés consacrés
+Site de grâce le plus proche : Crypte des Champs enneigés consacrés
+
+[Récompenses]
+Runes : 78000
+
+[Points forts]
+Dégâts élémentaires : Poison, Putréfaction écarlate
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+Effet de statut : Saignement
+"""
+dlc = false
+flag_id = 30190800
+icon = ""
+
+[[boss]]
+region = """Grandes Champs enneigés"""
+name = """[18] Theodorix le Grand ver"""
+place = """
+[Position]
+Emplacement : Champs enneigés consacrés - Cascade des Champs enneigés consacrés
+Site de grâce le plus proche : Grotte des parias
+
+[Récompenses]
+Runes : 180000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+Effet de statut : Congélation
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 1050560800
+icon = ""
+
+[[boss]]
+region = """Grandes Champs enneigés"""
+name = """[16] Croisé chimérique"""
+place = """
+[Position]
+Emplacement : Champs enneigés consacrés - Grotte des parias
+Site de grâce le plus proche : Grotte des parias
+
+[Prérequis]
+Clé-lame de pierre x2
+
+[Récompenses]
+Runes : 93000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 31120800
+icon = ""
+
+[[boss]]
+region = """Grandes Champs enneigés"""
+name = """[18] Avatar putride"""
+place = """
+[Position]
+Emplacement : Champs enneigés consacrés - Arbre-Monde mineur des Champs enneigés consacrés
+Site de grâce le plus proche : Ordina, cité liturgique
+
+[Récompenses]
+Runes : 160000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+Effet de statut : Congélation
+Immunisé contre Poison, Putréfaction écarlate, Saignement
+
+[Points faibles]
+Dégâts élémentaires : Feu
+"""
+dlc = false
+flag_id = 1050570850
+icon = ""
+
+[[boss]]
+region = """Grandes Champs enneigés"""
+name = """[18] Volatile funéraire"""
+place = """
+[Position]
+Emplacement : Champs enneigés consacrés - Embouchure de la rivière gelée
+Site de grâce le plus proche : Ruines cléricales
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 220000
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = false
+flag_id = 1048570800
+icon = ""
+
+[[boss]]
+region = """Grandes Champs enneigés"""
+name = """[18] Cavalier crépusculaire au glaive & Cavalier crépusculaire au fléau"""
+place = """
+[Position]
+Emplacement : Champs enneigés consacrés - Caravane des Champs enneigés consacrés intérieurs
+Site de grâce le plus proche : Champs enneigés consacrés intérieurs
+
+[Prérequis]
+Apparaît uniquement la nuit
+
+[Récompenses]
+Runes : 84000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = false
+flag_id = 1248550800
+icon = ""
+
+[[boss]]
+region = """Grandes Champs enneigés"""
+name = """[16] Astel la Constellation des ténèbres"""
+place = """
+[Position]
+Emplacement : Champs enneigés consacrés - Galerie d'anis jaune
+Site de grâce le plus proche : Galerie d'anis jaune
+
+[Récompenses]
+Runes : 120000
+
+[Points forts]
+Effet de statut : Immunisé contre Congélation
+
+[Points faibles]
+Aucun
+"""
+dlc = false
+flag_id = 32110800
+icon = ""
+
+[[boss]]
+region = """Grandes Champs enneigés"""
+name = """[18] Loretta, chevaleresse de l'Arbre-Sacré"""
+place = """
+[Position]
+Emplacement : Arbre-Sacré de Miquella - Charmille de l'Arbre-Sacré
+Site de grâce le plus proche : Village de l'Arbre-Sacré
+
+[Récompenses]
+Runes : 200000
+
+[Points forts]
+Dégâts élémentaires : Magie, Feu
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 15000850
+icon = ""
+
+[[boss]]
+region = """Grandes Champs enneigés"""
+name = """[20] Malenia, épée de Miquella | Malenia, déesse de la putréfaction"""
+place = """
+[Position]
+Emplacement : Elphael, corset de l'Arbre-Sacré
+Site de grâce le plus proche : Racines de l'Arbre-Sacré
+
+[Récompenses]
+Runes : 480000
+
+[Points forts]
+Dégâts élémentaires : Sacré
+Effet de statut : Poison, Putréfaction écarlate
+
+[Points faibles]
+Dégâts élémentaires : Feu
+Effet de statut : Saignement, Congélation
+"""
+dlc = false
+flag_id = 15000800
+icon = ""
+
+# Leyndell, capitale des cendres (3 boss)
+[[boss]]
+region = """Leyndell, capitale des cendres"""
+name = """[15] Sire Gideon Ofnir l'Omniscient"""
+place = """
+[Position]
+Emplacement : Leyndell, capitale des cendres - Sanctuaire de l'Arbre-Monde
+Site de grâce le plus proche : Leyndell, capitale des cendres
+
+[Récompenses]
+Runes : 150000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = false
+flag_id = 11050850
+icon = ""
+
+[[boss]]
+region = """Leyndell, capitale des cendres"""
+name = """[16] Godfrey, premier Seigneur d'Elden | Hoarah Loux le Guerrier"""
+place = """
+[Position]
+Emplacement : Leyndell, capitale des cendres - Trône d'Elden
+Site de grâce le plus proche : Chambre de la reine
+
+[Récompenses]
+Runes : 300000
+
+<Godfrey, premier Seigneur d'Elden>
+ [Points forts]
+ Dégâts élémentaires : Sacré
+ Effet de statut : Saignement, Congélation
+
+ [Points faibles]
+ Dégâts physiques : Perçants
+ Dégâts élémentaires : Foudre
+
+<Hoarah Loux le Guerrier>
+ [Points forts]
+ Dégâts élémentaires : Sacré
+ Effet de statut : Saignement, Congélation
+
+ [Points faibles]
+ Dégâts physiques : Tranchants
+"""
+dlc = false
+flag_id = 11050800
+icon = ""
+
+[[boss]]
+region = """Leyndell, capitale des cendres"""
+name = """[17] Radagon de l'Ordre d'or | Bête d'Elden"""
+place = """
+[Position]
+Emplacement : Plateforme de pierre
+Site de grâce le plus proche : Trône d'Elden
+
+[Récompenses]
+Runes : 500000
+
+<Radagon de l'Ordre d'or>
+ [Points forts]
+ Dégâts élémentaires : Sacré
+ Effet de statut : Immunisé contre Saignement
+
+ [Points faibles]
+ Dégâts physiques : Contondants
+ Dégâts élémentaires : Feu
+
+<Bête d'Elden>
+ [Points forts]
+ Dégâts élémentaires : Sacré
+ Effet de statut : Immunisé contre tous les effets de statut
+
+ [Points faibles]
+ Aucun
+"""
+dlc = false
+flag_id = 19000800
+icon = ""
+
+# Grande Sépulcrale (7 boss)
+[[boss]]
+region = """Grande Sépulcrale"""
+name = """[21] Chevalier de la Geôle Solitaire"""
+place = """
+[Position]
+Emplacement : Plaine sépulcrale - Mausolée occidental sans nom
+Site de grâce le plus proche : Ruines calcinées
+
+[Récompenses]
+Runes : 70000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = true
+flag_id = 2046410800
+icon = ""
+
+[[boss]]
+region = """Grande Sépulcrale"""
+name = """[23] Dragon de flammes spectrales"""
+place = """
+[Position]
+Emplacement : Plaine sépulcrale - Lac septentrional du viaduc
+Site de grâce le plus proche : Nord du viaduc
+
+[Récompenses]
+Runes : 100000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Magie
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = true
+flag_id = 2045440800
+icon = ""
+
+[[boss]]
+region = """Grande Sépulcrale"""
+name = """[21] Onze, épéiste semi-humain"""
+place = """
+[Position]
+Emplacement : Plaine sépulcrale - Geôles de Belurat
+Site de grâce le plus proche : Geôles de Belurat
+
+[Récompenses]
+Runes : 80000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = true
+flag_id = 41000800
+icon = ""
+
+[[boss]]
+region = """Grande Sépulcrale"""
+name = """[23] Chevalier de la Mort"""
+place = """
+[Position]
+Emplacement : Plaine sépulcrale - Catacombes de la faille brumeuse
+Site de grâce le plus proche : Catacombes de la faille brumeuse
+
+[Récompenses]
+Runes : 110000
+
+[Points forts]
+Effet de statut : Immunisé contre Saignement
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Sacré
+"""
+dlc = true
+flag_id = 40000800
+icon = ""
+
+[[boss]]
+region = """Grande Sépulcrale"""
+name = """[23] Homme-dragon ancien"""
+place = """
+[Position]
+Emplacement : Plaine sépulcrale - Fosse au dragon
+Site de grâce le plus proche : Fosse au dragon
+
+[Récompenses]
+Runes : 130000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = true
+flag_id = 43010800
+icon = ""
+
+[[boss]]
+region = """Grande Sépulcrale"""
+name = """[26] Rellana, chevaleresse des Lunes jumelles"""
+place = """
+[Position]
+Emplacement : Plaine sépulcrale - Château d'Ensis
+Site de grâce le plus proche : Chambre du seigneur du château
+
+[Récompenses]
+Runes : 240000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Magie
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+"""
+dlc = true
+flag_id = 2048440800
+icon = ""
+
+[[boss]]
+region = """Grande Sépulcrale"""
+name = """[25] Chef des démons sanglants"""
+place = """
+[Position]
+Emplacement : Plaine sépulcrale - Grotte de l'embouchure
+Site de grâce le plus proche : Grotte de l'embouchure
+
+[Récompenses]
+Runes : 80000
+
+[Points forts]
+Dégâts élémentaires : Feu
+Effet de statut : Saignement
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = true
+flag_id = 43000800
+icon = ""
+
+# Grande Céruléenne (4 boss)
+[[boss]]
+region = """Grande Céruléenne"""
+name = """[26] Dragon de flammes spectrales"""
+place = """
+[Position]
+Emplacement : Côte céruléenne - Jardin de fleurs bleues de la Côte céruléenne
+Site de grâce le plus proche : Côte céruléenne
+
+[Récompenses]
+Runes : 120000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Magie
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = true
+flag_id = 2048380850
+icon = ""
+
+[[boss]]
+region = """Grande Céruléenne"""
+name = """[26] Marigga, reine semi-humaine"""
+place = """
+[Position]
+Emplacement : Côte céruléenne - Rive de la Côte céruléenne
+Site de grâce le plus proche : Côte céruléenne occidentale
+
+[Récompenses]
+Runes : 100000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+Effet de statut : Poison, Putréfaction écarlate
+"""
+dlc = true
+flag_id = 2046400800
+icon = ""
+
+[[boss]]
+region = """Grande Céruléenne"""
+name = """[24] Danseuse de Ranah"""
+place = """
+[Position]
+Emplacement : Côte céruléenne - Mausolée austral sans nom
+Site de grâce le plus proche : Côte céruléenne occidentale
+
+[Récompenses]
+Runes : 80000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = true
+flag_id = 2046380800
+icon = ""
+
+[[boss]]
+region = """Grande Céruléenne"""
+name = """[28] Chevalier putride"""
+place = """
+[Position]
+Emplacement : Fissure des cercueils de pierre - Jardin du nymphéa pourpre
+Site de grâce le plus proche : Profondeurs de la fissure
+
+[Prérequis]
+L'entrée de la fissure restera verrouillée,
+tant que la Grande Rune de Miquella n'aura pas été brisée.
+
+[Récompenses]
+Runes : 220000
+
+[Points forts]
+Dégâts physiques : Tranchants, Perçants
+Dégâts élémentaires : Magie
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = true
+flag_id = 22000800
+icon = ""
+
+# Altus Occulte (17 boss)
+[[boss]]
+region = """Grande Occulte"""
+name = """[27] Garrew, chevalier Noir"""
+place = """
+[Position]
+Emplacement : Altus Occulte - Fort de la faille brumeuse
+Site de grâce le plus proche : Altus Occulte occidental
+
+[Récompenses]
+Runes : 80000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+"""
+dlc = true
+flag_id = 2047450800
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[27] Ralva, grand ours écarlate"""
+place = """
+[Position]
+Emplacement : Altus Occulte - Lac d'Altus Occulte
+Site de grâce le plus proche : Croix de la Chaussée royale
+
+[Récompenses]
+Runes : 180000
+
+[Points forts]
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+"""
+dlc = true
+flag_id = 2049450800
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[25] Dane Mortefeuille"""
+place = """
+[Position]
+Emplacement : Altus Occulte - Ruines de Moorth
+Site de grâce le plus proche : Ruines de Moorth
+
+[Récompenses]
+Runes : 3000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = true
+flag_id = 2049440800
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[27] Dragon de flammes spectrales"""
+place = """
+[Position]
+Emplacement : Altus Occulte - Abords de Moorth
+Site de grâce le plus proche : Sud de la chaussée de Moorth
+
+[Récompenses]
+Runes : 120000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Magie
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = true
+flag_id = 2049430800
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[27] Edredd, chevalier Noir"""
+place = """
+[Position]
+Emplacement : Altus Occulte - Fort de la réprimande
+Site de grâce le plus proche : Fort de la réprimande
+
+[Récompenses]
+Runes : 80000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+"""
+dlc = true
+flag_id = 2049430850
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[25] Labirith l'Exécrable"""
+place = """
+[Position]
+Emplacement : Altus Occulte - Geôles de Bonny
+Site de grâce le plus proche : Geôles de Bonny
+
+[Récompenses]
+Runes : 100000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = true
+flag_id = 41010800
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[27] Hippopotame doré"""
+place = """
+[Position]
+Emplacement : Altus Occulte - Place de l'entrée principale
+Site de grâce le plus proche : Château noir, porte principale
+
+[Récompenses]
+Runes : 200000
+
+[Points forts]
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu, Foudre
+"""
+dlc = true
+flag_id = 21000850
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[30] Messmer l'Empaleur | Messmer, serpent maléfique"""
+place = """
+[Position]
+Emplacement : Château noir - Entrepôt à semences
+Site de grâce le plus proche : Entrée de la chambre obscure
+
+[Récompenses]
+Runes : 400000
+
+[Points forts]
+Dégâts élémentaires : Feu
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Sacré
+Effet de statut : Congélation
+"""
+dlc = true
+flag_id = 21010800
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[28] Avatar de l'Arbre-Occulte"""
+place = """
+[Position]
+Emplacement : Panorama occulte - Base de l'Arbre-Occulte
+Site de grâce le plus proche : Sanctuaire de l'Arbre vénéré
+
+[Récompenses]
+Runes : 260000
+
+[Points forts]
+Dégâts élémentaires : Magie, Sacré
+Effet de statut : Immunisé contre Saignement
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Feu
+Effet de statut : Congélation
+"""
+dlc = true
+flag_id = 2050480800
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[29] Commandant Gaïus"""
+place = """
+[Position]
+Emplacement : Panorama occulte
+Site de grâce le plus proche : Château noir, porte arrière
+
+[Récompenses]
+Runes : 230000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Magie
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts élémentaires : Sacré
+"""
+dlc = true
+flag_id = 2049480800
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[32] Sentinelle de l'Arbre n°1"""
+place = """
+[Position]
+Emplacement : Arrière-pays - Route de l'Arrière-pays
+Site de grâce le plus proche : Arrière-pays
+
+[Récompenses]
+Runes : 120000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu, Sacré
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = true
+flag_id = 2050470800
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[32] Sentinelle de l'Arbre n°2"""
+place = """
+[Position]
+Emplacement : Arrière-pays - Pont de l'Arrière-Pays
+Site de grâce le plus proche : Pont de l'Arrière-Pays
+
+[Récompenses]
+Runes : 120000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu, Sacré
+Effet de statut : Saignement, Congélation
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = true
+flag_id = 2050480860
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[32] Créature stellaire"""
+place = """
+[Position]
+Emplacement : Arrière-pays - Cratère de chute d'étoiles de l'Arrière-pays
+Site de grâce le plus proche : Colline des Doigts de pierre
+
+[Récompenses]
+Runes : 170000
+
+[Points forts]
+Dégâts physiques : Ordinaires, Tranchants, Contondants, Perçants
+Effet de statut : Immunisé contre Saignement, Congélation
+
+[Points faibles]
+Dégâts élémentaires : Magie, Feu, Foudre, Sacré
+"""
+dlc = true
+flag_id = 2052480800
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[25] Comte Ymir, mère des Doigts"""
+place = """
+[Position]
+Emplacement : Cathédrale de Manus Metyr
+Site de grâce le plus proche : Cathédrale de Manus Metyr
+
+[Récompenses]
+Runes : 210000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = true
+flag_id = 2051450800
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[32] Metyr, mère des Doigts"""
+place = """
+[Position]
+Emplacement : Berceau des Doigts
+Site de grâce le plus proche : Cathédrale de Manus Metyr
+
+[Récompenses]
+Runes : 420000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Effet de statut : Saignement
+"""
+dlc = true
+flag_id = 25000800
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[28] Rakshasa"""
+place = """
+[Position]
+Emplacement : Rivière des reclus - Mausolée oriental sans nom
+Site de grâce le plus proche : Aval de la rivière des reclus
+
+[Récompenses]
+Runes : 90000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = true
+flag_id = 2051440800
+icon = ""
+
+[[boss]]
+region = """Grande Occulte"""
+name = """[31] Jori, inquisiteur en chef"""
+place = """
+[Position]
+Emplacement : Rivière des reclus - Catacombes de la lumière noire
+Site de grâce le plus proche : Catacombes de la lumière noire
+
+[Récompenses]
+Runes : 260000
+
+[Points forts]
+Dégâts physiques : Ordinaires, Contondants
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+"""
+dlc = true
+flag_id = 2052430800
+icon = ""
+
+# Bois abyssaux (1 boss)
+[[boss]]
+region = """Bois abyssaux"""
+name = """[32] Midra, seigneur de la Flamme exaltée"""
+place = """
+[Position]
+Emplacement : Bois abyssaux - Presbytère de Midra
+Site de grâce le plus proche : Chambre, premier étage
+
+[Récompenses]
+Runes : 410000
+
+[Points forts]
+Dégâts élémentaires : Feu
+Effet de statut : Poison, Putréfaction écarlate
+
+[Points faibles]
+Dégâts physiques : Tranchants
+"""
+dlc = true
+flag_id = 28000800
+icon = ""
+
+# Grands Pics déchiquetés (6 boss)
+[[boss]]
+region = """Grands Pics déchiquetés"""
+name = """[28] Dragon du Pic déchiqueté"""
+place = """
+[Position]
+Emplacement : Pic déchiqueté - Étang du Pic déchiqueté
+Site de grâce le plus proche : Lisière de la fosse au dragon
+
+[Récompenses]
+Runes : 90000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Perçants
+"""
+dlc = true
+flag_id = 2049410800
+icon = ""
+
+[[boss]]
+region = """Grands Pics déchiquetés"""
+name = """[28] Volatile funéraire"""
+place = """
+[Position]
+Emplacement : Tombeau secret de Charo - Cimetière du Tombeau secret de Charo
+Site de grâce le plus proche : Tombeau secret de Charo
+
+[Récompenses]
+Runes : 230000
+
+[Points forts]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Foudre
+Effet de statut : Immunisé contre Poison, Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Contondants
+Dégâts élémentaires : Sacré
+"""
+dlc = true
+flag_id = 2047390800
+icon = ""
+
+[[boss]]
+region = """Grands Pics déchiquetés"""
+name = """[26] Larmoyeur"""
+place = """
+[Position]
+Emplacement : Tombeau secret de Charo - Geôle de larmoyeur
+Site de grâce le plus proche : Geôle de larmoyeur
+
+[Récompenses]
+Runes : 160000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = true
+flag_id = 41020800
+icon = ""
+
+[[boss]]
+region = """Grands Pics déchiquetés"""
+name = """[33] Dragon du Pic déchiqueté"""
+place = """
+[Position]
+Emplacement : Pic déchiqueté - Champ de bataille du Pic déchiqueté
+Site de grâce le plus proche : Pied du Pic déchiqueté
+
+[Récompenses]
+Runes : 120000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Perçants
+"""
+dlc = true
+flag_id = 2052400800
+icon = ""
+
+[[boss]]
+region = """Grands Pics déchiquetés"""
+name = """[33] Senessax, Dragon ancien"""
+place = """
+[Position]
+Emplacement : Pic déchiqueté - Chemin du Flanc du Pic déchiqueté
+Site de grâce le plus proche : Flanc du Pic déchiqueté
+
+[Récompenses]
+Runes : 200000
+
+[Points forts]
+Dégâts élémentaires : Foudre
+
+[Points faibles]
+Dégâts physiques : Perçants
+"""
+dlc = true
+flag_id = 2054390850
+icon = ""
+
+[[boss]]
+region = """Grands Pics déchiquetés"""
+name = """[34] Bayle l'Effroyable"""
+place = """
+[Position]
+Emplacement : Pic déchiqueté - Antre du dragon effroyable
+Site de grâce le plus proche : Sommet du Pic déchiqueté
+
+[Récompenses]
+Runes : 490000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Perçants
+"""
+dlc = true
+flag_id = 2054390800
+icon = ""
+
+# Grand Rauh (5 boss)
+[[boss]]
+region = """Grand Rauh"""
+name = """[26] Ours écarlate"""
+place = """
+[Position]
+Emplacement : Base de Rauh - Mausolée septentrional sans nom
+Site de grâce le plus proche : Base des ruines antiques
+
+[Récompenses]
+Runes : 80000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts élémentaires : Foudre
+"""
+dlc = true
+flag_id = 2046450800
+icon = ""
+
+[[boss]]
+region = """Grand Rauh"""
+name = """[28] Rugalea, grand ours écarlate"""
+place = """
+[Position]
+Emplacement : Base de Rauh - Bois des ours de la base de Rauh
+Site de grâce le plus proche : Ravin du nord
+
+[Récompenses]
+Runes : 210000
+
+[Points forts]
+Dégâts élémentaires : Saignement, Congélation
+
+[Points faibles]
+Dégâts physiques : Tranchants
+Dégâts élémentaires : Feu
+"""
+dlc = true
+flag_id = 2044470800
+icon = ""
+
+[[boss]]
+region = """Grand Rauh"""
+name = """[26] Chevalier de la Mort"""
+place = """
+[Position]
+Emplacement : Base de Rauh - Catacombes du Scorpion
+Site de grâce le plus proche : Catacombes du Scorpion
+
+[Récompenses]
+Runes : 130000
+
+[Points forts]
+Effet de statut : Immunisé contre Saignement
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Sacré
+"""
+dlc = true
+flag_id = 40010800
+icon = ""
+
+[[boss]]
+region = """Grand Rauh"""
+name = """[32] Lion dansant de la bête divine"""
+place = """
+[Position]
+Emplacement : Ruines antiques de Rauh - Ruines indépendantes
+Site de grâce le plus proche : Grand escalier des ruines antiques
+
+[Récompenses]
+Runes : 180000
+
+[Points forts]
+Dégâts élémentaires : Magie, Foudre, Sacré
+Effet de statut : Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Feu
+Effet de statut : Putréfaction écarlate, Saignement
+"""
+dlc = true
+flag_id = 2046460800
+icon = ""
+
+[[boss]]
+region = """Grand Rauh"""
+name = """[32] Romina, sainte du bourgeon"""
+place = """
+[Position]
+Emplacement : Ruines antiques de Rauh - Église du bourgeon
+Site de grâce le plus proche : Église du bourgeon, narthex
+
+[Récompenses]
+Runes : 380000
+
+[Points forts]
+Dégâts physiques : Tranchants
+Effet de statut : Immunisé contre Poison, Putréfaction écarlate
+
+[Points faibles]
+Dégâts élémentaires : Feu
+Effet de statut : Congélation
+"""
+dlc = true
+flag_id = 2044450800
+icon = ""
+
+# Belurat & Enir-Ilim (2 boss)
+[[boss]]
+region = """Belurat & Enir-Ilim"""
+name = """[24] Lion dansant de la bête divine"""
+place = """
+[Position]
+Emplacement : Plaine sépulcrale - Belurat, colonie de la tour
+Site de grâce le plus proche : Devant de la scène
+
+[Récompenses]
+Runes : 120000
+
+[Points forts]
+Dégâts physiques : Ordinaires, Contondants
+Effet de statut : Congélation
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Feu
+Effet de statut : Putréfaction écarlate, Saignement
+"""
+dlc = true
+flag_id = 20000800
+icon = ""
+
+[[boss]]
+region = """Belurat & Enir-Ilim"""
+name = """[33] Radahn, futur consort | Radahn, consort de Miquella"""
+place = """
+[Position]
+Emplacement : Enir-Ilim
+Site de grâce le plus proche : Escalier avant du portail divin
+
+[Récompenses]
+Runes : 500000
+
+[Points forts]
+Aucun
+
+[Points faibles]
+Dégâts physiques : Perçants
+Dégâts élémentaires : Sacré (Phase 1)
+Effet de statut : Putréfaction écarlate (Phase 1)
+"""
+dlc = true
+flag_id = 20010800
+icon = ""
+
+
+# Régions
+[[region]]
+name = """Bastion de la Table ronde"""
+subregions = [1110]
+
+[[region]]
+name = """Grand Nécrolimbe"""
+subregions = [1000, 1800, 3000, 3001, 3002, 3004, 3011, 3100, 3101, 3102, 3103, 3115, 3117, 3200, 3201, 3410, 6100, 6101, 6102]
+
+[[region]]
+name = """Grand Liurnia"""
+subregions = [1400, 3003, 3005, 3006, 3104, 3105, 3106, 3202, 3411, 3900, 3920, 6200, 6201]
+
+[[region]]
+name = """Grand Altus"""
+subregions = [1100, 3007, 3008, 3010, 3012, 3013, 3118, 3119, 3204, 3205, 3412, 3414, 3415, 3500, 6300, 6301]
+
+[[region]]
+name = """Mont Gelmir"""
+subregions = [1600, 3009, 3107, 3109, 6302]
+
+[[region]]
+name = """Grandes Cimes"""
+subregions = [3017, 3018, 3122, 6500, 6501, 6502]
+
+[[region]]
+name = """Ruines de Farum Azula"""
+subregions = [1300]
+
+[[region]]
+name = """Grand Caelid"""
+subregions = [3014, 3015, 3016, 3110, 3111, 3120, 3121, 3207, 3208, 3413, 6400, 6401, 6402]
+
+[[region]]
+name = """Grande Siofra"""
+subregions = [1202, 1207, 1208, 1209]
+
+[[region]]
+name = """Profondeurs de Fonderacine"""
+subregions = [1203]
+
+[[region]]
+name = """Grand Ainsel"""
+subregions = [1201, 1204]
+
+[[region]]
+name = """Autel lunaire"""
+subregions = [6202]
+
+[[region]]
+name = """Palais Mohgwyn"""
+subregions = [1205]
+
+[[region]]
+name = """Grandes Champs enneigés"""
+subregions = [1500, 3019, 3020, 3112, 3211, 6503]
+
+[[region]]
+name = """Leyndell, capitale des cendres"""
+subregions = [1105, 1900]
+
+[[region]]
+name = """Grande Sépulcrale"""
+subregions = [4000, 4100, 4300, 4301, 6800, 6810, 6820]
+
+[[region]]
+name = """Entrée, forge de lave en ruines"""
+subregions = [4200]
+
+[[region]]
+name = """Grande Céruléenne"""
+subregions = [2200, 6830]
+
+[[region]]
+name = """Grande Occulte"""
+subregions = [2100, 2101, 2102, 2500, 4002, 4101, 6900, 6902, 6903, 6920, 6930]
+
+[[region]]
+name = """Ruines de la forge météorique"""
+subregions = [4202]
+
+[[region]]
+name = """Ruines de la forge de Taylew"""
+subregions = [4203]
+
+[[region]]
+name = """Bois abyssaux"""
+subregions = [6860]
+
+[[region]]
+name = """Grands Pics déchiquetés"""
+subregions = [4102, 6840, 6841, 6850]
+
+[[region]]
+name = """Grand Rauh"""
+subregions = [4001, 6901, 6940, 6941]
+
+[[region]]
+name = """Belurat & Enir-Ilim"""
+subregions = [2000, 2001]

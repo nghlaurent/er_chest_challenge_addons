@@ -1,0 +1,116 @@
+# ── General ──────────────────────────────────────────────────────────
+# Show the ImGui debug window (diagnostics, boss table path, etc.).
+show_debug = false
+# Show the HUD when the overlay starts. Toggle at runtime with hide_all_hotkey.
+overlay_visible = true
+# Keep the focus on the overlay window: capture mouse/keyboard input while the overlay
+# is hovered/interactive and toggle the game mouse cursor accordingly.
+# Set to false to always let the game keep the focus (the overlay never grabs input).
+keep_overlay_focus = true
+
+# ── HUD placement ────────────────────────────────────────────────────
+# Anchor corner: top-left | top-right | bottom-left | bottom-right
+anchor = "top-right"
+offset_x = 16.0
+offset_y = 16.0
+scale = 1.0
+text_size = 18.0
+# Fallback only when the active layout omits [style].scale / [style].text_size.
+icon_size = 24.0
+
+# ── Appearance ───────────────────────────────────────────────────────
+# Desaturation for unowned / incomplete tracked items (0–1).
+gray_tint = 0.40
+use_item_icons = true
+# icons_dir = "assets/icons"   # relative to the er_overlay.dll directory
+
+# ── Layout ───────────────────────────────────────────────────────────
+layout_file = "layouts/chest_challenge_EN.toml"
+# Initial layout section; overrides default_section in the layout file.
+default_layout_section = "minimalist"
+
+# ── Hotkeys ──────────────────────────────────────────────────────────
+# Cycle layout sections (minimalist ↔ extended, etc.).
+layout_section_hotkey = "F8"
+# Toggle the boss checklist panel (opens minimalist layout when shown).
+boss_panel_hotkey = "F7"
+# Toggle the checks panel (boss + loot checklist; left edge by default).
+checks_panel_hotkey = "F6"
+# Show / hide the entire overlay (HUD + boss panel).
+hide_all_hotkey = "F9"
+
+# ── Boss panel ───────────────────────────────────────────────────────
+# Scope: current-region | all-regions
+boss_panel_scope = "all-regions"
+# In all-regions mode, keep every region expanded all the time.
+boss_panel_expand_all_regions = false
+# Only one of boss / checks panels (or the extended layout) shows at a time.
+# Both false = start with just the HUD; open a panel in-game with F7 (boss) / F6 (checks).
+boss_panel_visible = false
+# Boss table: tables/<lang>/bosses.toml next to the DLL (hot-reloaded ~every 2 s).
+# auto = game language (Steam), or en, fr, …
+boss_locale = "auto"
+# Optional placement: x, y, width, height (pixels or %). Omit or "auto" for default.
+# Examples:
+#   Pixels:  32, 120, 480, 900
+#   Percent: 75%, 8%, 22%, 45%
+#   Default: -5, 10, 25%, 92%  (right edge; Y shifts below minimalist HUD if needed)
+# boss_panel_layout = "-5, 10, 25%, 92%"
+
+# ── Checks panel (bosses + loot, randomizer-aware) ───────────────────
+# A "check" = a boss to kill OR an item to loot. Toggle with checks_panel_hotkey (F6).
+# Scope: current-region | all-regions
+checks_panel_scope = "all-regions"
+# In all-regions mode, keep every region expanded all the time.
+checks_panel_expand_all_regions = false
+checks_panel_visible = false
+# Placement (same syntax as boss_panel_layout). Default: left edge, full height.
+# checks_panel_layout = "5, 10, 25%, 92%"
+#
+# Randomizer support (item randomizer by thefifthmatt): for ground-loot checks the
+# acquisition flag changes every seed. Point this at the regulation.bin the game LOADS
+# (your ModEngine mod) and the overlay resolves the current flags automatically — no
+# manual step. Leave empty/omitted for vanilla (dynamic checks use their vanilla flags).
+# A relative path is resolved from the folder holding er_overlay.dll. The extractor then
+# writes lot_flags.toml next to the DLL.
+regulation_path = "C:/path/to/your/randomizer/regulation.bin"
+# Path to the shipped extractor. Omit to auto-find companion/er_checks_extractor.exe
+# (then er_checks_extractor.exe) next to the DLL.
+# checks_extractor_path = "companion/er_checks_extractor.exe"
+
+# ── Diagnostics / logging ────────────────────────────────────────────
+# Write a log file to logs/er_overlay.log next to er_overlay.dll. Off by default.
+# Enable it to troubleshoot startup issues (e.g. the DLL loads via ModEngine2 but
+# the overlay never shows up). A companion logs/er_overlay_panic.log captures crashes.
+log_enabled = false
+# Verbosity: error | warn | info | debug | trace, or a full filter like
+# "info,er_overlay=debug". Omit for the default. RUST_LOG always overrides this.
+# log_level = "debug"
+
+# ── Challenge mode (EROverlay-compatible) ────────────────────────────
+# Metrics pb / nbtries in layouts/dashboard.toml.
+#
+# A run is bounded by `budget_metric` reaching `budget_max` (both relative to the run start).
+# WHICH metric the PB tracks and whether it keeps the highest/lowest value are set on the `pb`
+# tile in the layout file (pb_metric / pb_mode):
+#   - pb_mode = max → cap: keep the highest pb_metric reached while budget_metric stays <= budget_max
+#                     (e.g. budget_metric = deaths, budget_max = 0, pb = bosses → most bosses deathless).
+#   - pb_mode = min → goal: record pb_metric when budget_metric reaches budget_max, keep the lowest
+#                     across runs (e.g. budget_metric = bosses, budget_max = 165, pb = deaths →
+#                     fewest deaths to kill all bosses). A run resets on a new game (start_flag).
+# `max_deaths` is still accepted as an alias for `budget_max`.
+[challenge]
+enabled = true
+budget_metric = "deaths"
+budget_max = 0
+start_flag = 100
+
+# ── Metric plugins ───────────────────────────────────────────────────
+# Native DLLs dropped in this folder extend the metric ids a layout can reference.
+# The plugin only supplies an id and a number; label, icon and show_max stay on the tile.
+# A missing directory is left alone. See docs/plugins.md.
+[plugins]
+enabled = true
+dir = "plugins"
+disabled = []
+
