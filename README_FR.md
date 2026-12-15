@@ -151,8 +151,6 @@ ER_Chest_Challenge_Addons/mods/er_chest_markers_V1.3.4_Zoodle.dll
 
 Fusionner ces entrées avec la configuration existante, sans écraser les autres paramètres ni les DLL nécessaires déjà présentes. Il est possible de ne charger que les composants souhaités. Conserver les fichiers de configuration, les layouts, les tables, les icônes et l'extracteur à leurs emplacements relatifs d'origine.
 
-> **Important :** l'archive contient aussi des DLL plus anciennes dans `overlay/dll/` (Challenge V4.19.3 et Markers V1.3.2/V1.3.3). Utiliser plutôt les versions récentes du dossier `mods/`. Ne pas charger plusieurs versions d'un même mod ni les deux variantes de marqueurs. Le fichier `overlay/er_overlay.dll` correspond au HUD lui-même.
-
 ## Compatibilité Randomizer
 
 Le pack est conçu pour compléter ELDEN RING Item and Enemy Randomizer. ER Chest Markers V1.3.4 a été testé avec le Randomizer et ER Chest Challenge.
@@ -194,9 +192,7 @@ ER_Chest_Challenge_Addons/
     ├── layout_editor.html
     ├── assets/icons/
     ├── companion/             # Extracteur de flags et dépendances
-    ├── dll/                   # Anciennes DLL, inutiles pour cette installation
     ├── layouts/               # Anglais, français et modèle
-    ├── logs/                  # Journaux de diagnostic existants
     └── tables/
         ├── en/                # bosses.toml, checks.toml
         └── fr/                # bosses.toml, checks.toml
