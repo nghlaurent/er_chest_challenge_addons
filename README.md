@@ -6,11 +6,12 @@ A collection of complementary mods for **ELDEN RING — Chest Challenge** on PC.
 
 ## Contents
 
-| Component | Version | Purpose |
+| Component | Version | Feature |
 | --- | --- | --- |
-| ER Chest Challenge | V4.19.5 | Enforces the challenge's loot restrictions and adjusts the Wretch starting equipment. |
+| ER Chest Challenge | V4.20.0 | Enforces the challenge's loot restrictions and adjusts the Wretch starting equipment. |
 | ER Chest Markers — Sully / Zoodle | V1.3.4 | Displays chest and boss locations on the in-game map. Choose one variant. |
 | ER Overlay | V1.5.0 (modified) | Displays progress, in-game time, attempts, personal best and regional checklists. |
+| Weapon Tracker | — | Checks whether the seed contains a listed weapon or other equipment in selected early-game chests. |
 
 ## 1. ER Chest Challenge
 
@@ -32,7 +33,7 @@ The goal is to obtain equipment and loot primarily from treasure chests rather t
 | Torrent, flasks and flask upgrades | Gathering natural materials |
 | Fia's blessings and restored Great Runes | Loot from skulls, sprouts and breakable statues |
 
-These are the behaviors documented for V4.19.5. This is a chest-focused ruleset, not a blanket ban on every possible non-chest acquisition; unknown acquisition sources may be allowed. Boss encounters still count toward challenge progress even when their ordinary item rewards are blocked.
+This is a chest-focused ruleset, not a blanket ban on every possible non-chest acquisition; unknown acquisition sources may be allowed. Boss encounters still count toward challenge progress even when their ordinary item rewards are blocked.
 
 ## 2. ER Chest Markers
 
@@ -67,7 +68,7 @@ Restart the game after changing the INI file. Both categories are enabled by def
 
 ## 3. ER Overlay
 
-The ER Overlay included in this pack is a **modified version of [ER Dynamic Overlay v1.5.0](https://github.com/Sully-/ER_DynamicOverlay/tree/main)**, originally developed by Sully and adapted for the ER Chest Challenge. It is not the unmodified upstream release.
+ER Overlay included in this pack is a **modified version of [ER Dynamic Overlay v1.5.0](https://github.com/Sully-/ER_DynamicOverlay/tree/main)**, originally developed by Sully and adapted for the ER Chest Challenge. It is not the unmodified upstream release.
 
 The included overlay provides a Chest Challenge HUD and regional checklists using the supplied English and French data tables. It can be useful for tracking a run while playing or streaming.
 
@@ -118,12 +119,47 @@ Additional customization is available through the bundled `layout_editor.html`, 
 
 The data tables contain **210 chest entries** and **207 boss entries** in each language (417 entries combined). They include locations and, where provided, requirements, vanilla rewards or boss information. Vanilla rewards described in the tables are reference information, not a guarantee of loot in a randomized run.
 
+## 4. Weapon Tracker
+
+Weapon Tracker is an optional standalone tool for Randomizer runs. Before starting a run as a weaponless Wretch, players can check whether a weapon may be obtainable from early-game chests, reducing the risk of having to fight bosses bare-handed.
+
+### Features
+
+- Analyzes Randomizer Spoiler Logs (`.txt`) without modifying the game or seed.
+- Matches 409 predefined equipment names against 25 selected chest locations in Limgrave, Stormhill, the Weeping Peninsula and Roundtable Hold.
+- Displays a `YES` or `NO` result in the console without directly revealing matching items or locations.
+- Exports matching lines to `spoiler_weapon_info.txt` (overwritten on each successful script execution).
+
+### How to use
+
+1. Install Python 3 and check that `python --version` works in Windows Command Prompt. No third-party Python packages are required.
+2. Generate a Randomizer seed and obtain its `.txt` Spoiler Log.
+3. Remove any previous Spoiler Logs and sample files from `input_spoiler_logs/`, then copy only the log for your current seed into that folder.
+4. Run `weapon_tracker.bat` from the script folder (double-click or use Command Prompt).
+5. Read the result before deciding whether to keep or reroll your seed.
+
+| Console result | Meaning |
+| --- | --- |
+| `Do you have a weapon in Limgrave? YES` | At least one listed piece of equipment was detected in the selected chests. |
+| `Do you have a weapon in Limgrave? NO, GO RESET` | No match was found within the selection. You may reroll your seed and run the tool again. |
+
+> **Spoiler warning:** `spoiler_weapon_info.txt` reveals the matching equipment and its locations. To avoid spoilers, only read the console result.
+
+### Detection limitations
+
+- The script also recognizes shields and torches. A `YES` result does not guarantee a suitable offensive weapon for your character.
+- The script matches predefined English descriptions. Use a Spoiler Log with matching item names and descriptions; changes in format or wording may prevent detection.
+- Access conditions (boss defeats, progression, prerequisites and equipment stats) are not checked. A positive result does not guarantee that a chest is accessible without defeating a boss.
+- All `.txt` files in the input folder are processed together. A `NO` result does not rule out weapons in chests outside the selected locations.
+
+Weapon Tracker is a seed-screening tool. It does not replace ER Overlay chest tracking and does not require an additional Mod Engine 2 DLL.
+
 ## Installation (Mod Engine 2)
 
 ### Requirements
 
 - ELDEN RING on PC (Windows / Steam).
-- Mod Engine 2 installed separately. The challenge release was tested with game version **1.17.2** and **Mod Engine 2.1.0.0**. Windows 10 compatibility has not been confirmed separately.
+- Mod Engine 2 installed separately. The challenge release was tested with game version **1.17.2** and **Mod Engine 2.1.0.0**.
 - Use mods offline and back up your saves before starting. Compatibility with other game versions is not guaranteed.
 
 ### Setup
@@ -137,23 +173,24 @@ The data tables contain **210 chest entries** and **207 boss entries** in each l
 ```toml
 [modengine]
 external_dlls = [
-    "ER_Chest_Challenge_Addons/mods/er_chest_challenge_V4.19.5.dll",
-    "ER_Chest_Challenge_Addons/mods/er_chest_markers_V1.3.4_Sully.dll",
+    "ER_Chest_Challenge_Addons/mods/er_chest_challenge_VX.X.X.dll",
+    "ER_Chest_Challenge_Addons/mods/er_chest_markers_VX.X.X_Sully.dll",
     "ER_Chest_Challenge_Addons/overlay/er_overlay.dll",
 ]
 ```
 
-For Zoodle, replace the Sully DLL path with:
+> **Important:** The Sully DLL is for those who prefer to use the Sully overlay.
+
+For the basic Chest Challenge overlay, simply replace Sully DLL file with Zoodle DLL.
+The names of the markers will be based on the checks present on the challenge website.
 
 ```text
-ER_Chest_Challenge_Addons/mods/er_chest_markers_V1.3.4_Zoodle.dll
+ER_Chest_Challenge_Addons/mods/er_chest_markers_VX.X.X_Zoodle.dll
 ```
 
 Merge these entries into your existing configuration; do not overwrite unrelated settings or existing required DLLs. You can omit any component you do not need. Keep configuration files, layouts, tables, icons and the extractor in their original relative locations.
 
 ## Randomizer compatibility
-
-The pack is intended to complement the ELDEN RING Item and Enemy Randomizer. ER Chest Markers V1.3.4 was tested with the Randomizer and ER Chest Challenge.
 
 The pack does **not** contain the Randomizer, a seed, a `regulation.bin` or a custom progression preset. Configure chest placement of required progression items in your Randomizer setup to avoid blocking progression under the challenge's loot rules.
 
@@ -162,14 +199,13 @@ The pack does **not** contain the Randomizer, a seed, a `regulation.bin` or a cu
 > **Required for Randomizer runs:** you must configure `regulation_path` so that ER Overlay tracks chest checks correctly for the current seed. Acquisition flags can change between seeds.
 
 1. Open [`overlay/er_overlay.toml`](overlay/er_overlay.toml).
-2. In the `Checks panel` section (before `[challenge]`), find `# regulation_path = "C:/.../ModEngine2/mod/regulation.bin"`.
-3. Remove the leading `#` and replace the example path with the path to the **randomized `regulation.bin` actually loaded by the game**. For example:
+2. Replace the example path with the path to the **randomized `regulation.bin` actually loaded by the game**. For example:
 
 ```toml
 regulation_path = "C:/path/to/your/randomizer/regulation.bin"
 ```
 
-4. Save the TOML file and restart the game through Mod Engine 2.
+3. Save the TOML file and restart the game through Mod Engine 2.
 
 The overlay can then use the bundled `companion/er_checks_extractor.exe` to resolve the current acquisition flags and write `lot_flags.toml` next to `er_overlay.dll`. The extractor is found automatically if the default folder structure is preserved. An absolute path is recommended; relative paths are resolved from the directory containing `er_overlay.dll`. Leave `regulation_path` empty or omitted only for vanilla tracking.
 
@@ -182,20 +218,24 @@ ER_Chest_Challenge_Addons/
 ├── README.md
 ├── README_FR.md
 ├── mods/
-│   ├── er_chest_challenge_V4.19.5.dll
+│   ├── er_chest_challenge_VX.X.X.dll
 │   ├── er_chest_markers.ini
-│   ├── er_chest_markers_V1.3.4_Sully.dll
-│   └── er_chest_markers_V1.3.4_Zoodle.dll
-└── overlay/
-    ├── er_overlay.dll
-    ├── er_overlay.toml
-    ├── layout_editor.html
-    ├── assets/icons/
-    ├── companion/             # Check flag extractor and dependencies
-    ├── layouts/               # English, French and template
-    └── tables/
-        ├── en/                # bosses.toml, checks.toml
-        └── fr/                # bosses.toml, checks.toml
+│   ├── er_chest_markers_VX.X.X_Sully.dll
+│   └── er_chest_markers_VX.X.X_Zoodle.dll
+├── overlay/
+│   ├── er_overlay.dll
+│   ├── er_overlay.toml
+│   ├── layout_editor.html
+│   ├── assets/icons/
+│   ├── companion/
+│   ├── layouts/
+│   └── tables/
+│       ├── en/
+│       └── fr/
+└── script/
+    ├── input_spoiler_logs/
+    ├── weapon_tracker.bat
+    └── weapon_tracker.py
 ```
 
 ## Troubleshooting
@@ -204,7 +244,6 @@ ER_Chest_Challenge_Addons/
 - **No HUD:** check that `overlay/er_overlay.dll` is loaded and press `F9`. Enable `log_enabled = true` in `er_overlay.toml` to generate `overlay/logs/er_overlay.log`.
 - **Incorrect randomized check progress:** verify the `regulation_path` and the extractor files in `overlay/companion/`.
 - **Unexpected drops or startup issues:** verify the game version, remove duplicate or obsolete DLL entries and inspect the challenge log (`er_chest_challenge.log`, when generated).
-- **Old logs:** the included `overlay/logs/` contains diagnostics from earlier marker builds; these are not evidence of a current-session failure and are not required to run the pack.
 
 ## Credits
 
