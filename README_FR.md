@@ -7,7 +7,7 @@ Un ensemble de mods complémentaires pour **ELDEN RING — Chest Challenge**, cr
 ## Contenu
 
 | Composant | Version | Fonctionnalité |
-| --- | --- | --- |
+| --- | :---: | --- |
 | ER Chest Challenge | V4.20.0 | Applique les restrictions de butin du challenge et modifie l'équipement de départ de l'Indigent |
 | ER Chest Markers — Sully / Zoodle | V1.3.4 | Affiche l'emplacement des coffres et des boss sur la carte du jeu. Choisir une seule variante |
 | ER Overlay | V1.5.0 (modifiée) | Affiche la progression, le temps de jeu, les tentatives, le record personnel et les listes par région |
@@ -58,7 +58,7 @@ show_bosses = true
 ```
 
 | `show_chests` | `show_bosses` | Résultat |
-| --- | --- | --- |
+| :---: | :---: | --- |
 | `true` | `true` | Coffres et boss |
 | `true` | `false` | Coffres uniquement |
 | `false` | `true` | Boss uniquement |
@@ -87,7 +87,7 @@ Par défaut, le mode Challenge utilise une limite de **0 mort**, un PB maximisan
 ### Raccourcis clavier
 
 | Touche | Action |
-| --- | --- |
+| :---: | --- |
 | `F6` | Afficher ou masquer le panneau des checks |
 | `F7` | Afficher ou masquer la liste des boss |
 | `F8` | Changer de section de layout |
@@ -132,11 +132,10 @@ Weapon Tracker est un outil autonome et facultatif destiné aux runs Randomizer.
 
 ### Utilisation
 
-1. Installer Python 3 et vérifier que la commande `python --version` fonctionne dans l'invite de commandes Windows. Aucune bibliothèque Python externe n'est nécessaire.
-2. Générer une seed avec le Randomizer et récupérer son Spoiler Log au format `.txt`.
-3. Retirer les anciens Spoiler Logs et tout fichier d'exemple du dossier `input_spoiler_logs/`, puis y copier uniquement celui de la seed actuelle.
-4. Depuis le dossier du script, lancer `weapon_tracker.bat` (double-clic ou invite de commandes).
-5. Lire le résultat affiché avant de décider de conserver ou de régénérer la seed.
+1. Générer une seed avec le Randomizer et récupérer son Spoiler Log au format `.txt`.
+2. Retirer les anciens Spoiler Logs et tout fichier d'exemple du dossier `input_spoiler_logs/`, puis y copier uniquement celui de la seed actuelle.
+3. Depuis le dossier du script, lancer `weapon_tracker.exe`.
+4. Lire le résultat affiché avant de décider de conserver ou de régénérer la seed.
 
 | Résultat affiché | Signification |
 | --- | --- |
@@ -144,6 +143,54 @@ Weapon Tracker est un outil autonome et facultatif destiné aux runs Randomizer.
 | `Do you have a weapon in Limgrave? NO, GO RESET` | Aucune correspondance détectée dans cette sélection. Il est possible de régénérer la seed et de relancer le script. |
 
 > **Attention aux spoilers :** le fichier `spoiler_weapon_info.txt` révèle les équipements détectés et leur emplacement. Pour garder la surprise, se limiter au résultat de la console.
+
+### Liste des armes détectées
+
+| Types | Tracker |
+| --- | :---: |
+| `Dagues` | ✅ |
+| `Épées droites` | ✅ |
+| `Espadons` | ✅ |
+| `Épées colossales` | ✅ |
+| `Épées d'estoc` | ✅ |
+| `Épées d'estoc lourdes` | ✅ |
+| `Épées courbées` | ✅ |
+| `Espadons courbés` | ✅ |
+| `Katanas` | ✅ |
+| `Lames doubles` | ✅ |
+| `Haches` | ✅ |
+| `Grandes haches` | ✅ |
+| `Marteaux` | ✅ |
+| `Marteaux de guerre` | ✅ |
+| `Fléau d'armes` | ✅ |
+| `Lances` | ✅ |
+| `Grandes lances` | ✅ |
+| `Hallebardes` | ✅ |
+| `Fauchards` | ✅ |
+| `Poings` | ✅ |
+| `Griffes` | ✅ |
+| `Armes colossales` | ✅ |
+| `Arcs courts` | ❌ |
+| `Arcs` | ❌ |
+| `Arcs longs` | ❌ |
+| `Arbalètes` | ❌ |
+| `Balistes` | ❌ |
+| `Bâtons d'éclat` | ❌ |
+| `Sceaux sacré` | ❌ |
+| `Petit boucliers` | ✅ |
+| `Boucliers` | ✅ |
+| `Pavois` | ✅ |
+| `Fouets` | ✅ |
+| `Torches` | ✅ |
+| `Tools` | ❌ |
+| `Combat rapproché` | ✅ |
+| `Flacons de parfum` | ✅ |
+| `Boucliers d'estoc` | ✅ |
+| `Lames de lancer` | ✅ |
+| `Lame-revers` | ✅ |
+| `Espadons légers` | ✅ |
+| `Grands katanas` | ✅ |
+| `Griffes bestiales` | ✅ |
 
 ## Installation (Mod Engine 2)
 
@@ -225,8 +272,7 @@ ER_Chest_Challenge_Addons/
 │       └── fr/
 └── script/
     ├── input_spoiler_logs/
-    ├── weapon_tracker.bat
-    └── weapon_tracker.py
+    └── weapon_tracker.exe
 ```
 
 ## Dépannage

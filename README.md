@@ -7,7 +7,7 @@ A collection of complementary mods for **ELDEN RING — Chest Challenge**, creat
 ## Contents
 
 | Component | Version | Feature |
-| --- | --- | --- |
+| --- | :---: | --- |
 | ER Chest Challenge | V4.20.0 | Enforces the challenge's loot restrictions and adjusts the Wretch starting equipment |
 | ER Chest Markers — Sully / Zoodle | V1.3.4 | Displays chest and boss locations on the in-game map. Choose one variant |
 | ER Overlay | V1.5.0 (modified) | Displays progress, in-game time, attempts, personal best and regional checklists |
@@ -58,7 +58,7 @@ show_bosses = true
 ```
 
 | `show_chests` | `show_bosses` | Result |
-| --- | --- | --- |
+| :---: | :---: | --- |
 | `true` | `true` | Chests and bosses |
 | `true` | `false` | Chests only |
 | `false` | `true` | Bosses only |
@@ -87,7 +87,7 @@ The default challenge mode uses a death budget of **0**, a maximum-score PB base
 ### Keyboard shortcuts
 
 | Key | Action |
-| --- | --- |
+| :---: | --- |
 | `F6` | Toggle the checks panel |
 | `F7` | Toggle the boss checklist |
 | `F8` | Cycle layout sections |
@@ -132,11 +132,10 @@ Weapon Tracker is an optional standalone tool for Randomizer runs. Before starti
 
 ### How to use
 
-1. Install Python 3 and check that `python --version` works in Windows Command Prompt. No third-party Python packages are required.
-2. Generate a Randomizer seed and obtain its `.txt` Spoiler Log.
-3. Remove any previous Spoiler Logs and sample files from `input_spoiler_logs/`, then copy only the log for your current seed into that folder.
-4. Run `weapon_tracker.bat` from the script folder (double-click or use Command Prompt).
-5. Read the result before deciding whether to keep or reroll your seed.
+1. Generate a Randomizer seed and obtain its `.txt` Spoiler Log.
+2. Remove any previous Spoiler Logs and sample files from `input_spoiler_logs/`, then copy only the log for your current seed into that folder.
+3. Run `weapon_tracker.exe` from the script folder.
+4. Read the result before deciding whether to keep or reroll your seed.
 
 | Console result | Meaning |
 | --- | --- |
@@ -144,6 +143,54 @@ Weapon Tracker is an optional standalone tool for Randomizer runs. Before starti
 | `Do you have a weapon in Limgrave? NO, GO RESET` | No match was found within the selection. You may reroll your seed and run the tool again |
 
 > **Spoiler warning:** `spoiler_weapon_info.txt` reveals the matching equipment and its locations. To avoid spoilers, only read the console result.
+
+### List of detected weapons
+
+| Types | Tracker |
+| --- | :---: |
+| `Daggers` | ✅ |
+| `Straight Swords` | ✅ |
+| `Greatswords` | ✅ |
+| `Colossal Swords` | ✅ |
+| `Thrusting Swords` | ✅ |
+| `Heavy Thrusting Swords` | ✅ |
+| `Curved Swords` | ✅ |
+| `Curved Greatswords` | ✅ |
+| `Katanas` | ✅ |
+| `Twinblades` | ✅ |
+| `Axes` | ✅ |
+| `Greataxes` | ✅ |
+| `Hammers` | ✅ |
+| `Great Hammers` | ✅ |
+| `Flails` | ✅ |
+| `Spears` | ✅ |
+| `Great Spears` | ✅ |
+| `Halberds` | ✅ |
+| `Reapers` | ✅ |
+| `Fists` | ✅ |
+| `Claws` | ✅ |
+| `Colossal Weapons` | ✅ |
+| `Light Bows` | ❌ |
+| `Bows` | ❌ |
+| `Greatbows` | ❌ |
+| `Crossbows` | ❌ |
+| `Ballistas` | ❌ |
+| `Glintstone Staffs` | ❌ |
+| `Sacred Seals` | ❌ |
+| `Small Shields` | ✅ |
+| `Medium Shields` | ✅ |
+| `Greatshields` | ✅ |
+| `Whips` | ✅ |
+| `Torches` | ✅ |
+| `Tools` | ❌ |
+| `Hand-to-Hand Arts` | ✅ |
+| `Perfume Bottles` | ✅ |
+| `Thrusting Shields` | ✅ |
+| `Throwing Blades` | ✅ |
+| `Backhand Blades` | ✅ |
+| `Light Greatswords` | ✅ |
+| `Great Katanas` | ✅ |
+| `Beast Claws` | ✅ |
 
 ### Detection limitations
 
@@ -234,8 +281,7 @@ ER_Chest_Challenge_Addons/
 │       └── fr/
 └── script/
     ├── input_spoiler_logs/
-    ├── weapon_tracker.bat
-    └── weapon_tracker.py
+    └── weapon_tracker.exe
 ```
 
 ## Troubleshooting
