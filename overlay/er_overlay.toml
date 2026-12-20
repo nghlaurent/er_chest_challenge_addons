@@ -25,7 +25,7 @@ use_item_icons = true
 # icons_dir = "assets/icons"   # relative to the er_overlay.dll directory
 
 # ── Layout ───────────────────────────────────────────────────────────
-layout_file = "layouts/chest_challenge_EN.toml"
+layout_file = "layouts/chest_challenge.toml"
 # Initial layout section; overrides default_section in the layout file.
 default_layout_section = "minimalist"
 
@@ -73,7 +73,7 @@ checks_panel_visible = false
 # manual step. Leave empty/omitted for vanilla (dynamic checks use their vanilla flags).
 # A relative path is resolved from the folder holding er_overlay.dll. The extractor then
 # writes lot_flags.toml next to the DLL.
-regulation_path = "C:/path/to/your/randomizer/regulation.bin"
+regulation_path = "C:/YOUR_PATH/regulation.bin"
 # Path to the shipped extractor. Omit to auto-find companion/er_checks_extractor.exe
 # (then er_checks_extractor.exe) next to the DLL.
 # checks_extractor_path = "companion/er_checks_extractor.exe"

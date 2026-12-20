@@ -8,10 +8,10 @@ A collection of complementary mods for **ELDEN RING — Chest Challenge**, creat
 
 | Component | Version | Feature |
 | --- | :---: | --- |
-| ER Chest Challenge | V4.20.0 | Enforces the challenge's loot restrictions and adjusts the Wretch starting equipment |
-| ER Chest Markers — Sully / Zoodle | V1.3.4 | Displays chest and boss locations on the in-game map. Choose one variant |
-| ER Overlay | V1.5.0 (modified) | Displays progress, in-game time, attempts, personal best and regional checklists |
-| Weapon Tracker | — | Checks whether the seed contains a listed weapon or other equipment in selected early-game chests |
+| ER Chest Challenge | v4.20.0 | Enforces the challenge's loot restrictions and adjusts the Wretch starting equipment |
+| ER Chest Markers | v1.3.4 | Displays chest and boss locations on the in-game map. Choose one variant |
+| ER Overlay | v1.5.0 (modified) | Displays progress, in-game time, attempts, personal best and regional checklists |
+| Weapon Tracker | v2.0 | Checks whether the seed contains a listed weapon or other equipment in selected early-game chests |
 
 ## 1. ER Chest Challenge
 
@@ -45,7 +45,7 @@ An in-game map companion focused on physical treasure chests and boss encounters
 - The original map-side icon is retained.
 - Chest and boss markers disappear as the corresponding chest is collected or boss is defeated.
 - Location names and tooltips help identify targets; the map markers do not reveal chest contents.
-- Two alternative DLLs are provided: **Sully** and **Zoodle**. Load only one. They are alternative naming builds for the same challenge. The archive does not document the exact naming differences between them.
+- Two alternative DLLs are provided: **Sully** and **Zoodle**. They are alternative naming builds for the same challenge. Simply put, the name will be universal, depending on the package chosen.
 
 ### Marker configuration
 
@@ -68,7 +68,7 @@ Restart the game after changing the INI file. Both categories are enabled by def
 
 ## 3. ER Overlay
 
-ER Overlay included in this pack is a **modified version of [ER Dynamic Overlay v1.5.0](https://github.com/Sully-/ER_DynamicOverlay/tree/main)**, originally developed by [Sully](https://www.twitch.tv/sully2v) and adapted for the ER Chest Challenge. It is not the unmodified upstream release.
+ER Overlay included in this pack is a **modified version of [ER Dynamic Overlay v1.5.0](https://github.com/Sully-/ER_DynamicOverlay)**, originally developed by [Sully](https://www.twitch.tv/sully2v) and adapted for the ER Chest Challenge. It is not the unmodified upstream release.
 
 The included overlay provides a Chest Challenge HUD and regional checklists using the supplied English and French data tables. It can be useful for tracking a run while playing or streaming.
 
@@ -95,25 +95,9 @@ The default challenge mode uses a death budget of **0**, a maximum-score PB base
 
 The default HUD is anchored in the top-right corner; both checklist panels are closed at startup. The supplied English and French layouts currently define the same HUD tiles in their minimalist and extended sections.
 
-### Language and layout
+### Table language
 
-Edit [`overlay/er_overlay.toml`](overlay/er_overlay.toml).
-
-English HUD (default) and English tables:
-
-```toml
-layout_file = "layouts/chest_challenge_EN.toml"
-boss_locale = "en"
-```
-
-French HUD and French tables:
-
-```toml
-layout_file = "layouts/chest_challenge_FR.toml"
-boss_locale = "fr"
-```
-
-Use `boss_locale = "auto"` to follow the Steam game language for the checklist data. The HUD layout is selected independently by `layout_file`. Replace the existing settings rather than adding duplicate TOML keys.
+The pack is being put into `boss_locale = "auto"` to follow the Steam game language for the checklist data. The HUD layout is selected independently by `layout_file`. Replace the existing settings rather than adding duplicate TOML keys.
 
 Additional customization is available through the bundled `layout_editor.html`, `layouts/template.toml`, `layouts/` and `assets/icons/`. Open the editor in a web browser and use it to create or adjust layouts.
 
@@ -133,8 +117,8 @@ Weapon Tracker is an optional standalone tool for Randomizer runs. Before starti
 ### How to use
 
 1. Generate a Randomizer seed and obtain its `.txt` Spoiler Log.
-2. Remove any previous Spoiler Logs and sample files from `input_spoiler_logs/`, then copy only the log for your current seed into that folder.
-3. Run `weapon_tracker.exe` from the script folder.
+2. Edit `weapon_tracker.ini` and enter the path to the `spoiler_logs` folder from your randomizer.
+3. Run `weapon_tracker.exe`.
 4. Read the result before deciding whether to keep or reroll your seed.
 
 | Console result | Meaning |
@@ -213,7 +197,7 @@ Weapon Tracker is a seed-screening tool. It does not replace ER Overlay chest tr
 
 1. Extract the archive into a dedicated folder within your Mod Engine 2 installation (for example `ER_Chest_Challenge_Addons/`). Preserve the `mods/` and `overlay/` directories and their contents.
 2. Open the Mod Engine 2 configuration used to launch the game (usually `config_eldenring.toml`).
-3. Add the desired DLLs to the existing `external_dlls` list under `[modengine]`. The example below loads all three components using the Sully marker variant. Adapt the paths to your actual extraction location.
+3. Add the desired DLLs to the existing `external_dlls` list under `[modengine]`. The example below loads 2 components. Adapt the paths to your actual extraction location.
 4. If using the Randomizer, configure `regulation_path` in `overlay/er_overlay.toml` before launching (see [required configuration for randomized chest checks](#required-configuration-for-randomized-chest-checks)).
 5. Launch the game through Mod Engine 2. Create a new Wretch for the intended starting setup.
 
@@ -221,18 +205,14 @@ Weapon Tracker is a seed-screening tool. It does not replace ER Overlay chest tr
 [modengine]
 external_dlls = [
     "ER_Chest_Challenge_Addons/mods/er_chest_challenge_VX.X.X.dll",
-    "ER_Chest_Challenge_Addons/mods/er_chest_markers_VX.X.X_Sully.dll",
-    "ER_Chest_Challenge_Addons/overlay/er_overlay.dll",
+    "ER_Chest_Challenge_Addons/mods/er_chest_markers_VX.X.X.dll"
 ]
 ```
 
-> **Important:** The Sully DLL is for those who prefer to use the Sully overlay.
-
-For the basic Chest Challenge overlay, simply replace Sully DLL file with Zoodle DLL.
-The names of the markers will be based on the checks present on the challenge website.
+> **Important:** If you use ER Overlay to run Sully's overlay, you must also add it to the list.
 
 ```text
-ER_Chest_Challenge_Addons/mods/er_chest_markers_VX.X.X_Zoodle.dll
+"ER_Chest_Challenge_Addons/overlay/er_overlay.dll"
 ```
 
 Merge these entries into your existing configuration; do not overwrite unrelated settings or existing required DLLs. You can omit any component you do not need. Keep configuration files, layouts, tables, icons and the extractor in their original relative locations.
@@ -249,7 +229,7 @@ The pack does **not** contain the Randomizer, a seed, a `regulation.bin` or a cu
 2. Replace the example path with the path to the **randomized `regulation.bin` actually loaded by the game**. For example:
 
 ```toml
-regulation_path = "C:/path/to/your/randomizer/regulation.bin"
+regulation_path = "C:/YOUR_PATH/regulation.bin"
 ```
 
 3. Save the TOML file and restart the game through Mod Engine 2.
@@ -280,7 +260,7 @@ ER_Chest_Challenge_Addons/
 │       ├── en/
 │       └── fr/
 └── script/
-    ├── input_spoiler_logs/
+    ├── weapon_tracker.ini
     └── weapon_tracker.exe
 ```
 
@@ -295,7 +275,7 @@ ER_Chest_Challenge_Addons/
 
 - **[Kurokiiro](https://www.twitch.tv/kurokiirotv)** — Author of these complementary mods.
 - **[Zoodle](https://www.twitch.tv/zoodle)** — Creator of the Chest Challenge
-- **[Sully](https://www.twitch.tv/sully2v)** — Author of the original project [ER Dynamic Overlay](https://github.com/Sully-/ER_DynamicOverlay/tree/main), v1.5.0, used as the basis for the modified overlay included in this pack.
+- **[Sully](https://www.twitch.tv/sully2v)** — Author of the original project [ER Dynamic Overlay](https://github.com/Sully-/ER_DynamicOverlay), v1.5.0, used as the basis for the modified overlay included in this pack.
 - **[thefifthmatt](https://www.twitch.tv/thefifthmatt)** — ELDEN RING Item and Enemy Randomizer (external, not included).
 - **Map for Goblins** — Original map markers mod.
 - **FromSoftware** — ELDEN RING and its original game assets.

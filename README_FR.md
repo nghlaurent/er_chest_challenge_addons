@@ -8,10 +8,10 @@ Un ensemble de mods complémentaires pour **ELDEN RING — Chest Challenge**, cr
 
 | Composant | Version | Fonctionnalité |
 | --- | :---: | --- |
-| ER Chest Challenge | V4.20.0 | Applique les restrictions de butin du challenge et modifie l'équipement de départ de l'Indigent |
-| ER Chest Markers — Sully / Zoodle | V1.3.4 | Affiche l'emplacement des coffres et des boss sur la carte du jeu. Choisir une seule variante |
-| ER Overlay | V1.5.0 (modifiée) | Affiche la progression, le temps de jeu, les tentatives, le record personnel et les listes par région |
-| Weapon Tracker | — | 	Vérifie si la seed contient une arme ou un autre équipement répertorié dans une sélection de coffres de début de partie |
+| ER Chest Challenge | v4.20.0 | Applique les restrictions de butin du challenge et modifie l'équipement de départ de l'Indigent |
+| ER Chest Markers | v1.3.4 | Affiche l'emplacement des coffres et des boss sur la carte du jeu. Choisir une seule variante |
+| ER Overlay | v1.5.0 (modifiée) | Affiche la progression, le temps de jeu, les tentatives, le record personnel et les listes par région |
+| Weapon Tracker | v2.0 | Vérifie si la seed contient une arme ou un autre équipement répertorié dans une sélection de coffres de début de partie |
 
 ## 1. ER Chest Challenge
 
@@ -45,7 +45,7 @@ Un complément à la carte du jeu, dérivé de Map for Goblins et recentré sur 
 - L’icône originale à côté de « Carte » est conservée.
 - Les marqueurs disparaissent lorsque le coffre correspondant est récupéré ou le boss vaincu.
 - Les noms et les infobulles permettent d'identifier les cibles ; les marqueurs ne révèlent pas le contenu des coffres.
-- Deux variantes de DLL sont proposées : **Sully** et **Zoodle**. Ne charger qu'une seule des deux. Il s’agit de variantes de nommage pour le même challenge. L’archive ne documente pas précisément les différences de nommage entre les deux.
+- Deux variantes de DLL sont proposées : **Sully** et **Zoodle**. Il s’agit de variantes de nommage pour le même challenge. Pour faire simple, le nom sera universel, selon le pack choisi.
 
 ### Configuration des marqueurs
 
@@ -68,7 +68,7 @@ Redémarrer le jeu après toute modification du fichier INI. Les deux catégorie
 
 ## 3. ER Overlay
 
-ER Overlay inclus dans ce pack est une **version modifiée de [ER Dynamic Overlay v1.5.0](https://github.com/Sully-/ER_DynamicOverlay/tree/main)**, développé à l’origine par [Sully](https://www.twitch.tv/sully2v) et adapté pour ER Chest Challenge. Il ne s’agit pas de la version originale non modifiée.
+ER Overlay inclus dans ce pack est une **version modifiée de [ER Dynamic Overlay v1.5.0](https://github.com/Sully-/ER_DynamicOverlay)**, développé à l’origine par [Sully](https://www.twitch.tv/sully2v) et adapté pour ER Chest Challenge. Il ne s’agit pas de la version originale non modifiée.
 
 L'overlay inclus propose un HUD dédié au Chest Challenge et des listes par région, grâce aux tables anglaises et françaises fournies. Il permet de suivre une partie en jouant ou en streamant.
 
@@ -95,25 +95,9 @@ Par défaut, le mode Challenge utilise une limite de **0 mort**, un PB maximisan
 
 Le HUD est placé par défaut en haut à droite ; les deux panneaux de suivi sont fermés au démarrage. Les layouts anglais et français fournis définissent actuellement les mêmes indicateurs dans leurs sections minimaliste et étendue.
 
-### Langue et disposition
+### Langue de la table
 
-Modifier [`overlay/er_overlay.toml`](overlay/er_overlay.toml).
-
-HUD anglais (par défaut) et tables anglaises :
-
-```toml
-layout_file = "layouts/chest_challenge_EN.toml"
-boss_locale = "en"
-```
-
-HUD français et tables françaises :
-
-```toml
-layout_file = "layouts/chest_challenge_FR.toml"
-boss_locale = "fr"
-```
-
-Utiliser `boss_locale = "auto"` pour suivre la langue du jeu sur Steam dans les listes de suivi. Le layout du HUD est sélectionné indépendamment avec `layout_file`. Remplacer les paramètres existants plutôt que d'ajouter des clés TOML en double.
+Le pack est mis en `boss_locale = "auto"` pour suivre la langue du jeu sur Steam dans les listes de suivi. Le layout du HUD est sélectionné indépendamment avec `layout_file`. Remplacer les paramètres existants plutôt que d'ajouter des clés TOML en double.
 
 Il est également possible de personnaliser l'overlay grâce à `layout_editor.html`, `layouts/template.toml`, `layouts/` et `assets/icons/`. Ouvrir l'éditeur dans un navigateur web pour créer ou adapter les layouts.
 
@@ -133,8 +117,8 @@ Weapon Tracker est un outil autonome et facultatif destiné aux runs Randomizer.
 ### Utilisation
 
 1. Générer une seed avec le Randomizer et récupérer son Spoiler Log au format `.txt`.
-2. Retirer les anciens Spoiler Logs et tout fichier d'exemple du dossier `input_spoiler_logs/`, puis y copier uniquement celui de la seed actuelle.
-3. Depuis le dossier du script, lancer `weapon_tracker.exe`.
+2. Editer `weapon_tracker.ini` et renseigner le chemin d'accès du dossier `spoiler_logs` de votre randomizer.
+3. Lancer `weapon_tracker.exe`.
 4. Lire le résultat affiché avant de décider de conserver ou de régénérer la seed.
 
 | Résultat affiché | Signification |
@@ -204,7 +188,7 @@ Weapon Tracker est un outil autonome et facultatif destiné aux runs Randomizer.
 
 1. Extraire l'archive dans un dossier dédié au sein de l'installation de Mod Engine 2 (par exemple `ER_Chest_Challenge_Addons/`). Conserver les dossiers `mods/` et `overlay/` avec leur contenu.
 2. Ouvrir la configuration de Mod Engine 2 utilisée pour lancer le jeu (généralement `config_eldenring.toml`).
-3. Ajouter les DLL souhaitées à la liste `external_dlls` existante, dans la section `[modengine]`. L'exemple ci-dessous charge les trois composants avec la variante Sully des marqueurs. Adapter les chemins à l'emplacement réel d'extraction.
+3. Ajouter les DLL souhaitées à la liste `external_dlls` existante, dans la section `[modengine]`. L'exemple ci-dessous charge les 2 composants. Adapter les chemins à l'emplacement réel d'extraction.
 4. En cas d’utilisation du Randomizer, configurer `regulation_path` dans `overlay/er_overlay.toml` avant le lancement (voir [configuration obligatoire pour les checks des coffres randomisés](#configuration-obligatoire-pour-les-checks-des-coffres-randomisés)).
 5. Lancer le jeu via Mod Engine 2. Créer un nouvel Indigent pour bénéficier de l'équipement de départ prévu.
 
@@ -212,18 +196,14 @@ Weapon Tracker est un outil autonome et facultatif destiné aux runs Randomizer.
 [modengine]
 external_dlls = [
     "ER_Chest_Challenge_Addons/mods/er_chest_challenge_VX.X.X.dll",
-    "ER_Chest_Challenge_Addons/mods/er_chest_markers_VX.X.X_Sully.dll",
-    "ER_Chest_Challenge_Addons/overlay/er_overlay.dll",
+    "ER_Chest_Challenge_Addons/mods/er_chest_markers_VX.X.X.dll"
 ]
 ```
 
-> **Important:** Le DLL Sully est destiné à ceux qui préfèrent utiliser l'overlay de Sully.
-
-Pour l'overlay de base Chest Challenge, remplacez simplement le DLL Sully par le DLL Zoodle.
-Les noms des marqueurs seront basés sur les checks présentes le site web du challenge.
+> **Important:** Si vous utilisez ER Overlay pour utiliser l'overlay de Sully, vous devez aussi l'ajouter dans la liste.
 
 ```text
-ER_Chest_Challenge_Addons/mods/er_chest_markers_VX.X.X_Zoodle.dll
+"ER_Chest_Challenge_Addons/overlay/er_overlay.dll"
 ```
 
 Fusionner ces entrées avec la configuration existante, sans écraser les autres paramètres ni les DLL nécessaires déjà présentes. Il est possible de ne charger que les composants souhaités. Conserver les fichiers de configuration, les layouts, les tables, les icônes et l'extracteur à leurs emplacements relatifs d'origine.
@@ -240,7 +220,7 @@ Le pack ne contient **ni le Randomizer, ni une seed, ni un `regulation.bin`, ni 
 2. Remplacer le chemin d’exemple par celui du **fichier `regulation.bin` randomisé réellement chargé par le jeu**. Par exemple :
 
 ```toml
-regulation_path = "C:/chemin/vers/votre/randomizer/regulation.bin"
+regulation_path = "C:/YOUR_PATH/regulation.bin"
 ```
 
 3. Enregistrer le fichier TOML et redémarrer le jeu via Mod Engine 2.
@@ -271,7 +251,7 @@ ER_Chest_Challenge_Addons/
 │       ├── en/
 │       └── fr/
 └── script/
-    ├── input_spoiler_logs/
+    ├── weapon_tracker.ini
     └── weapon_tracker.exe
 ```
 
@@ -286,7 +266,7 @@ ER_Chest_Challenge_Addons/
 
 - **[Kurokiiro](https://www.twitch.tv/kurokiirotv)** — Auteur de ces mods complémentaires.
 - **[Zoodle](https://www.twitch.tv/zoodle)** — Créateur du Chest Challenge
-- **[Sully](https://www.twitch.tv/sully2v)** — Auteur du projet original [ER Dynamic Overlay](https://github.com/Sully-/ER_DynamicOverlay/tree/main), dont la version v1.5.0 sert de base à l’overlay modifié inclus dans ce pack.
+- **[Sully](https://www.twitch.tv/sully2v)** — Auteur du projet original [ER Dynamic Overlay](https://github.com/Sully-/ER_DynamicOverlay), dont la version v1.5.0 sert de base à l’overlay modifié inclus dans ce pack.
 - **[thefifthmatt](https://www.twitch.tv/thefifthmatt)** — ELDEN RING Item and Enemy Randomizer (externe, non inclus).
 - **Map for Goblins** — Mod original des marqueurs de carte.
 - **FromSoftware** — ELDEN RING et ses ressources originales.
